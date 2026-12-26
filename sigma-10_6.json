@@ -1,0 +1,5096 @@
+{
+  "videos": [
+    {
+      "id": "691e03a7a9d0fa2550072d76",
+      "link": "https://embed-ssl.wistia.com/deliveries/ef7ba1f05b8e108e172ac7d41546867b2fc25db2.m3u8",
+      "sourceid": "xo5mpfpkr0",
+      "title": "Orientation Session",
+      "type": "wistia"
+    },
+    {
+      "id": "6921b3856347e514d5057e95",
+      "link": "https://embed-ssl.wistia.com/deliveries/41da672122cba812e017500c38d7c9e8d9bb9c80.m3u8",
+      "sourceid": "vzwbd2179m",
+      "title": "Extra Live Session 1",
+      "type": "wistia"
+    },
+    {
+      "id": "692350a5b4d3fcc71d022415",
+      "link": "https://embed-ssl.wistia.com/deliveries/875074ba0253d3ad209a3b09b4c863e1cadd5e77.m3u8",
+      "sourceid": "333qfklswo",
+      "title": "Extra Live Session 2",
+      "type": "wistia"
+    },
+    {
+      "id": "6932ecc166f36a6cc00d2026",
+      "link": "https://embed-ssl.wistia.com/deliveries/c1de810600ee0b9b22acdc87bb2477530ea04742.m3u8",
+      "sourceid": "2hbrgf4vn7",
+      "title": "GSoC Mentorship Session",
+      "type": "wistia"
+    },
+    {
+      "id": "69620b9da70f37658a0d50e5",
+      "link": "https://embed-ssl.wistia.com/deliveries/37de466bdff08869e6d2f7088be5b619f0df0c75.m3u8",
+      "sourceid": "wicfly47hw",
+      "title": "LinkedIn Mentorship Session by Aman Sir",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556b4",
+      "link": "https://embed-ssl.wistia.com/deliveries/661a595ae578c296799c54d097cb19f69a766d9f.m3u8",
+      "sourceid": "hucl9u6so2",
+      "title": "Welcome to Sigma!",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556b5",
+      "link": "https://embed-ssl.wistia.com/deliveries/249ef7a9be31ccb91f5ac5d2c98f942d49f6d46f.m3u8",
+      "sourceid": "m9wv4feydy",
+      "title": "What is the Internet?",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556b6",
+      "link": "https://embed-ssl.wistia.com/deliveries/f46f98d69cfd4514aec48dc79ba6d7a47ef866ab.m3u8",
+      "sourceid": "3qi5un6lj3",
+      "title": "What is Web Development?",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556b7",
+      "link": "https://embed-ssl.wistia.com/deliveries/e86b222b277cc72981c8fc1b592ee36b42f7df4c.m3u8",
+      "sourceid": "vycpb4611f",
+      "title": "What will we learn?",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556b8",
+      "link": "https://embed-ssl.wistia.com/deliveries/c994b1eeb0111ae8ca263e042e8e1a8cce0a0ace.m3u8",
+      "sourceid": "36rob479bs",
+      "title": "Prerequisites",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556ba",
+      "link": "https://embed-ssl.wistia.com/deliveries/412a9e22b5772201d0340d54f88613220333fb5d.m3u8",
+      "sourceid": "qxbvokwmqj",
+      "title": "Introduction to HTML",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556bb",
+      "link": "https://embed-ssl.wistia.com/deliveries/cd2b09138a118fa18a91dfd0685fe52964bbe9bc.m3u8",
+      "sourceid": "9ifsi19vbr",
+      "title": "HTML Elements & Tags",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556bc",
+      "link": "https://embed-ssl.wistia.com/deliveries/07665907760150e4f483fc2f11d15e1e8e0b1e6e.m3u8",
+      "sourceid": "fp2h3r3nvu",
+      "title": "Hello World",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556bd",
+      "link": "https://embed-ssl.wistia.com/deliveries/15ba79251d1cf3c913d135b9f14922a6ace14ff2.m3u8",
+      "sourceid": "g9na6rypsh",
+      "title": "Paragraph Element",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556be",
+      "link": "https://embed-ssl.wistia.com/deliveries/ea6ec0bfe01dcf4c27a3083ff05e967d11105ce0.m3u8",
+      "sourceid": "sobe72tnxk",
+      "title": "Heading Elements",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556bf",
+      "link": "https://embed-ssl.wistia.com/deliveries/3f8bfcb336a1eb01d71317f944b9b0d07361bf16.m3u8",
+      "sourceid": "cfoqf4a3hc",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556c0",
+      "link": "https://embed-ssl.wistia.com/deliveries/cac0ddbbed75a73566c8f0f6b4ef89430db74476.m3u8",
+      "sourceid": "t51tsv4qzq",
+      "title": "Boilerplate Code",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556c1",
+      "link": "https://embed-ssl.wistia.com/deliveries/f9558799af6dd5226b98f5d9c7758575eea2c6cd.m3u8",
+      "sourceid": "vw5us5aovy",
+      "title": "Lists in HTML",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556c2",
+      "link": "https://embed-ssl.wistia.com/deliveries/e75adc50958b5b4229b92edf8cf60de5d991f7a2.m3u8",
+      "sourceid": "bpffcphcpm",
+      "title": "Attributes in HTML",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556c3",
+      "link": "https://embed-ssl.wistia.com/deliveries/0714ff1450c2447d207d172406774f5e9c02bdc1.m3u8",
+      "sourceid": "bp0yxwp6ec",
+      "title": "Anchor Element",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556c4",
+      "link": "https://embed-ssl.wistia.com/deliveries/69361c9c59a1e55d1a0125ddb592df78da35a0f1.m3u8",
+      "sourceid": "6huct4z3gr",
+      "title": "Image Element",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556c5",
+      "link": "https://embed-ssl.wistia.com/deliveries/1847f198b4a0e3c0bcc414938323cb4fb0f0c45a.m3u8",
+      "sourceid": "9t250om9ez",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556c6",
+      "link": "https://embed-ssl.wistia.com/deliveries/1326d0effb1c9f0f8234c27b9379de0352b78b47.m3u8",
+      "sourceid": "cdy348g59o",
+      "title": "More HTML Tags",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556c7",
+      "link": "https://embed-ssl.wistia.com/deliveries/6ed58caf4a272ead571b6ce86ff0d2cf78ed6e44.m3u8",
+      "sourceid": "3pi93h105v",
+      "title": "Comments in HTML",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556c8",
+      "link": "https://embed-ssl.wistia.com/deliveries/94bfaa50e24636c45e1827f5b096b4136fef251e.m3u8",
+      "sourceid": "g5mlw0qcsu",
+      "title": "Is HTML Case Sensitive?",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556c9",
+      "link": "https://embed-ssl.wistia.com/deliveries/c2aa5ecc37c2ca691563bab6d79f23dfd420c910.m3u8",
+      "sourceid": "danqem6ygu",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556cc",
+      "link": "https://embed-ssl.wistia.com/deliveries/621ac84c202c7a7106b1569a89b4b6ac2f0aa8af.m3u8",
+      "sourceid": "7oowvmgcal",
+      "title": "Inline v/s Block",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556cd",
+      "link": "https://embed-ssl.wistia.com/deliveries/b91de49992e84c50152c80517ecb4865d3553695.m3u8",
+      "sourceid": "d8z01byr2y",
+      "title": "Div Element",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556ce",
+      "link": "https://embed-ssl.wistia.com/deliveries/45b6759da2041110e9d9b09a7194690d55cb0704.m3u8",
+      "sourceid": "3iel3ki50u",
+      "title": "Span Element",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556cf",
+      "link": "https://embed-ssl.wistia.com/deliveries/5e62f9d9f2cea2e81eca7c58188ff0a9141e3974.m3u8",
+      "sourceid": "irg61p1y6j",
+      "title": "Hr Tag",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556d0",
+      "link": "https://embed-ssl.wistia.com/deliveries/c33caf105871b421ba255ba9d88818cd5c14baf1.m3u8",
+      "sourceid": "3q1oq3tkzi",
+      "title": "Sup & Sub Tags",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556d1",
+      "link": "https://embed-ssl.wistia.com/deliveries/ce28f91eed4b5dd8327db4b51e00a9e12f505717.m3u8",
+      "sourceid": "in3zq099r2",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34e3fa5a557c80556d2",
+      "link": "https://embed-ssl.wistia.com/deliveries/8a25822f488b7993016519654be36caaa2b904ef.m3u8",
+      "sourceid": "u4f772478e",
+      "title": "Semantic Markup",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556d3",
+      "link": "https://embed-ssl.wistia.com/deliveries/6b3864f73aedb8e0781a428e51f037c77a6464be.m3u8",
+      "sourceid": "1aubc783az",
+      "title": "Semantic Tags",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556d4",
+      "link": "https://embed-ssl.wistia.com/deliveries/0b4adddc5b558103a3b11b0caef4bd1d2eb3f8ae.m3u8",
+      "sourceid": "lnmjqscmau",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556d5",
+      "link": "https://embed-ssl.wistia.com/deliveries/7529bd44575fe860273da616ba5dfe10fdff0192.m3u8",
+      "sourceid": "6x68liv18j",
+      "title": "HTML Entities",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556d6",
+      "link": "https://embed-ssl.wistia.com/deliveries/e709ef717c7310aba99aa40188766a403ff5f958.m3u8",
+      "sourceid": "panzbsb5d6",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556d7",
+      "link": "https://embed-ssl.wistia.com/deliveries/d051d1b26efb404ee74699232f25393270eb7071.m3u8",
+      "sourceid": "oeylvd5qgx",
+      "title": "Emmets",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556d8",
+      "link": "https://embed-ssl.wistia.com/deliveries/acea4dc68537331c6675a07a9c14d6ffcd999527.m3u8",
+      "sourceid": "0df8zr5u37",
+      "title": "Further Understanding HTML",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556db",
+      "link": "https://embed-ssl.wistia.com/deliveries/6a45fb2117404047c0c53e344b9a7e87efd9f01e.m3u8",
+      "sourceid": "3hvrosdm8f",
+      "title": "Tables in HTML",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556dc",
+      "link": "https://embed-ssl.wistia.com/deliveries/980475976c6b21b218375777ba4ce41dbc3408fc.m3u8",
+      "sourceid": "9hj8qvduqg",
+      "title": "Semantics in Tables",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556dd",
+      "link": "https://embed-ssl.wistia.com/deliveries/2d914f119db969aacbd72b98652e54ba6d1b13a2.m3u8",
+      "sourceid": "y3fba8sjfj",
+      "title": "Colspan & Rowspan Attributes",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556de",
+      "link": "https://embed-ssl.wistia.com/deliveries/81cbe9ab82e3d4020abaf99a535cd60093b2038e.m3u8",
+      "sourceid": "v5xwozhqwu",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556df",
+      "link": "https://embed-ssl.wistia.com/deliveries/4496e95acab8218c9e0be13e0d8b43d615877f80.m3u8",
+      "sourceid": "wqzoijwsmu",
+      "title": "Forms in HTML",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556e0",
+      "link": "https://embed-ssl.wistia.com/deliveries/12cab8aa0e67b561628321ea1a025ff713066d0d.m3u8",
+      "sourceid": "9t4nndd5hn",
+      "title": "Input - Form Element",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556e1",
+      "link": "https://embed-ssl.wistia.com/deliveries/2edba33562c00d26845afaf9c9520ac0f4dcc879.m3u8",
+      "sourceid": "x9fphbckn0",
+      "title": "Placeholders & Labels",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556e2",
+      "link": "https://embed-ssl.wistia.com/deliveries/4529d538b96a1aab904901c564758dbe5d9f0973.m3u8",
+      "sourceid": "wtl2o0wcx0",
+      "title": "Button Element",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556e3",
+      "link": "https://embed-ssl.wistia.com/deliveries/6c9ed42a3662a42e2fd71a754e372265c6babe45.m3u8",
+      "sourceid": "n5jeloaqqb",
+      "title": "Name Attribute",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556e4",
+      "link": "https://embed-ssl.wistia.com/deliveries/cd9582397415a652bd6ce20e1ea34093f9570937.m3u8",
+      "sourceid": "ld7h6159vx",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556e5",
+      "link": "https://embed-ssl.wistia.com/deliveries/19db41656f11b998ba66f949d34b7e2408707e06.m3u8",
+      "sourceid": "34d4owbgi6",
+      "title": "Checkbox - Input Element",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556e6",
+      "link": "https://embed-ssl.wistia.com/deliveries/32d2b9a1887aad45958ed84f273e958b3989de57.m3u8",
+      "sourceid": "1wh0t07j78",
+      "title": "Radio - Input Element",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556e7",
+      "link": "https://embed-ssl.wistia.com/deliveries/11ed91a00524ebf069c183c4c238233db93b935a.m3u8",
+      "sourceid": "kz09bpvkds",
+      "title": "Select - Input Element",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556e8",
+      "link": "https://embed-ssl.wistia.com/deliveries/c96cf33c93eca4f00dde2875c07cd18dd1b02357.m3u8",
+      "sourceid": "l7ei4jbh8a",
+      "title": "Range - Input Element",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556e9",
+      "link": "https://embed-ssl.wistia.com/deliveries/9d6e56a5bb74c4c7abc88e822c751e9c372137a9.m3u8",
+      "sourceid": "d5zkf46pzf",
+      "title": "Text Area",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556ea",
+      "link": "https://embed-ssl.wistia.com/deliveries/454707b7da2e79d13ba51925b26c447b7d33a6ca.m3u8",
+      "sourceid": "4kxssr644i",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556ed",
+      "link": "https://embed-ssl.wistia.com/deliveries/641e77c1939fb7518702ccef4d671bcd3526216d.m3u8",
+      "sourceid": "da8qe50cyu",
+      "title": "What is CSS?",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556ee",
+      "link": "https://embed-ssl.wistia.com/deliveries/f56a1c344158f528651e85237b6e8d6636c4c04e.m3u8",
+      "sourceid": "owal0r92dy",
+      "title": "Basic CSS Format",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556ef",
+      "link": "https://embed-ssl.wistia.com/deliveries/e03880c13f17bdc8dff9c072b3b282a3c573f43a.m3u8",
+      "sourceid": "dmiixztj84",
+      "title": "Including CSS",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556f0",
+      "link": "https://embed-ssl.wistia.com/deliveries/3c6368201d48457e1e63bf969a871d2844e0c088.m3u8",
+      "sourceid": "dif612ki7m",
+      "title": "Color Property",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556f1",
+      "link": "https://embed-ssl.wistia.com/deliveries/8bc7430f1fc48b8815b6d0d21f5b0c82b3baba9d.m3u8",
+      "sourceid": "cgqak53w6a",
+      "title": "Background Color Property",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556f2",
+      "link": "https://embed-ssl.wistia.com/deliveries/5c0fdbc3bfc5cf3e38b970cdb8940acb7271a063.m3u8",
+      "sourceid": "bv20ba1x3u",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556f3",
+      "link": "https://embed-ssl.wistia.com/deliveries/18cac411c426b9cd0701aa40446afbdb846e4b74.m3u8",
+      "sourceid": "9t6m5irdth",
+      "title": "Color Systems (Name & RGB)",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556f4",
+      "link": "https://embed-ssl.wistia.com/deliveries/a26d6b840d182a42c4e1d3d86a842d6f45a6f6fd.m3u8",
+      "sourceid": "3t312i6w7h",
+      "title": "Hex Codes",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556f5",
+      "link": "https://embed-ssl.wistia.com/deliveries/c5508d4da94c06d2d98a743e994b9fb7258d691d.m3u8",
+      "sourceid": "9fn75nvc5o",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556f6",
+      "link": "https://embed-ssl.wistia.com/deliveries/0982fc8582be30ea5a6bfb3bb9372581312d9910.m3u8",
+      "sourceid": "iol9wpt8hu",
+      "title": "Text Align Property",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556f7",
+      "link": "https://embed-ssl.wistia.com/deliveries/1a04b2698d298ab3237cd172c70e24007824f0c8.m3u8",
+      "sourceid": "x03a2kmu6f",
+      "title": "Font Weight & Text Decoration",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556f8",
+      "link": "https://embed-ssl.wistia.com/deliveries/8e77248067fc4c35cd11d400f3f8605ef75fa12e.m3u8",
+      "sourceid": "3ogseajx53",
+      "title": "Line Height & Letter Spacing",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556f9",
+      "link": "https://embed-ssl.wistia.com/deliveries/01fcf336f84c32e8f6f9ae23f803b376e073cb66.m3u8",
+      "sourceid": "cp7sblc0r6",
+      "title": "Units in CSS (Pixel)",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556fa",
+      "link": "https://embed-ssl.wistia.com/deliveries/4de64447f89cff74ec2aebbbf59b32fc68efd07d.m3u8",
+      "sourceid": "fxe4xsiqbf",
+      "title": "Font Family",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556fb",
+      "link": "https://embed-ssl.wistia.com/deliveries/fc1adc5ddfcc6e3b3e80eacffff562fd81e773e4.m3u8",
+      "sourceid": "s4jp35k4rx",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c80556ff",
+      "link": "https://embed-ssl.wistia.com/deliveries/ec8dc3bc915826bb717c834670c3fbc2abcfc935.m3u8",
+      "sourceid": "8xulqixmpc",
+      "title": "How to download?",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c8055700",
+      "link": "https://embed-ssl.wistia.com/deliveries/5a2a9cae1030315ab50215ceacdc88c29a491b33.m3u8",
+      "sourceid": "rhk3yplbt2",
+      "title": "Universal Selector",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c8055701",
+      "link": "https://embed-ssl.wistia.com/deliveries/a6cbb0a1b501313b3a707d8abc9c46edca8d027c.m3u8",
+      "sourceid": "nbud61puaf",
+      "title": "Element Selector",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c8055702",
+      "link": "https://embed-ssl.wistia.com/deliveries/346661cc9936ed35b56d5743bd0a748359c9919d.m3u8",
+      "sourceid": "ximnny6nfv",
+      "title": "Id Selector",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c8055703",
+      "link": "https://embed-ssl.wistia.com/deliveries/c6aa67aa2cf4b31262d5a5514713494bcc1345b9.m3u8",
+      "sourceid": "xsr9ce8q79",
+      "title": "Class Selector",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c8055704",
+      "link": "https://embed-ssl.wistia.com/deliveries/d6866705f2b987a664a402ec5a55b05bfec6360a.m3u8",
+      "sourceid": "dei7y2889s",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c8055705",
+      "link": "https://embed-ssl.wistia.com/deliveries/4ed8b070a91c908740556ea2dc64a600543b2b67.m3u8",
+      "sourceid": "dx1bg9703x",
+      "title": "Descendant Selector",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c8055706",
+      "link": "https://embed-ssl.wistia.com/deliveries/c5fdffa54325913b89d7154adc41463b31feae9f.m3u8",
+      "sourceid": "7j7kovgtch",
+      "title": "Sibling Combinator",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c8055707",
+      "link": "https://embed-ssl.wistia.com/deliveries/745a8b6bf92775389be842f73133bdbc223d40a7.m3u8",
+      "sourceid": "jakuu545gg",
+      "title": "Child Combinator",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c8055708",
+      "link": "https://embed-ssl.wistia.com/deliveries/07cd239832cf3ad9d31c8b39c574f604b97bcf45.m3u8",
+      "sourceid": "6bbyohrbc0",
+      "title": "Attribute Selector",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c8055709",
+      "link": "https://embed-ssl.wistia.com/deliveries/c3fd6001372f56900e7662d39033a81ac98937f1.m3u8",
+      "sourceid": "ipj4ugm454",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c805570a",
+      "link": "https://embed-ssl.wistia.com/deliveries/97fefd1bdc734e9afa4f0e51dacceddc395253b8.m3u8",
+      "sourceid": "hk5qww0av0",
+      "title": "Pseudo Class",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c805570b",
+      "link": "https://embed-ssl.wistia.com/deliveries/53eafcabc307b20eeee14199c3311d19bf17cc31.m3u8",
+      "sourceid": "a5szywx9pd",
+      "title": "Pseudo Element",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c805570c",
+      "link": "https://embed-ssl.wistia.com/deliveries/90e86b890fa1e5d89dad37985dd3812dbee4e352.m3u8",
+      "sourceid": "ipn7l9df1o",
+      "title": "Cascading & Specificity",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c805570d",
+      "link": "https://embed-ssl.wistia.com/deliveries/63f1cce95a3b3f31127e44b779205279cb05f22d.m3u8",
+      "sourceid": "737l4fg9ac",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c805570e",
+      "link": "https://embed-ssl.wistia.com/deliveries/ff229159f66c3d91bbd941001b25e1b342588f2f.m3u8",
+      "sourceid": "jfx1ve90a6",
+      "title": "!important in CSS",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c805570f",
+      "link": "https://embed-ssl.wistia.com/deliveries/667f9a74f7a2ea67bef7eac9a9a0dc88b16f13db.m3u8",
+      "sourceid": "88n8jcb0kr",
+      "title": "Inheritance",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c8055730",
+      "link": "https://embed-ssl.wistia.com/deliveries/629da7c1a28ffd20213132ae865b8cd7ade4fb3f.m3u8",
+      "sourceid": "57i7t6mn6q",
+      "title": "Box Model",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c8055731",
+      "link": "https://embed-ssl.wistia.com/deliveries/f360b49722c19944de2d241e3ebe596cd0576f21.m3u8",
+      "sourceid": "1hvqtq4qi6",
+      "title": "Height & Width",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c8055732",
+      "link": "https://embed-ssl.wistia.com/deliveries/03fb20b1862b57c14114ff962bb852024c282736.m3u8",
+      "sourceid": "vr46h7arss",
+      "title": "Border",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c8055733",
+      "link": "https://embed-ssl.wistia.com/deliveries/0fec17f54d530e3971365634d567b765595b0821.m3u8",
+      "sourceid": "vnljlnowqd",
+      "title": "Border Radius",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd34f3fa5a557c8055734",
+      "link": "https://embed-ssl.wistia.com/deliveries/8d762012e4693a6a0eee5f42aa2ec40362e350e7.m3u8",
+      "sourceid": "9lnzqddapa",
+      "title": "Padding Property",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd3503fa5a557c8055735",
+      "link": "https://embed-ssl.wistia.com/deliveries/b00a93641a46b141c52555c68f2069e3221a0c7e.m3u8",
+      "sourceid": "y5rfpa51a5",
+      "title": "Margin Property",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd3503fa5a557c8055736",
+      "link": "https://embed-ssl.wistia.com/deliveries/9c9ad1458e0805ed769b5d2fe391e2cd645387a2.m3u8",
+      "sourceid": "1chwl2h00f",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd3503fa5a557c8055737",
+      "link": "https://embed-ssl.wistia.com/deliveries/f942980c93287c930897ccc211369fc65326636b.m3u8",
+      "sourceid": "bapl29tao4",
+      "title": "Display Property",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd3503fa5a557c8055739",
+      "link": "https://embed-ssl.wistia.com/deliveries/a3096b6140e3cb56bd4426d17a85afd142d70e1b.m3u8",
+      "sourceid": "dakmmqgrsa",
+      "title": "Inline-Block",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd3503fa5a557c805573a",
+      "link": "https://embed-ssl.wistia.com/deliveries/02d52f3b798e735b7be33a1e8c2d0a5388ec21ad.m3u8",
+      "sourceid": "godb0v5j0l",
+      "title": "Relative Units (Percentage)",
+      "type": "wistia"
+    },
+    {
+      "id": "691dd3503fa5a557c805573b",
+      "link": "https://embed-ssl.wistia.com/deliveries/c7b73a2bded80aa13aafcb7b64cf2700f8d76f98.m3u8",
+      "sourceid": "sss4eko23t",
+      "title": "Em & Rem in Units",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c156",
+      "link": "https://embed-ssl.wistia.com/deliveries/c0d24a91e7732938f085251babd9af1839cca1a8.m3u8",
+      "sourceid": "l4vwko4a53",
+      "title": "Alpha & Opacity",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c157",
+      "link": "https://embed-ssl.wistia.com/deliveries/6227a35545956095718f49fbf2faad61dc553278.m3u8",
+      "sourceid": "8piberfhkv",
+      "title": "Transitions in CSS",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c158",
+      "link": "https://embed-ssl.wistia.com/deliveries/b98c2fcb52ad512aaac19180c09263615112eae0.m3u8",
+      "sourceid": "s7u6dw7gji",
+      "title": "Transform - Rotate",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c159",
+      "link": "https://embed-ssl.wistia.com/deliveries/a385333768b938d01442bf08ab0f53ae1836059b.m3u8",
+      "sourceid": "9wlv3pdgc5",
+      "title": "Tranform - Scale",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c15a",
+      "link": "https://embed-ssl.wistia.com/deliveries/84bdb6b0ee52599023283f47edb9ab654f7049a2.m3u8",
+      "sourceid": "z1jpfn3dkq",
+      "title": "Transform - Translate",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c15b",
+      "link": "https://embed-ssl.wistia.com/deliveries/cc7f7775f5394dc939de8074fde8ee2aaa2bca39.m3u8",
+      "sourceid": "828hh9j9ob",
+      "title": "Transform - Skew",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c15c",
+      "link": "https://embed-ssl.wistia.com/deliveries/6a09dc7235149e6f4cb4958f6cf42df158486df1.m3u8",
+      "sourceid": "9b9j46hxvv",
+      "title": "Box Shadow",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c15d",
+      "link": "https://embed-ssl.wistia.com/deliveries/fdfee667f6504877960ef650d7e24ed2605fc6e5.m3u8",
+      "sourceid": "tifdwx087b",
+      "title": "Background Image",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c15e",
+      "link": "https://embed-ssl.wistia.com/deliveries/2a3cac842ec0728703cb78344cce6d5872030c31.m3u8",
+      "sourceid": "wj6hpxm1kw",
+      "title": "Card Hover Effect",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c15f",
+      "link": "https://embed-ssl.wistia.com/deliveries/7e2aad2949771ce720ebff4dea8bc2e66a3869e6.m3u8",
+      "sourceid": "k0sgdk78uv",
+      "title": "Position Property",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c160",
+      "link": "https://embed-ssl.wistia.com/deliveries/da45e2410a13c06cb914a7023298b52fe09dad3f.m3u8",
+      "sourceid": "8enimluept",
+      "title": "Simple Smiley Face",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c163",
+      "link": "https://embed-ssl.wistia.com/deliveries/f41e2e0edbf778f8f3ff2b29d6d099e956bde465.m3u8",
+      "sourceid": "owwonzcb8b",
+      "title": "What is Flexbox?",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c164",
+      "link": "https://embed-ssl.wistia.com/deliveries/b83124c8444f88b4e926b313be61c336c9fa3d8d.m3u8",
+      "sourceid": "q37bwapho1",
+      "title": "Display Flex",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c165",
+      "link": "https://embed-ssl.wistia.com/deliveries/93fe66654b2a9510ae3ae1b1fdd8588d701171ec.m3u8",
+      "sourceid": "4gxs2m35i4",
+      "title": "Flex Direction",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c166",
+      "link": "https://embed-ssl.wistia.com/deliveries/f7932271535054117b3ca577916d354c4e80d7f0.m3u8",
+      "sourceid": "iawavn4opx",
+      "title": "Justify Content",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c167",
+      "link": "https://embed-ssl.wistia.com/deliveries/65c7658e4f32e3e94deb5bc24b26dde6c47df567.m3u8",
+      "sourceid": "ap4oycwq70",
+      "title": "Flex Wrap",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c168",
+      "link": "https://embed-ssl.wistia.com/deliveries/902f2c086aa7e4ead81f1df84627e2c42235b9d5.m3u8",
+      "sourceid": "ebljd61kl7",
+      "title": "Align Items",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c169",
+      "link": "https://embed-ssl.wistia.com/deliveries/65bfff8460ea6453b70fb48a1f269fcb8991aae6.m3u8",
+      "sourceid": "6k6lfdc5ls",
+      "title": "Align Content",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c16a",
+      "link": "https://embed-ssl.wistia.com/deliveries/2fd72200161899c392af2c64b905b9ad10c36515.m3u8",
+      "sourceid": "x430qvnhw5",
+      "title": "Align Self",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c16b",
+      "link": "https://embed-ssl.wistia.com/deliveries/5030996e605c3a504ac665748db9f906cfe5280c.m3u8",
+      "sourceid": "9r21928ghv",
+      "title": "Flex Sizing",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c16c",
+      "link": "https://embed-ssl.wistia.com/deliveries/c66de59ee2879a9247ee6f09c0500c1434e8e616.m3u8",
+      "sourceid": "2wmsuhswn9",
+      "title": "Flex Shorthand",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c170",
+      "link": "https://embed-ssl.wistia.com/deliveries/12b5851cba16c373af15102be326d91f6eb8d175.m3u8",
+      "sourceid": "wj4f9efc0a",
+      "title": "What is Grid?",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c171",
+      "link": "https://embed-ssl.wistia.com/deliveries/63720160bf7352656e40ba1b41d8763f9984b4d1.m3u8",
+      "sourceid": "zwbxce3i1x",
+      "title": "Grid Model",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c172",
+      "link": "https://embed-ssl.wistia.com/deliveries/b859906b01fa4ffc1fa5a0e32c6726cc4f001316.m3u8",
+      "sourceid": "tmi1brn0p2",
+      "title": "Grid Template",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c173",
+      "link": "https://embed-ssl.wistia.com/deliveries/757506e5e9028b66a9c17cf7b59ae49e7f7db35b.m3u8",
+      "sourceid": "vtgrzkhnzc",
+      "title": "Grid Template (repeat)",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c174",
+      "link": "https://embed-ssl.wistia.com/deliveries/cbf92039abac2fce9ddefe616302c25dd7097f25.m3u8",
+      "sourceid": "h7ilh83zhl",
+      "title": "Grid Gaps",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c175",
+      "link": "https://embed-ssl.wistia.com/deliveries/df527c48b5828237a2551dd481d17f488cccdef2.m3u8",
+      "sourceid": "j94ogl21tm",
+      "title": "Grid Columns",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c176",
+      "link": "https://embed-ssl.wistia.com/deliveries/b61853241b3c19764342d3948b8c3bcc86006fa2.m3u8",
+      "sourceid": "x1o4u4z3ns",
+      "title": "Grid Rows",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c177",
+      "link": "https://embed-ssl.wistia.com/deliveries/9c88fe43bfc35256494c4db2f76273c58cc24e02.m3u8",
+      "sourceid": "29omceknlb",
+      "title": "Grid Properties",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c178",
+      "link": "https://embed-ssl.wistia.com/deliveries/f9fbf95ff1b537520ec404ca6348666a5b0bc34d.m3u8",
+      "sourceid": "o654lp1pzf",
+      "title": "Animation in CSS",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c179",
+      "link": "https://embed-ssl.wistia.com/deliveries/056869be63d7c3348aa1c3e7a5756d36a6c4362a.m3u8",
+      "sourceid": "4l6k7hvxa3",
+      "title": "Animation Shorthand",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c17a",
+      "link": "https://embed-ssl.wistia.com/deliveries/a998e11c370dc628f57acd303450d8ee84c21d5a.m3u8",
+      "sourceid": "9uwboqjx3j",
+      "title": "% in Animation",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c17b",
+      "link": "https://embed-ssl.wistia.com/deliveries/ceb9cab0530dde7aa7f78722b39350c7f1448363.m3u8",
+      "sourceid": "htyr1en6ds",
+      "title": "Media Queries",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c17c",
+      "link": "https://embed-ssl.wistia.com/deliveries/08c1c58fd3dec73c7ef4482ddb6a403dea9af7f2.m3u8",
+      "sourceid": "orsyg7p2n4",
+      "title": "Media Queries (Orientation)",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c17d",
+      "link": "https://embed-ssl.wistia.com/deliveries/ab1cdf720eafa5a59a3f0f4b6fa1b2bc5364c680.m3u8",
+      "sourceid": "vb48hemovw",
+      "title": "Pet Adoption Page",
+      "type": "wistia"
+    },
+    {
+      "id": "692b0398614c20d4f309c17f",
+      "link": "https://embed-ssl.wistia.com/deliveries/94843b48001e505be55786e2f566b1f9e1988084.m3u8",
+      "sourceid": "2hdqzl1jkg",
+      "title": "z-index",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458df696eda381028186",
+      "link": "https://embed-ssl.wistia.com/deliveries/8c1d9feccd6bfc0aa197e026123e5d6f807d8bb3.m3u8",
+      "sourceid": "xq8smu09zd",
+      "title": "Color Theory",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458df696eda381028187",
+      "link": "https://embed-ssl.wistia.com/deliveries/2b948264d8d40d329a78cb9a96a6430e1ee76890.m3u8",
+      "sourceid": "j0t4g4ai68",
+      "title": "Typography",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458df696eda381028188",
+      "link": "https://embed-ssl.wistia.com/deliveries/fc7e44cb9be138245aa35471367a5ae5f050a69e.m3u8",
+      "sourceid": "cf96ct59uu",
+      "title": "Google Fonts",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458df696eda381028189",
+      "link": "https://embed-ssl.wistia.com/deliveries/476f064d875e33c12a4d75c34609e1621f343730.m3u8",
+      "sourceid": "gqb9mjfu7n",
+      "title": "Icons",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458df696eda38102818b",
+      "link": "https://embed-ssl.wistia.com/deliveries/4e5c00403fd2f18377192efa14ec3cac7a90e5a6.m3u8",
+      "sourceid": "ymu8e6lg30",
+      "title": "Introduction",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458df696eda38102818c",
+      "link": "https://embed-ssl.wistia.com/deliveries/4d7af9521e6e738953efd59bb4bdd65d8b1dc0ff.m3u8",
+      "sourceid": "v7nlxbprzj",
+      "title": "Setting Style",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458df696eda38102818d",
+      "link": "https://embed-ssl.wistia.com/deliveries/45d9d92b0b61d15ee987d629f7cb2ecb6395dd84.m3u8",
+      "sourceid": "qnaiocd93l",
+      "title": "Sidebar Menu",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458df696eda38102818e",
+      "link": "https://embed-ssl.wistia.com/deliveries/13cc3ba1bfdc2dd7be4b62ea2f3fc7a556a753a2.m3u8",
+      "sourceid": "3ncku2j483",
+      "title": "Hover Changes",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458df696eda38102818f",
+      "link": "https://embed-ssl.wistia.com/deliveries/c45e332bdf26f17f012eaf61f4f00f3d32015cb5.m3u8",
+      "sourceid": "d8pv98ax5c",
+      "title": "Configuring Checkbox",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458df696eda381028190",
+      "link": "https://embed-ssl.wistia.com/deliveries/1bd6a3dbd811269cb0492723c61861006d49a82a.m3u8",
+      "sourceid": "ya3w1ztj2c",
+      "title": "What is Bootstrap?",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458df696eda381028191",
+      "link": "https://embed-ssl.wistia.com/deliveries/7b8e8d132b3e071f482830f5ac82ad5b7fe9bf20.m3u8",
+      "sourceid": "2oc6vviqox",
+      "title": "Using Bootstrap",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458df696eda381028192",
+      "link": "https://embed-ssl.wistia.com/deliveries/702ea5ec1fb239efbca43fcd5d9a1d3b77c041ef.m3u8",
+      "sourceid": "ydppso67qm",
+      "title": "Container (Layout)",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458df696eda381028193",
+      "link": "https://embed-ssl.wistia.com/deliveries/6bd9913327ef8f472174daec422188f837f8cd1e.m3u8",
+      "sourceid": "lf6704i5m0",
+      "title": "Button (Component)",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda381028194",
+      "link": "https://embed-ssl.wistia.com/deliveries/ebd26e69f14a7c56b011c700071b4775d53b78d5.m3u8",
+      "sourceid": "67ls7lt5hy",
+      "title": "Badge (Component)",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda381028195",
+      "link": "https://embed-ssl.wistia.com/deliveries/cd882d45ac50690c16470de23a02a164271bff6a.m3u8",
+      "sourceid": "s96543u6u1",
+      "title": "Alert (Component)",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda381028196",
+      "link": "https://embed-ssl.wistia.com/deliveries/bfe5ce854dda26fbbd64f3e9655049bf75dff79c.m3u8",
+      "sourceid": "m9idqe8l4e",
+      "title": "Button Group (Component)",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda381028197",
+      "link": "https://embed-ssl.wistia.com/deliveries/38c2bd0b0188bbbdf2d6424a0533602e2cd37e5c.m3u8",
+      "sourceid": "4cbnxg5gn7",
+      "title": "Navbar (Component)",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda381028198",
+      "link": "https://embed-ssl.wistia.com/deliveries/b1e7ec4c0d68ed9d29d6d8542ba519d62f286012.m3u8",
+      "sourceid": "w0w2e7rlpp",
+      "title": "Card (Component)",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda381028199",
+      "link": "https://embed-ssl.wistia.com/deliveries/4aa0af79f5edcae9daedbd3bcd3068d75e066dc1.m3u8",
+      "sourceid": "k046jdiq4z",
+      "title": "Grid (Layout)",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda38102819a",
+      "link": "https://embed-ssl.wistia.com/deliveries/f5edb5f6a0e3152df8499b36c46d08c1cd114299.m3u8",
+      "sourceid": "hcxka8rlh1",
+      "title": "Grid (Vertical Alignment)",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda38102819b",
+      "link": "https://embed-ssl.wistia.com/deliveries/fda0a7510f53b1908c81ee5ef9d818253e2e009f.m3u8",
+      "sourceid": "4gzqk676pl",
+      "title": "Form Controls in Bootstrap",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda38102819c",
+      "link": "https://embed-ssl.wistia.com/deliveries/f71fda7d41a9bb07815cbadffbab9117e85f7e5a.m3u8",
+      "sourceid": "x0ks3296dj",
+      "title": "Select in Form",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda38102819d",
+      "link": "https://embed-ssl.wistia.com/deliveries/35cfdeeaeed2d61fa68f639c9a66bd3e0277825c.m3u8",
+      "sourceid": "znco4153wc",
+      "title": "Checkbox & Radio in Form",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda38102819e",
+      "link": "https://embed-ssl.wistia.com/deliveries/414ef0552df1a5019fa84be3890a682e61ca8d82.m3u8",
+      "sourceid": "dkl49u5opn",
+      "title": "Form Layout",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281a2",
+      "link": "https://embed-ssl.wistia.com/deliveries/04bc90ab67eb1e3a5ed64e35e6fc66bf46fb5792.m3u8",
+      "sourceid": "uumslsrgnh",
+      "title": "Setting up",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281a3",
+      "link": "https://embed-ssl.wistia.com/deliveries/235a437b13b0f64f216ee07cb2d26a8ed3d8448d.m3u8",
+      "sourceid": "i9m0nxil2p",
+      "title": "Basics",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281a4",
+      "link": "https://embed-ssl.wistia.com/deliveries/bef89a056b6401ec209acc9db7bf37a21e7e8d31.m3u8",
+      "sourceid": "qluvhmth9f",
+      "title": "Layout",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281a5",
+      "link": "https://embed-ssl.wistia.com/deliveries/0565324ea17a28e9f2f43927ba545aeb4f6b7cc1.m3u8",
+      "sourceid": "n1lcytsj79",
+      "title": "Sidebar (Nav)",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281a6",
+      "link": "https://embed-ssl.wistia.com/deliveries/62bbd45b5cb0986aeb64c9b4e0f5ed12d10808a7.m3u8",
+      "sourceid": "tqck86m5nu",
+      "title": "Sidebar (Library)",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281a7",
+      "link": "https://embed-ssl.wistia.com/deliveries/22e1660d2310cc0ddee85a2669d5f3d096595a99.m3u8",
+      "sourceid": "8b38pqjuqb",
+      "title": "Library Boxes",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281a8",
+      "link": "https://embed-ssl.wistia.com/deliveries/c7a5a5347913391d2114b4af5a99e5b073ca17c5.m3u8",
+      "sourceid": "9m1bu3b18m",
+      "title": "Sticky Nav",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281a9",
+      "link": "https://embed-ssl.wistia.com/deliveries/3ba82f2aa574bb6cfeadd541a474c04d2f7d05c0.m3u8",
+      "sourceid": "a310mp3ijl",
+      "title": "Cards",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281aa",
+      "link": "https://embed-ssl.wistia.com/deliveries/7f1d31184a83d8ae6b17892a8fbfc149b3e01d16.m3u8",
+      "sourceid": "kzyrz2f7mt",
+      "title": "Footer Line",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281ab",
+      "link": "https://embed-ssl.wistia.com/deliveries/32927ead548b91f1c768abb492a7cd0be8384d29.m3u8",
+      "sourceid": "v58myl86an",
+      "title": "Setting up Player",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281ac",
+      "link": "https://embed-ssl.wistia.com/deliveries/5bc92f231c5cecc19a0d4a338dda6b9d4690b357.m3u8",
+      "sourceid": "cl4qr2kwch",
+      "title": "Player Controls",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281ad",
+      "link": "https://embed-ssl.wistia.com/deliveries/cf54090e4d6589875a3128154ec06bfbe7a864dc.m3u8",
+      "sourceid": "b488wte9s2",
+      "title": "Playback Bar",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281ae",
+      "link": "https://embed-ssl.wistia.com/deliveries/39d123fb9fc3f825d49ac34edf7f3cfa8241850f.m3u8",
+      "sourceid": "3ae8dn0640",
+      "title": "Tailwind CSS",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281af",
+      "link": "https://embed-ssl.wistia.com/deliveries/d311073343d5607c4f3fa9ffce4962faea438d97.m3u8",
+      "sourceid": "spezzeyl23",
+      "title": "Introduction",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281b0",
+      "link": "https://embed-ssl.wistia.com/deliveries/80236c010442680ca8d288edf1ca7ee7c0d62357.m3u8",
+      "sourceid": "aouktqdc6y",
+      "title": "Using the Console",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281b1",
+      "link": "https://embed-ssl.wistia.com/deliveries/1d9b9eed4b7cdf8c679f135777d238f1c6a53ca6.m3u8",
+      "sourceid": "pvjr5jy0kz",
+      "title": "What is a Variable?",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281b2",
+      "link": "https://embed-ssl.wistia.com/deliveries/b164f01fca036fd99102cbf9660a3793d5b14464.m3u8",
+      "sourceid": "s2w00r77zd",
+      "title": "Data Types in JS",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281b3",
+      "link": "https://embed-ssl.wistia.com/deliveries/e23caf08ced35ade1a70660dc6b0a3e33396f068.m3u8",
+      "sourceid": "v42aah277c",
+      "title": "Numbers in JS",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281b4",
+      "link": "https://embed-ssl.wistia.com/deliveries/2c88ea7023436aaf40e521958fa947087c6bccd1.m3u8",
+      "sourceid": "zk57g1fj0c",
+      "title": "Operations in JS",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281b5",
+      "link": "https://embed-ssl.wistia.com/deliveries/96ed9f92a5aafe77e41f7655bbbf8e1e7870f71d.m3u8",
+      "sourceid": "necswiot09",
+      "title": "NaN in JS",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281b6",
+      "link": "https://embed-ssl.wistia.com/deliveries/ad13b32bb579067c303a500487a030687eb5d9fe.m3u8",
+      "sourceid": "kb6pe3o14h",
+      "title": "Operator Precedence",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281b7",
+      "link": "https://embed-ssl.wistia.com/deliveries/4cc30dfb84dcedad9251ac8a621c18589709ace6.m3u8",
+      "sourceid": "4sfae63dlw",
+      "title": "let, const & var Keywords",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281b8",
+      "link": "https://embed-ssl.wistia.com/deliveries/0154e317402233b67af345584d62eff1344c376b.m3u8",
+      "sourceid": "xu8hc2vjmz",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281b9",
+      "link": "https://embed-ssl.wistia.com/deliveries/5fb351ea1b59c1e60302202b00b941631c455f5f.m3u8",
+      "sourceid": "jssv6lfkhz",
+      "title": "Assignment Operators",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281ba",
+      "link": "https://embed-ssl.wistia.com/deliveries/44254573c360e7f14fbba5fe5a8a5877adc9f968.m3u8",
+      "sourceid": "ja7kn84bre",
+      "title": "Unary Operators",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281bb",
+      "link": "https://embed-ssl.wistia.com/deliveries/f9e11e6e715ba5e9e36ddaeec28b512589b013ff.m3u8",
+      "sourceid": "bojfzt2vbt",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281bc",
+      "link": "https://embed-ssl.wistia.com/deliveries/4efd37b39153d7af960a9c04dbf5bbf7b274edea.m3u8",
+      "sourceid": "mlpss98fqf",
+      "title": "Identifier Rules",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281bd",
+      "link": "https://embed-ssl.wistia.com/deliveries/8a7240b644e2d799fe5855b2010c2f378ee8bbb6.m3u8",
+      "sourceid": "0x53tl2xib",
+      "title": "Boolean in JS",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281be",
+      "link": "https://embed-ssl.wistia.com/deliveries/6e23aeb36990b3ee32af74da57ebb207fffe13f3.m3u8",
+      "sourceid": "c48bixnd5b",
+      "title": "What is TypeScript?",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281bf",
+      "link": "https://embed-ssl.wistia.com/deliveries/fc01c12fd11f1d955a6cd45566040c489388c0f8.m3u8",
+      "sourceid": "yarv2ntb25",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281c0",
+      "link": "https://embed-ssl.wistia.com/deliveries/5f59ef30a413866ee8965b63caf5946804a50300.m3u8",
+      "sourceid": "slbukg4jmp",
+      "title": "String in JS",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281c1",
+      "link": "https://embed-ssl.wistia.com/deliveries/a035743c1ab02014d2c3e9bd467f5191761d7527.m3u8",
+      "sourceid": "u77cj6prp1",
+      "title": "String Indices",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281c2",
+      "link": "https://embed-ssl.wistia.com/deliveries/8b0ad8eef70cc1f9873497d0c361bcbe4e38124c.m3u8",
+      "sourceid": "ltz5meydqk",
+      "title": "null & undefined in JS",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281c3",
+      "link": "https://embed-ssl.wistia.com/deliveries/775409bffc2981abdeab1f1e1cafd25215a6be6d.m3u8",
+      "sourceid": "8z1pf5oge1",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281c4",
+      "link": "https://embed-ssl.wistia.com/deliveries/e374192de33809cf618fcdd8309fd056bcba5196.m3u8",
+      "sourceid": "kuo0d3hya5",
+      "title": "console.log( )",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281c5",
+      "link": "https://embed-ssl.wistia.com/deliveries/551e9809e277ceb4c1e087c28f03b35311abf287.m3u8",
+      "sourceid": "80l9s16hby",
+      "title": "Linking JS File",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281c6",
+      "link": "https://embed-ssl.wistia.com/deliveries/76fc24a4e3bbfd33980c7e4f331d3fa59b4f1c74.m3u8",
+      "sourceid": "fckri8bthj",
+      "title": "Template Literals",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281c7",
+      "link": "https://embed-ssl.wistia.com/deliveries/5fcefed4b0612f2626ea8ad82b2c4e7bef45bae9.m3u8",
+      "sourceid": "gqvoc0xrzz",
+      "title": "Operators in JS",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281c8",
+      "link": "https://embed-ssl.wistia.com/deliveries/faeabb4393343fa4c0d80097e464605c5e075293.m3u8",
+      "sourceid": "vsoagygbge",
+      "title": "Comparison Operators",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281c9",
+      "link": "https://embed-ssl.wistia.com/deliveries/77e33ac7b46c1daf4c15123e815c663a38619987.m3u8",
+      "sourceid": "7699by6t3i",
+      "title": "Comparison for Non-numbers",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281ca",
+      "link": "https://embed-ssl.wistia.com/deliveries/b39f85b74e58a7d723b2680ab6158718517f235f.m3u8",
+      "sourceid": "5x3bdej0ii",
+      "title": "Conditional Statements",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281cb",
+      "link": "https://embed-ssl.wistia.com/deliveries/fcfa22e04650636d681aef93b72be6a9c1894ae0.m3u8",
+      "sourceid": "6avv2atw8g",
+      "title": "if Statement",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281cc",
+      "link": "https://embed-ssl.wistia.com/deliveries/56b1526d949a8b3917b258b0e62cbe0a0fcaf386.m3u8",
+      "sourceid": "99upbn3y23",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281cd",
+      "link": "https://embed-ssl.wistia.com/deliveries/696916b7c583648d7c5f98b8578f81592aca0a35.m3u8",
+      "sourceid": "hfrrpng75e",
+      "title": "else if Statement",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281ce",
+      "link": "https://embed-ssl.wistia.com/deliveries/feb10bd2d7c9ab40cfc668017d5260bd73b872f4.m3u8",
+      "sourceid": "vpqrn82pn1",
+      "title": "else Statement",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281cf",
+      "link": "https://embed-ssl.wistia.com/deliveries/883f650635355a2b6607730acf46ed6a0cd1fa94.m3u8",
+      "sourceid": "k6oxoh4stp",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281d0",
+      "link": "https://embed-ssl.wistia.com/deliveries/94c2df486239b61dc017c10036631feec58c85ed.m3u8",
+      "sourceid": "0rewx2akqs",
+      "title": "Nested if-else",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281d1",
+      "link": "https://embed-ssl.wistia.com/deliveries/d5e1cb8ed14e07e222f54abae455a1b7e9f262a4.m3u8",
+      "sourceid": "0zik6wk7p4",
+      "title": "Logical Operators",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281d2",
+      "link": "https://embed-ssl.wistia.com/deliveries/a6d69b6cd50cca1439114dff25071ec4270be086.m3u8",
+      "sourceid": "wmi3evszyw",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281d3",
+      "link": "https://embed-ssl.wistia.com/deliveries/91f7bc0fbdb93def56d7f3e97fe502ffeb46554f.m3u8",
+      "sourceid": "m3tgtzrixo",
+      "title": "truthy & falsy",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281d4",
+      "link": "https://embed-ssl.wistia.com/deliveries/a33c84c300a5e256ab1aeb84002e3968b04b1c72.m3u8",
+      "sourceid": "snubvpafxf",
+      "title": "Switch Statement",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281d5",
+      "link": "https://embed-ssl.wistia.com/deliveries/c99f18a9c7fe1a12d75f5d5af71d2e5483d99787.m3u8",
+      "sourceid": "sx0i9ya9rw",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281d6",
+      "link": "https://embed-ssl.wistia.com/deliveries/5d0c0d355c7fbd6db2da44836d4d827ee6069f41.m3u8",
+      "sourceid": "gk5tb8t3yv",
+      "title": "Alerts & Prompts",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281d9",
+      "link": "https://embed-ssl.wistia.com/deliveries/97082ccf3ac6f3bc7199835841a1f7f1dc9d8d31.m3u8",
+      "sourceid": "fixsqb2dz3",
+      "title": "String Methods",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281da",
+      "link": "https://embed-ssl.wistia.com/deliveries/bc3efb7c3237575de79391464802551ee72f6e31.m3u8",
+      "sourceid": "kpy4sjltx6",
+      "title": "Trim Method",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281db",
+      "link": "https://embed-ssl.wistia.com/deliveries/4d8fdd2fb6a75b9cf171fa4af5ad2f9cf651cb1c.m3u8",
+      "sourceid": "kfihlycv75",
+      "title": "Strings are Immutable in JS",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281dc",
+      "link": "https://embed-ssl.wistia.com/deliveries/229021d901fd5da64b0bd9e395e7c3292ce35506.m3u8",
+      "sourceid": "f3q6uegu4z",
+      "title": "ToUpperCase and ToLowerCase",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281dd",
+      "link": "https://embed-ssl.wistia.com/deliveries/3bb9d2187439dc927d8d7a9fae3965939fd788a3.m3u8",
+      "sourceid": "wjlt3cyp60",
+      "title": "Methods with Arguments - indexOf",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281de",
+      "link": "https://embed-ssl.wistia.com/deliveries/8a0c6e9bbbffcd09a5feaf3d51cae9f2bd4395e0.m3u8",
+      "sourceid": "t1aeogbktm",
+      "title": "Method Chaining",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281df",
+      "link": "https://embed-ssl.wistia.com/deliveries/7f07fad4f32b25807c6752a2e4b3703e7d1c082b.m3u8",
+      "sourceid": "k77jrv6pyy",
+      "title": "Slice Method",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281e0",
+      "link": "https://embed-ssl.wistia.com/deliveries/e1a0b0cd9633db1842e14845a8c38e1bc265794d.m3u8",
+      "sourceid": "s19jr3ob8f",
+      "title": "Replace & Repeat Method",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281e1",
+      "link": "https://embed-ssl.wistia.com/deliveries/0b92e0c269f9026f6df4d5afc62f1090678ba828.m3u8",
+      "sourceid": "temesnvdzx",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281e2",
+      "link": "https://embed-ssl.wistia.com/deliveries/8590256fd6ecedc9191ede541cd9d927a44feff1.m3u8",
+      "sourceid": "c8qvyjho10",
+      "title": "Array (Data Structure)",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281e3",
+      "link": "https://embed-ssl.wistia.com/deliveries/0a8d45c6417d1559c304bf41746575235e220524.m3u8",
+      "sourceid": "5im0cay2dl",
+      "title": "Visualizing Arrays",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281e4",
+      "link": "https://embed-ssl.wistia.com/deliveries/4ea352b2853795693bde5c2bc3ea0720cc1c5d35.m3u8",
+      "sourceid": "5im7vvucga",
+      "title": "Creating Arrays",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281e5",
+      "link": "https://embed-ssl.wistia.com/deliveries/e723a7ff3d2c653ba45ab82db772b7c243bb9bdf.m3u8",
+      "sourceid": "oiljvqqp67",
+      "title": "Arrays are Mutable",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ef696eda3810281e6",
+      "link": "https://embed-ssl.wistia.com/deliveries/4b18b14a1b28171b597aee63ebe45beee8b5edf8.m3u8",
+      "sourceid": "en6sua4gny",
+      "title": "Array Methods",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ff696eda3810281e7",
+      "link": "https://embed-ssl.wistia.com/deliveries/9f609f61525d7fc02a5ae737a95631560acc9cd6.m3u8",
+      "sourceid": "ocb9m0tryx",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ff696eda3810281e8",
+      "link": "https://embed-ssl.wistia.com/deliveries/6cbcefd6abfffd7de332e8baf160c322d2e69841.m3u8",
+      "sourceid": "vdz4tg2bvq",
+      "title": "indexOf & includes Method",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ff696eda3810281e9",
+      "link": "https://embed-ssl.wistia.com/deliveries/c28792a3b9888b961b3a4fd5675a47964f831b5d.m3u8",
+      "sourceid": "lbdu1j6nmp",
+      "title": "Concatenation & Reverse",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ff696eda3810281ea",
+      "link": "https://embed-ssl.wistia.com/deliveries/c82ae381ec0482b42ebbbfe6d8b390171d52b722.m3u8",
+      "sourceid": "sid788ij1k",
+      "title": "Slice in Arrays",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ff696eda3810281eb",
+      "link": "https://embed-ssl.wistia.com/deliveries/13189e8dfb2fc7a7762ac10bfdd004d029df62ba.m3u8",
+      "sourceid": "myw1xehr7b",
+      "title": "Splice in Arrays",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ff696eda3810281ec",
+      "link": "https://embed-ssl.wistia.com/deliveries/46c89b6c508a36262088e853a643cbd1c61e8f2b.m3u8",
+      "sourceid": "bg4yanglhz",
+      "title": "Sort in Arrays",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ff696eda3810281ed",
+      "link": "https://embed-ssl.wistia.com/deliveries/0bc77825a16e53c47c8509f481f759de629ec6ec.m3u8",
+      "sourceid": "icnazfg2h8",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ff696eda3810281ee",
+      "link": "https://embed-ssl.wistia.com/deliveries/2ab72fc446ab355780cd3dabedd5b5c21983da34.m3u8",
+      "sourceid": "k58d4l1chg",
+      "title": "Arrays References",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ff696eda3810281ef",
+      "link": "https://embed-ssl.wistia.com/deliveries/1de29cb12d3296fb98639325a0d6a113d731b7dc.m3u8",
+      "sourceid": "8t6noedw1d",
+      "title": "Constant Arrays",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ff696eda3810281f0",
+      "link": "https://embed-ssl.wistia.com/deliveries/d045407d313e84d7262a95b74e2175ecf61fbf19.m3u8",
+      "sourceid": "fzcfpgxvpq",
+      "title": "Nested Arrays",
+      "type": "wistia"
+    },
+    {
+      "id": "6930458ff696eda3810281f1",
+      "link": "https://embed-ssl.wistia.com/deliveries/d6be6020199ff69dcf399f43421240c9cf9a043f.m3u8",
+      "sourceid": "gq1t27s6lc",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef69b2aac8683083cf4",
+      "link": "https://embed-ssl.wistia.com/deliveries/898e0ab54f73e70b8e5ba28fa36bb27bbded5d22.m3u8",
+      "sourceid": "7i14z21dbl",
+      "title": "for Loops",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef69b2aac8683083cf5",
+      "link": "https://embed-ssl.wistia.com/deliveries/de512dcbc913fbc122ad13c14031dfa5d6e07d86.m3u8",
+      "sourceid": "c4u36wce46",
+      "title": "Dry Run",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef69b2aac8683083cf6",
+      "link": "https://embed-ssl.wistia.com/deliveries/b15b0804f0a29eaab2a82b1fa07c1fe38206e17b.m3u8",
+      "sourceid": "94k4bzm7y6",
+      "title": "Print Odd Numbers",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef69b2aac8683083cf7",
+      "link": "https://embed-ssl.wistia.com/deliveries/5f07c98d3e93bdd0c07d3e2b952b5df6f8935f51.m3u8",
+      "sourceid": "sxbimkb281",
+      "title": "Print Even Numbers",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef69b2aac8683083cf8",
+      "link": "https://embed-ssl.wistia.com/deliveries/6a04688c285bc329ef503c9e9193ce444a0dbce8.m3u8",
+      "sourceid": "vstfo6llzk",
+      "title": "Infinite Loops",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef69b2aac8683083cf9",
+      "link": "https://embed-ssl.wistia.com/deliveries/3720408f16bf93af4f4bb70c7c5855618fb54131.m3u8",
+      "sourceid": "mi1kpli62h",
+      "title": "Print Multiplication Table",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef69b2aac8683083cfa",
+      "link": "https://embed-ssl.wistia.com/deliveries/7c76f6c4e6124c6f2314da7675226894912e1e48.m3u8",
+      "sourceid": "0swaeryh3h",
+      "title": "Nested for Loop",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef69b2aac8683083cfb",
+      "link": "https://embed-ssl.wistia.com/deliveries/31f6f67d72cef24aa1f565ed2a5d399455302ed2.m3u8",
+      "sourceid": "deytf5rvwa",
+      "title": "while Loops",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef69b2aac8683083cfc",
+      "link": "https://embed-ssl.wistia.com/deliveries/8125b4117cf4be6495ede9a13a7035c674d83d12.m3u8",
+      "sourceid": "cuj1e21djd",
+      "title": "Favorite Movie",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef69b2aac8683083cfd",
+      "link": "https://embed-ssl.wistia.com/deliveries/ed3143935e2cdd56ff961ad5844e0d4a2237cfb3.m3u8",
+      "sourceid": "095yz04e43",
+      "title": "break Keyword",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef69b2aac8683083cfe",
+      "link": "https://embed-ssl.wistia.com/deliveries/ca185baf8b850164152ad203ec1b099f8b192426.m3u8",
+      "sourceid": "qg4nrygin3",
+      "title": "Loops with Arrays",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef69b2aac8683083cff",
+      "link": "https://embed-ssl.wistia.com/deliveries/7045189ed5fd0c704873b9f108c56a8ded0928c7.m3u8",
+      "sourceid": "s43z6stjju",
+      "title": "Loops with Nested Arrays",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef69b2aac8683083d00",
+      "link": "https://embed-ssl.wistia.com/deliveries/b2eca2c32a7505d9072eada8e8fc653125096b55.m3u8",
+      "sourceid": "vobqhybtu0",
+      "title": "for-of Loops",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef69b2aac8683083d01",
+      "link": "https://embed-ssl.wistia.com/deliveries/152ca8cb7b21cf1db3837092ba6a07bce25c4886.m3u8",
+      "sourceid": "ul49d8r61l",
+      "title": "Nested for-of Loop",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef69b2aac8683083d02",
+      "link": "https://embed-ssl.wistia.com/deliveries/b19775eaba0347820b3dd73ad91ed72e67366249.m3u8",
+      "sourceid": "zspnvru0ir",
+      "title": "Todo App (only JS)",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef69b2aac8683083d05",
+      "link": "https://embed-ssl.wistia.com/deliveries/42da2f402308b7f773c02f3b2d9fc0aa2fed45ba.m3u8",
+      "sourceid": "53motfxpby",
+      "title": "Object Literals",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef69b2aac8683083d06",
+      "link": "https://embed-ssl.wistia.com/deliveries/673dd251cc45995e8d1810d8e537b793451d264b.m3u8",
+      "sourceid": "x6c9szistw",
+      "title": "Creating Object Literals",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef69b2aac8683083d07",
+      "link": "https://embed-ssl.wistia.com/deliveries/fc34b6536c37f9f3db8a1895c4c150ed8639bdd8.m3u8",
+      "sourceid": "j47zfwr5tt",
+      "title": "Creating a Post",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef69b2aac8683083d08",
+      "link": "https://embed-ssl.wistia.com/deliveries/78746578b012c90a3056814b9f3d5cdf008d0c94.m3u8",
+      "sourceid": "oy9itj4mov",
+      "title": "Get Values",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef69b2aac8683083d09",
+      "link": "https://embed-ssl.wistia.com/deliveries/9fb909eb73776500ec6bcde460ae144a87efceb6.m3u8",
+      "sourceid": "hp1ouxa7g2",
+      "title": "Conversion in Get Values",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d0a",
+      "link": "https://embed-ssl.wistia.com/deliveries/9f5250f3a424f75b0be33d73d50b6b9396ea3f9e.m3u8",
+      "sourceid": "tww1vlti0e",
+      "title": "Add / Update Values",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d0b",
+      "link": "https://embed-ssl.wistia.com/deliveries/64be1c2c0d379ed8aa6e42e25f91263649f8cd10.m3u8",
+      "sourceid": "365acm96l9",
+      "title": "Nested Objects",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d0c",
+      "link": "https://embed-ssl.wistia.com/deliveries/8a1c4ddcebc5e6ef7898995576ae5f0ef20e8320.m3u8",
+      "sourceid": "m3o8z64qol",
+      "title": "Array of Objects",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d0d",
+      "link": "https://embed-ssl.wistia.com/deliveries/7c78ed9104d575980d6d92c0254d52aa855f66c0.m3u8",
+      "sourceid": "n7heozkqcb",
+      "title": "Math Object",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d0e",
+      "link": "https://embed-ssl.wistia.com/deliveries/b8325237a2cc299519770cd3f4448dba1916e827.m3u8",
+      "sourceid": "za6tz6puje",
+      "title": "Random Integers",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d0f",
+      "link": "https://embed-ssl.wistia.com/deliveries/5082525a2d590734653bf431dfd8ca186f75af01.m3u8",
+      "sourceid": "l09ld8zmjz",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d10",
+      "link": "https://embed-ssl.wistia.com/deliveries/5807d904c1df23fa9c53dff7fcd948b5075a9e6b.m3u8",
+      "sourceid": "o8o60tkiru",
+      "title": "Guessing Game",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d13",
+      "link": "https://embed-ssl.wistia.com/deliveries/b5296911c6d586bb86b11ef4f7383c6e5afceff4.m3u8",
+      "sourceid": "rhh5nuag70",
+      "title": "What are functions?",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d14",
+      "link": "https://embed-ssl.wistia.com/deliveries/dcf31a09db1755c641c0c71d725ef0fee36f6618.m3u8",
+      "sourceid": "b32i8uz2v2",
+      "title": "Practice Qs1",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d15",
+      "link": "https://embed-ssl.wistia.com/deliveries/7c423dd73a5b02bbdf0a0327f177657fcda88d61.m3u8",
+      "sourceid": "o4khmj8suj",
+      "title": "Practice Qs 2",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d16",
+      "link": "https://embed-ssl.wistia.com/deliveries/6a6467288a2d074c4ab853daf0813c9e2e320165.m3u8",
+      "sourceid": "gcm8d20j7g",
+      "title": "Functions with Arguments",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d17",
+      "link": "https://embed-ssl.wistia.com/deliveries/48ae8bd953892cddddd5a73de66ad671fc46a645.m3u8",
+      "sourceid": "m6p1o3wgm4",
+      "title": "Practice Qs 3",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d18",
+      "link": "https://embed-ssl.wistia.com/deliveries/bb631cd6907632753813ae1807ac5639a30d40d5.m3u8",
+      "sourceid": "6fbrl1rgeh",
+      "title": "Practice Qs 4",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d19",
+      "link": "https://embed-ssl.wistia.com/deliveries/6782ac77773cd983370401dcb292c9062b7f979f.m3u8",
+      "sourceid": "4hh25d7rmk",
+      "title": "return Keyword",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d1a",
+      "link": "https://embed-ssl.wistia.com/deliveries/264e22cb3959b1e6496c20021c1f75cdac76fca0.m3u8",
+      "sourceid": "hssjd95lvw",
+      "title": "Practice Qs 5",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d1b",
+      "link": "https://embed-ssl.wistia.com/deliveries/7c2a5506e389659735565b95d309a495f8d0aa28.m3u8",
+      "sourceid": "hh4r8iqawd",
+      "title": "Practice Qs 6",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d1c",
+      "link": "https://embed-ssl.wistia.com/deliveries/34c8de9673af26ea9fb82a32889ee1a94698cc38.m3u8",
+      "sourceid": "tdbg7v6ze9",
+      "title": "What is Scope?",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d1d",
+      "link": "https://embed-ssl.wistia.com/deliveries/deba4327a758713331e347813b915c51b465410c.m3u8",
+      "sourceid": "ya7mc0suvd",
+      "title": "Block Scope",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d1e",
+      "link": "https://embed-ssl.wistia.com/deliveries/a51dc55a75ac4dc89ad5f70087d613132d762bf2.m3u8",
+      "sourceid": "vb5rfli99i",
+      "title": "Lexical Scope",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d1f",
+      "link": "https://embed-ssl.wistia.com/deliveries/43ac5edd3a0feab57e9fac44bff78acef1a01e06.m3u8",
+      "sourceid": "bc69qbesxw",
+      "title": "Practice Qs 7",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d20",
+      "link": "https://embed-ssl.wistia.com/deliveries/89c4955b073c693feab593a6952e54b4a6be8fc6.m3u8",
+      "sourceid": "e8x627i65v",
+      "title": "Functions Expressions",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d21",
+      "link": "https://embed-ssl.wistia.com/deliveries/2506e65a47ac5bba5531b8150293fd39d840e133.m3u8",
+      "sourceid": "hq0lt0wny7",
+      "title": "Higher Order Functions",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d22",
+      "link": "https://embed-ssl.wistia.com/deliveries/5bc60a74ade7f16688a925beca0c19797d9438d1.m3u8",
+      "sourceid": "2pg5ecbzil",
+      "title": "Higher Order Functions (Returns)",
+      "type": "wistia"
+    },
+    {
+      "id": "6942bef79b2aac8683083d23",
+      "link": "https://embed-ssl.wistia.com/deliveries/831ce3301ec3fae09abc7dd4cd358762b2939ebe.m3u8",
+      "sourceid": "rrf2hhc8y1",
+      "title": "Methods",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092334",
+      "link": "https://embed-ssl.wistia.com/deliveries/9f496e16de83165712e32e0e284240b71a02818a.m3u8",
+      "sourceid": "mzs9nim1qy",
+      "title": "'this' in JavaScript",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092335",
+      "link": "https://embed-ssl.wistia.com/deliveries/cface943c43a09ae9c2b6d383f017c8726239db5.m3u8",
+      "sourceid": "3zgecrii73",
+      "title": "Try & Catch",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092336",
+      "link": "https://embed-ssl.wistia.com/deliveries/73907e9b2359f0302edc09776c8b3d51196fdd8d.m3u8",
+      "sourceid": "izabtcgf32",
+      "title": "Arrow Functions",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092337",
+      "link": "https://embed-ssl.wistia.com/deliveries/c146e0c859d4a4e4a394d6ee04013f67f01c5720.m3u8",
+      "sourceid": "6szusil3ox",
+      "title": "Implicit Return in Arrow Functions",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092338",
+      "link": "https://embed-ssl.wistia.com/deliveries/687742d259a3d7b6c4488225469b4c2b0ec5591e.m3u8",
+      "sourceid": "kz5398rjwr",
+      "title": "Set TimeOut Function",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092339",
+      "link": "https://embed-ssl.wistia.com/deliveries/1100cd630e75ddb33bd4e57bfed9f8782cec54c5.m3u8",
+      "sourceid": "6i13turqzg",
+      "title": "Set Interval Function",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c91909233a",
+      "link": "https://embed-ssl.wistia.com/deliveries/d1548e5adc27088879e34d48399a5403592e7236.m3u8",
+      "sourceid": "f74yd2uq0q",
+      "title": "this with Arrow Functions",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c91909233b",
+      "link": "https://embed-ssl.wistia.com/deliveries/ca2088528a5c8a1051a684ca65925e35d12e4a93.m3u8",
+      "sourceid": "58p8fd8uy2",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c91909233e",
+      "link": "https://embed-ssl.wistia.com/deliveries/dc89d3cb4f121f3a5a98b34675a02e53c0b8b385.m3u8",
+      "sourceid": "mtokve0os2",
+      "title": "Array Methods",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c91909233f",
+      "link": "https://embed-ssl.wistia.com/deliveries/03268b312d690d5113a8cc4ff15e39c7186d2144.m3u8",
+      "sourceid": "6ocbv2c26d",
+      "title": "Map & Filter",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092340",
+      "link": "https://embed-ssl.wistia.com/deliveries/993cf68ae9e19c425a716ccf0ecb402d6b0a4470.m3u8",
+      "sourceid": "eb0meiwv9q",
+      "title": "Every & Sum",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092341",
+      "link": "https://embed-ssl.wistia.com/deliveries/1d084443ff82379d5d6c4ae6ad7724d2ac8ed2ea.m3u8",
+      "sourceid": "jb64dom6hu",
+      "title": "Reduce Method",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092342",
+      "link": "https://embed-ssl.wistia.com/deliveries/0453eb81afc3cb8e91dca1f1cb3d8cd377e08a78.m3u8",
+      "sourceid": "ox3f2qz6b7",
+      "title": "Maximum in Array",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092343",
+      "link": "https://embed-ssl.wistia.com/deliveries/4d3210ac8e80499a4fb04855868c31ad48e781f8.m3u8",
+      "sourceid": "hmdib7167x",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092344",
+      "link": "https://embed-ssl.wistia.com/deliveries/1bcb2249c17cedbeeaa1f090b74187a5f9ed5d2d.m3u8",
+      "sourceid": "fwvvobppyq",
+      "title": "Default Parameters",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092345",
+      "link": "https://embed-ssl.wistia.com/deliveries/bf879a527af1323a4322697bd493664f9b944769.m3u8",
+      "sourceid": "ks4d3rueo9",
+      "title": "Spread",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092346",
+      "link": "https://embed-ssl.wistia.com/deliveries/b31a3fb1762d7dfb81455bb6510117854b3cc93c.m3u8",
+      "sourceid": "4c82s2pei0",
+      "title": "Spread (Array Literals)",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092347",
+      "link": "https://embed-ssl.wistia.com/deliveries/274ce9a86d3fca2c54ddb90622e35a718856acf3.m3u8",
+      "sourceid": "05mwxhjjjg",
+      "title": "Spread (Object Literals)",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092348",
+      "link": "https://embed-ssl.wistia.com/deliveries/0bfbd6c0955d1e66c3200df87e22353876e1bf04.m3u8",
+      "sourceid": "ksnbajccdh",
+      "title": "Rest",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092349",
+      "link": "https://embed-ssl.wistia.com/deliveries/b62940d6a8d22f4affa313d3779a3ca80d07d133.m3u8",
+      "sourceid": "lx58f9r5co",
+      "title": "Destructuring",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c91909234a",
+      "link": "https://embed-ssl.wistia.com/deliveries/becb3b91265a64c6f23fc23803e911cc419215fd.m3u8",
+      "sourceid": "2r06xj8hxa",
+      "title": "Destructuring (Objects)",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c91909234d",
+      "link": "https://embed-ssl.wistia.com/deliveries/10bfee17cecacc0b21783567e54a0ffc9708d4f1.m3u8",
+      "sourceid": "lgszqgmngu",
+      "title": "Introduction",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c91909234e",
+      "link": "https://embed-ssl.wistia.com/deliveries/1a1af25ec40f1109586f383f889ee075c985987f.m3u8",
+      "sourceid": "nv7qaibtnw",
+      "title": "What is DOM?",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c91909234f",
+      "link": "https://embed-ssl.wistia.com/deliveries/5bb8d8979779faa4462cbf6e8e992ab15daba10e.m3u8",
+      "sourceid": "j1ll02ifq0",
+      "title": "Download Starter Code",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092351",
+      "link": "https://embed-ssl.wistia.com/deliveries/0a2feae6c7d15eef3794bb6ba68bd4146b0f59d7.m3u8",
+      "sourceid": "5kgm5vr4g6",
+      "title": "Selecting Element by ID",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092352",
+      "link": "https://embed-ssl.wistia.com/deliveries/dfa1335f86c70c567667899450f784266326f76b.m3u8",
+      "sourceid": "a2tzbv4avl",
+      "title": "Selecting Elements by Class Name",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092353",
+      "link": "https://embed-ssl.wistia.com/deliveries/abfc86804ab183a8e0d6b67583b1ae53cdd45623.m3u8",
+      "sourceid": "t9mxsqdt1t",
+      "title": "Selecting Elements by Tag Name",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092354",
+      "link": "https://embed-ssl.wistia.com/deliveries/4afd9cf783029d14c889c243763ac07f35635ce1.m3u8",
+      "sourceid": "khn6kqza30",
+      "title": "Query Selectors",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092355",
+      "link": "https://embed-ssl.wistia.com/deliveries/9e6ca561003065f5f5c42194fa5235270bfb67e0.m3u8",
+      "sourceid": "ao1u2c44uo",
+      "title": "Setting Content in Objects",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092356",
+      "link": "https://embed-ssl.wistia.com/deliveries/f5ad6c7192b1fa4d42791fca33af85cb55e9dfc0.m3u8",
+      "sourceid": "pgnhuu7b5e",
+      "title": "Manipulating Attributes",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092357",
+      "link": "https://embed-ssl.wistia.com/deliveries/da884c5bf9b4a434b7edbaf6218b742cfb5a80fb.m3u8",
+      "sourceid": "2f3aijk4qa",
+      "title": "Manipulating Style (with style attribute)",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092358",
+      "link": "https://embed-ssl.wistia.com/deliveries/879901a2b90bc10c077f59ffe384614347498aba.m3u8",
+      "sourceid": "p406jnjc7e",
+      "title": "classList Property",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092359",
+      "link": "https://embed-ssl.wistia.com/deliveries/ba3b824de6ebf2a474468ac082ebb2641f03d7dd.m3u8",
+      "sourceid": "mr25nni8p0",
+      "title": "Navigation on Page",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c91909235a",
+      "link": "https://embed-ssl.wistia.com/deliveries/df3c39747903e54f75404729bba07aeb52afd3d0.m3u8",
+      "sourceid": "8bcc7wsid2",
+      "title": "Adding Elements on Page",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c91909235b",
+      "link": "https://embed-ssl.wistia.com/deliveries/cc59b763de3288d2ec483f8bc89e84b1ca94f938.m3u8",
+      "sourceid": "2t70g5ap7m",
+      "title": "Removing Elements from Page",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c91909235c",
+      "link": "https://embed-ssl.wistia.com/deliveries/d494307f776fd111ddc13f9d64f97f4c4ff70f79.m3u8",
+      "sourceid": "jaxo1yisza",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c91909235f",
+      "link": "https://embed-ssl.wistia.com/deliveries/4ab61006ff97fda429f404ac8bb2cccaa01f26b4.m3u8",
+      "sourceid": "7lt225s1of",
+      "title": "DOM Events",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092360",
+      "link": "https://embed-ssl.wistia.com/deliveries/f425eda1a4022b5025d42e0dfef2120b8edbe8c6.m3u8",
+      "sourceid": "uy8peynijb",
+      "title": "Mouse/ Pointer Events",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092361",
+      "link": "https://embed-ssl.wistia.com/deliveries/d47bda664a4bee95d75dc9f1906b0ef1c6a4ed86.m3u8",
+      "sourceid": "6jd0qicega",
+      "title": "Event Listeners",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092362",
+      "link": "https://embed-ssl.wistia.com/deliveries/03b9ad45a9bacb4f99ad83d83c6b0306e5d68c43.m3u8",
+      "sourceid": "avydne6clt",
+      "title": "Activity",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092363",
+      "link": "https://embed-ssl.wistia.com/deliveries/5c08f88bb8935b0f2b1b419f670ef0e66d1fb297.m3u8",
+      "sourceid": "q2isv9b2l2",
+      "title": "Event Listeners for Elements",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092364",
+      "link": "https://embed-ssl.wistia.com/deliveries/1b5bb1dab6b4fb2ea2a01fe5bded74b43b70900e.m3u8",
+      "sourceid": "bmexbtupxx",
+      "title": "this in Event Listeners",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092365",
+      "link": "https://embed-ssl.wistia.com/deliveries/b2f8e1ef1ddf1b50a63678c81d4627ecf6365d8a.m3u8",
+      "sourceid": "9sq0oxdkot",
+      "title": "Keyboard Events",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092366",
+      "link": "https://embed-ssl.wistia.com/deliveries/47a6ac1c77cdb64a3007c772d50af1b6d6a5f5a7.m3u8",
+      "sourceid": "263clup8qt",
+      "title": "Form Events",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092367",
+      "link": "https://embed-ssl.wistia.com/deliveries/a333804c85b0e97b64bde68476a54bc91ecac44e.m3u8",
+      "sourceid": "ftal1nos5l",
+      "title": "Extracting Form Data",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092368",
+      "link": "https://embed-ssl.wistia.com/deliveries/0c9057e94c809d8224b38a5253cd2463bc3d0dd9.m3u8",
+      "sourceid": "v1yddjbq8m",
+      "title": "More Events",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c91909236a",
+      "link": "https://embed-ssl.wistia.com/deliveries/09e4265c2c70215967cebc214e698a2931571a11.m3u8",
+      "sourceid": "blh2uasyr1",
+      "title": "Event Bubbling",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c91909236b",
+      "link": "https://embed-ssl.wistia.com/deliveries/b8463611401e94280d56eecd01487087924c8289.m3u8",
+      "sourceid": "z3n8y8ouh8",
+      "title": "Building Todo with DOM",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c91909236c",
+      "link": "https://embed-ssl.wistia.com/deliveries/81f2c5dbf08d82067165dd8dacbe60e27f26754e.m3u8",
+      "sourceid": "h52kttl5xg",
+      "title": "Event Delegation",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c91909236e",
+      "link": "https://embed-ssl.wistia.com/deliveries/231f87d1e2c915300e10420cbcbde3a712e910e2.m3u8",
+      "sourceid": "2bd44ya7px",
+      "title": "Setting up Project",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c91909236f",
+      "link": "https://embed-ssl.wistia.com/deliveries/430f413186ec87c428dd12c51cba35b92f5fce3d.m3u8",
+      "sourceid": "ke1c4rasko",
+      "title": "Start Game",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092370",
+      "link": "https://embed-ssl.wistia.com/deliveries/c54eb1a3122ab67a915d69ba8dbff4b964824f5a.m3u8",
+      "sourceid": "0fkpaqmb1p",
+      "title": "Flash Buttons & Level Up",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092371",
+      "link": "https://embed-ssl.wistia.com/deliveries/1f97eee09b5ac452374d2c3b132451ea36ecbfdf.m3u8",
+      "sourceid": "jcknmculbi",
+      "title": "Button Event Listeners",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092372",
+      "link": "https://embed-ssl.wistia.com/deliveries/eb39a8629d24f5537fe388e8e3c83a9e115fb29a.m3u8",
+      "sourceid": "099ud0m1mb",
+      "title": "Matching Sequence",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa677fa8840c919092373",
+      "link": "https://embed-ssl.wistia.com/deliveries/75369096ae9dc871b00d8c3b9e6e557fc44b6194.m3u8",
+      "sourceid": "3m01e16bug",
+      "title": "Reset Game",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c919092374",
+      "link": "https://embed-ssl.wistia.com/deliveries/681f91bc2fe3fb10b317dd0e5072a328e8c9bd15.m3u8",
+      "sourceid": "ia7mqjffkt",
+      "title": "Display Score",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c919092375",
+      "link": "https://embed-ssl.wistia.com/deliveries/a1926a027a0e67a928c6863cf0894bf5c55a1fb6.m3u8",
+      "sourceid": "w0h2vuor6p",
+      "title": "JS Call Stack",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c919092376",
+      "link": "https://embed-ssl.wistia.com/deliveries/50b50651d1dd1c75133238b6f9977cfa9207d03c.m3u8",
+      "sourceid": "1ctzendqpj",
+      "title": "Visualizing the Call stack",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c919092377",
+      "link": "https://embed-ssl.wistia.com/deliveries/0193403dac9b24f75bf945c71ae54b6d35280398.m3u8",
+      "sourceid": "kdy2iif0cv",
+      "title": "Breakpoints",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c919092378",
+      "link": "https://embed-ssl.wistia.com/deliveries/fa7aeaa0b1da77ff25de3710cb0f0b27c5a8494c.m3u8",
+      "sourceid": "6i4encngh4",
+      "title": "JS is Single Threaded",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c919092379",
+      "link": "https://embed-ssl.wistia.com/deliveries/908fb72f0dd21d799c965bd531f23d9053a7d3e1.m3u8",
+      "sourceid": "6b9alrasfm",
+      "title": "Callback Hell",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c91909237a",
+      "link": "https://embed-ssl.wistia.com/deliveries/731a663d124e52edaa9a5223d2fc73848ef28e4e.m3u8",
+      "sourceid": "5zzbpvemzh",
+      "title": "Setting up for Promises",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c91909237b",
+      "link": "https://embed-ssl.wistia.com/deliveries/b5dfb9b23afc63599133ffb012beafe2cd12df29.m3u8",
+      "sourceid": "i7v5zyx4p3",
+      "title": "Refactoring with Promises",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c91909237c",
+      "link": "https://embed-ssl.wistia.com/deliveries/5c88e56726f071b45f50757ef3a202ef582be117.m3u8",
+      "sourceid": "oe8qez31mk",
+      "title": "then( ) and catch( ) methods",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c91909237d",
+      "link": "https://embed-ssl.wistia.com/deliveries/d145cf5ccd9f7b21e667a0cd4bd946cdae524c8a.m3u8",
+      "sourceid": "ou1bq9zd0j",
+      "title": "Promise chaining",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c91909237e",
+      "link": "https://embed-ssl.wistia.com/deliveries/27544eef88731f12cefd4ab2fcecc750a18a98b8.m3u8",
+      "sourceid": "9t7vkitwn4",
+      "title": "Results & Errors in Promises",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c91909237f",
+      "link": "https://embed-ssl.wistia.com/deliveries/011c7cea03664b03cf2bcf111e5bdeb2b38bd27b.m3u8",
+      "sourceid": "hh6mt3q7xn",
+      "title": "Refactoring old code",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c919092380",
+      "link": "https://embed-ssl.wistia.com/deliveries/914ffad29e90eda2a30da41f8e209e3069e5645c.m3u8",
+      "sourceid": "00xw4wu9cp",
+      "title": "async Functions",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c919092381",
+      "link": "https://embed-ssl.wistia.com/deliveries/128e1dcb42e256bb2c0676dd09b215104ba681e1.m3u8",
+      "sourceid": "qip2yrmu12",
+      "title": "await Keyword",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c919092382",
+      "link": "https://embed-ssl.wistia.com/deliveries/921581c34056d7b84a314a260c2c5047075dca96.m3u8",
+      "sourceid": "medwex4706",
+      "title": "Handing Rejections",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c919092383",
+      "link": "https://embed-ssl.wistia.com/deliveries/89345bc2fed0e8c491fd3b0dcd1e718b53951d8a.m3u8",
+      "sourceid": "e5z6bj5njm",
+      "title": "What is an API?",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c919092384",
+      "link": "https://embed-ssl.wistia.com/deliveries/1a24b615033b26805411fb10f5beb3d8629d13db.m3u8",
+      "sourceid": "qezu8jeuc6",
+      "title": "Accessing some APIs",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c919092385",
+      "link": "https://embed-ssl.wistia.com/deliveries/0f84d42eff6eb9597478a3ef9649cf45645eaf27.m3u8",
+      "sourceid": "8hdgoxtfhm",
+      "title": "What is JSON?",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c919092386",
+      "link": "https://embed-ssl.wistia.com/deliveries/463fb7a3a81f6ed99f78fd0f4f8249a08483bf9b.m3u8",
+      "sourceid": "k5mmnc5me0",
+      "title": "Accessing JSON data",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c919092387",
+      "link": "https://embed-ssl.wistia.com/deliveries/23322b8d956739fbcc29b8d97734248ab25eb6bc.m3u8",
+      "sourceid": "93k4wmc5nq",
+      "title": "API Testing Tools",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c919092388",
+      "link": "https://embed-ssl.wistia.com/deliveries/47e731f778e084aa1602077f4e7cf232ad7cb8a1.m3u8",
+      "sourceid": "edwbdjwiua",
+      "title": "What is Ajax?",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c919092389",
+      "link": "https://embed-ssl.wistia.com/deliveries/36e5699ca1992429af66619f0d1335a21f7962c1.m3u8",
+      "sourceid": "pmt2rfbo3g",
+      "title": "Https Verbs",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c91909238a",
+      "link": "https://embed-ssl.wistia.com/deliveries/dbdc837bbe767af867ba3f0420bca624873acfe3.m3u8",
+      "sourceid": "szz3soo9gu",
+      "title": "Status Codes",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c91909238b",
+      "link": "https://embed-ssl.wistia.com/deliveries/66fb8c3e7a71d3b6641c47da767bcc5daf1403f2.m3u8",
+      "sourceid": "zgfpx294gw",
+      "title": "Adding Information in URLs",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c91909238c",
+      "link": "https://embed-ssl.wistia.com/deliveries/e04aed6e108fd3ba5b7ded957054b4ce94408b47.m3u8",
+      "sourceid": "nsc02nqtmm",
+      "title": "Https Headers",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c91909238d",
+      "link": "https://embed-ssl.wistia.com/deliveries/4224dc279c4f84f7934575422c6cffca98432558.m3u8",
+      "sourceid": "ii8g0u890o",
+      "title": "Our First API request",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c91909238e",
+      "link": "https://embed-ssl.wistia.com/deliveries/8b5965e8ce8d95a3ccf43c9d16e91f06d23513d1.m3u8",
+      "sourceid": "daxqokiizp",
+      "title": "Using Fetch with async-await",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c91909238f",
+      "link": "https://embed-ssl.wistia.com/deliveries/72a4cd58198c5018d3c7b57a26b02711d41f795c.m3u8",
+      "sourceid": "vhs1y9td7y",
+      "title": "Using Axios",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c919092390",
+      "link": "https://embed-ssl.wistia.com/deliveries/4445129685886335c9ca90fe69b8765f47b1e017.m3u8",
+      "sourceid": "2o513nq034",
+      "title": "DogPictures API",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c919092391",
+      "link": "https://embed-ssl.wistia.com/deliveries/15eeac491716dc8f60073b150c087b556e956de9.m3u8",
+      "sourceid": "9go7dhkw5p",
+      "title": "Sending Headers with API requests",
+      "type": "wistia"
+    },
+    {
+      "id": "694aa678fa8840c919092392",
+      "link": "https://embed-ssl.wistia.com/deliveries/3412e49f866b7ef2c5a1f332dbf74718f3b99b84.m3u8",
+      "sourceid": "h9w0qjl4ik",
+      "title": "Activity using Query Strings",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079914",
+      "link": "https://embed-ssl.wistia.com/deliveries/5dd3bcffb21dc678ab735f41b97b9deb2b0bfaa8.m3u8",
+      "sourceid": "ey6qnr2hy9",
+      "title": "What is the Terminal?",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079915",
+      "link": "https://embed-ssl.wistia.com/deliveries/55776e1ab64e0190f5cf077eebc56eb1d64b39d4.m3u8",
+      "sourceid": "1imj5234xb",
+      "title": "Different Terms related to Terminal",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079916",
+      "link": "https://embed-ssl.wistia.com/deliveries/c20c44f436b8741b257fa3d50a70020d24c0cf0d.m3u8",
+      "sourceid": "8goln6fxvk",
+      "title": "(Window Users Only) Installing Git Bash",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079917",
+      "link": "https://embed-ssl.wistia.com/deliveries/4badc91075b7cfc841e95baf7f704216ec85c4b8.m3u8",
+      "sourceid": "ala4l7oruf",
+      "title": "Basic Commands",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079918",
+      "link": "https://embed-ssl.wistia.com/deliveries/16322c543684e92376fe05504159e05fa80c6504.m3u8",
+      "sourceid": "mtdrdqp496",
+      "title": "Navigation Commands",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079919",
+      "link": "https://embed-ssl.wistia.com/deliveries/f2fbd2ca7102a27c67ee90158802bd0f81fd0ba0.m3u8",
+      "sourceid": "k03g8l4cj0",
+      "title": "Paths in Navigation",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c1607991a",
+      "link": "https://embed-ssl.wistia.com/deliveries/b10c01dcf81e0f195ff9eb868c9dd01bd1adcdc5.m3u8",
+      "sourceid": "849dm88k6b",
+      "title": "Making Directories",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c1607991b",
+      "link": "https://embed-ssl.wistia.com/deliveries/48d05227e3a105b96a5f45ce7da2e12b69281b2e.m3u8",
+      "sourceid": "xxiuxx15si",
+      "title": "What are Flags?",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c1607991c",
+      "link": "https://embed-ssl.wistia.com/deliveries/feaa0f6426f0a558bff7cb85136c6c9ed7f44891.m3u8",
+      "sourceid": "99gg4du91k",
+      "title": "Touch Command",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c1607991d",
+      "link": "https://embed-ssl.wistia.com/deliveries/cce64ccfd42ba303e2f3f0f7a79deb20689147cf.m3u8",
+      "sourceid": "svlm6sgums",
+      "title": "Deleting Files & Folders",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c1607991e",
+      "link": "https://embed-ssl.wistia.com/deliveries/39e6cc8f1ee982b10f3db9dc32ee6cdc0221f7b9.m3u8",
+      "sourceid": "s7nh1ketoj",
+      "title": "What is Git & Github?",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c1607991f",
+      "link": "https://embed-ssl.wistia.com/deliveries/0b57eda0c6a00762073ae0b3d402b07ca1efac97.m3u8",
+      "sourceid": "ns2u9cea51",
+      "title": "Creating a Github Account",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079920",
+      "link": "https://embed-ssl.wistia.com/deliveries/1c5f7a1e1d0a077bb9910142bb1d42fb4fe503aa.m3u8",
+      "sourceid": "jk2zip2egv",
+      "title": "Using Github",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079921",
+      "link": "https://embed-ssl.wistia.com/deliveries/d1323ce044909cad723035f9b7fbce425f69ed13.m3u8",
+      "sourceid": "fcvyie8f92",
+      "title": "Using Git",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079922",
+      "link": "https://embed-ssl.wistia.com/deliveries/b8f411bfb99eedea97037d6a79d082d4bbfbe7a0.m3u8",
+      "sourceid": "472a71icm9",
+      "title": "Configuring Git",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079923",
+      "link": "https://embed-ssl.wistia.com/deliveries/502547ae0d7908b8d06adf23fe47b9f2f0520607.m3u8",
+      "sourceid": "y13qt8okw5",
+      "title": "Git with VSCode",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079924",
+      "link": "https://embed-ssl.wistia.com/deliveries/2f3546f7de6d00e003e89ee116a5ef0586327511.m3u8",
+      "sourceid": "d21yx0xt39",
+      "title": "Clone command",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079925",
+      "link": "https://embed-ssl.wistia.com/deliveries/da59c01c5c81746cdd7c5be94bf5767a808a6ee1.m3u8",
+      "sourceid": "ztdol9q64h",
+      "title": "Status command",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079926",
+      "link": "https://embed-ssl.wistia.com/deliveries/5dde079a12521ac0e1beecd9cb57acf30f13d89a.m3u8",
+      "sourceid": "ude8bb0c27",
+      "title": "Add & Commit Commands",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079927",
+      "link": "https://embed-ssl.wistia.com/deliveries/c183e584da9d1219c3a7ed0b1ac80ffae36756ab.m3u8",
+      "sourceid": "rgra9vy549",
+      "title": "Push command",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079928",
+      "link": "https://embed-ssl.wistia.com/deliveries/d809f65223c8bfaac6e62a2012201b41b72f0b1e.m3u8",
+      "sourceid": "yqh6t56r7h",
+      "title": "Init Command",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079929",
+      "link": "https://embed-ssl.wistia.com/deliveries/fb7d14bb94405b1598ef62396985c026ec10ac7e.m3u8",
+      "sourceid": "f1104nkg1c",
+      "title": "Pushing Local repo",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c1607992a",
+      "link": "https://embed-ssl.wistia.com/deliveries/aed207b1096e6bbdad93b79f7cbb1c069849ca1d.m3u8",
+      "sourceid": "vbezadw8rk",
+      "title": "Workflow",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c1607992b",
+      "link": "https://embed-ssl.wistia.com/deliveries/b7a3ba0bf1de2918d447fe0786217e8d0398c2f2.m3u8",
+      "sourceid": "u2jgmtrk3h",
+      "title": "Git branches",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c1607992c",
+      "link": "https://embed-ssl.wistia.com/deliveries/3884740fbb4592ec4926733ff369f6e59febb3ff.m3u8",
+      "sourceid": "tttxpkg1sb",
+      "title": "Branch Commands",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c1607992d",
+      "link": "https://embed-ssl.wistia.com/deliveries/7e433474f438e9725ef619d0f093532094f87264.m3u8",
+      "sourceid": "78jasrt865",
+      "title": "Merging Branches",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c1607992e",
+      "link": "https://embed-ssl.wistia.com/deliveries/bfdc35e32871e44a94fa4d860143cfb9b96c250e.m3u8",
+      "sourceid": "khbwo02fcf",
+      "title": "Pull command",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c1607992f",
+      "link": "https://embed-ssl.wistia.com/deliveries/b279b1494683213ee00f3e4a377e1951985bb893.m3u8",
+      "sourceid": "5bm3hdhr7y",
+      "title": "Merge Conflicts",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079930",
+      "link": "https://embed-ssl.wistia.com/deliveries/ab465343abe3304242fbf303a91d6cb062e8a35e.m3u8",
+      "sourceid": "3a8fdwggw6",
+      "title": "Fixing Mistakes",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079931",
+      "link": "https://embed-ssl.wistia.com/deliveries/80a238e1c1276dbc7a09a9ebd3a5e036a428ecf2.m3u8",
+      "sourceid": "o1w3gpzfql",
+      "title": "What is Forking?",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079932",
+      "link": "https://embed-ssl.wistia.com/deliveries/6c252955f5f63e010b5acbb97108b42512dc6f2d.m3u8",
+      "sourceid": "3j17h4iwdw",
+      "title": "What is node.js?",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079933",
+      "link": "https://embed-ssl.wistia.com/deliveries/b6d69d7715eb6a1a039bb9f875c40efab1c9d611.m3u8",
+      "sourceid": "ab8rlut8xe",
+      "title": "Node Installation",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079935",
+      "link": "https://embed-ssl.wistia.com/deliveries/8c703c2af4225179e3c250faa1bdd46849762c05.m3u8",
+      "sourceid": "yq0ukzsatp",
+      "title": "Node REPL",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079936",
+      "link": "https://embed-ssl.wistia.com/deliveries/270186ad1cd89a0aea9f22d6654e10ad99e23f27.m3u8",
+      "sourceid": "48cgbkmt1h",
+      "title": "Node Files",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079937",
+      "link": "https://embed-ssl.wistia.com/deliveries/a7a77518923545544062bdc66267fd5c0837f807.m3u8",
+      "sourceid": "owunj0tshp",
+      "title": "Process in Node",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079938",
+      "link": "https://embed-ssl.wistia.com/deliveries/de598c5abe1bebd4bd84a7b64a58ce3af07dba51.m3u8",
+      "sourceid": "e15x2ifhsk",
+      "title": "Export in Files",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf523f4aa82c16079939",
+      "link": "https://embed-ssl.wistia.com/deliveries/88d480cff0a4f80b77d526940cb9ba289bb9fa7a.m3u8",
+      "sourceid": "l2g58t0sop",
+      "title": "Export in Directories",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607993a",
+      "link": "https://embed-ssl.wistia.com/deliveries/f5b066400f21381fc27d133a0747ed94e13e1302.m3u8",
+      "sourceid": "sray9g3zo7",
+      "title": "What is npm?",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607993b",
+      "link": "https://embed-ssl.wistia.com/deliveries/27a461ca57ff0d7f4f719bf26dfb3c6901b2223b.m3u8",
+      "sourceid": "eftsku83q1",
+      "title": "Installing Packages",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607993c",
+      "link": "https://embed-ssl.wistia.com/deliveries/f238cb39153d4ed71209e30da49bf84d9c064c13.m3u8",
+      "sourceid": "ye57l0205g",
+      "title": "package.json",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607993d",
+      "link": "https://embed-ssl.wistia.com/deliveries/0e9d534b5b98ac05b341c65254d8817e9793ba5e.m3u8",
+      "sourceid": "cay43p04c7",
+      "title": "Local v/s Global Installation",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607993e",
+      "link": "https://embed-ssl.wistia.com/deliveries/c657a586b330b300aa1993b6b9d4037dcac57ea6.m3u8",
+      "sourceid": "vqw0jagv82",
+      "title": "import modules",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607993f",
+      "link": "https://embed-ssl.wistia.com/deliveries/2a9441442de28789097abbf0c81e3c502b380557.m3u8",
+      "sourceid": "y1art4smzu",
+      "title": "What is Express?",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079940",
+      "link": "https://embed-ssl.wistia.com/deliveries/e84e8f7b8ea59c8fc432942494948e6837702d06.m3u8",
+      "sourceid": "d2rpor1th1",
+      "title": "Getting started with Express",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079941",
+      "link": "https://embed-ssl.wistia.com/deliveries/f436764ff2ae787dfee6bc2b7129f37767ac060d.m3u8",
+      "sourceid": "dc1yfhoxeo",
+      "title": "Handling requests",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079942",
+      "link": "https://embed-ssl.wistia.com/deliveries/676d0d4cc9c0f145ebafa43bea8640307688082b.m3u8",
+      "sourceid": "uufj401ejw",
+      "title": "Sending a Response",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079943",
+      "link": "https://embed-ssl.wistia.com/deliveries/8a0de8fcbf4527918e65a8abf776729254239777.m3u8",
+      "sourceid": "99bhgejonh",
+      "title": "Routing",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079944",
+      "link": "https://embed-ssl.wistia.com/deliveries/22a715753e512891b950380134807fdbf3542677.m3u8",
+      "sourceid": "n37htmkt60",
+      "title": "Installing Nodemon",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079945",
+      "link": "https://embed-ssl.wistia.com/deliveries/b47cd8aec90ebd638a2e8da77a537b4b8c511e23.m3u8",
+      "sourceid": "7lhnkcdd0e",
+      "title": "Path Parameters",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079946",
+      "link": "https://embed-ssl.wistia.com/deliveries/485e850bc71a3dcd138f83bfa99182e5091d8dc3.m3u8",
+      "sourceid": "jhk501y2z4",
+      "title": "Query Strings",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079947",
+      "link": "https://embed-ssl.wistia.com/deliveries/cd88e74faac6e39d21ee17bc78eb7f4a9d6c09ff.m3u8",
+      "sourceid": "xncad9zwgs",
+      "title": "What is Templating?",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079948",
+      "link": "https://embed-ssl.wistia.com/deliveries/215d95e64015f55b936fd4205109dba74612045f.m3u8",
+      "sourceid": "b3m8ooudv4",
+      "title": "Using EJS",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079949",
+      "link": "https://embed-ssl.wistia.com/deliveries/2eb89662dde211426801330a4664d39f58d8d90c.m3u8",
+      "sourceid": "l5bk0h1rhq",
+      "title": "Views Directory",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607994a",
+      "link": "https://embed-ssl.wistia.com/deliveries/0a2adef67a120385ac623de0a1a9bd73961ca023.m3u8",
+      "sourceid": "rshj8g7yvu",
+      "title": "Interpolation Syntax",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607994b",
+      "link": "https://embed-ssl.wistia.com/deliveries/90bc31fdadc45095f2c8e5295b994c1684b9b075.m3u8",
+      "sourceid": "udb6jxayj3",
+      "title": "Passing data to EJS",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607994c",
+      "link": "https://embed-ssl.wistia.com/deliveries/05570dbb0b1d6ec6f799c17c7e93a043c5e316eb.m3u8",
+      "sourceid": "gurkes7eox",
+      "title": "Instagram EJS",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607994d",
+      "link": "https://embed-ssl.wistia.com/deliveries/140dfe6d15f7a1d3b3a0543addbd33142e9fa1c6.m3u8",
+      "sourceid": "l21se1cr8f",
+      "title": "Conditional Statements",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607994e",
+      "link": "https://embed-ssl.wistia.com/deliveries/ef1eb5836268b591868663a8d772cfaa528b2e48.m3u8",
+      "sourceid": "7o7drd9yra",
+      "title": "Loops",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079950",
+      "link": "https://embed-ssl.wistia.com/deliveries/e749bb0abb3a32342fa017a0746eba92d9eba535.m3u8",
+      "sourceid": "qvta4re63z",
+      "title": "Instagram Page with EJS",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079951",
+      "link": "https://embed-ssl.wistia.com/deliveries/54ab3591370277603c1687374da8b7b68619b877.m3u8",
+      "sourceid": "9bmz19bt71",
+      "title": "Serving Static Files",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079952",
+      "link": "https://embed-ssl.wistia.com/deliveries/b249a46d91a763c9cb7f5597f0374011ae03e088.m3u8",
+      "sourceid": "wfx09hms4p",
+      "title": "Includes",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079953",
+      "link": "https://embed-ssl.wistia.com/deliveries/c776df300f48ac60a0d38d320debbdae75e99765.m3u8",
+      "sourceid": "3zz181yc5x",
+      "title": "GET & POST Request",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079954",
+      "link": "https://embed-ssl.wistia.com/deliveries/9a301e207ef7d8d6491c595d3081485413b714aa.m3u8",
+      "sourceid": "bers0vh58u",
+      "title": "Handling POST requests",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079955",
+      "link": "https://embed-ssl.wistia.com/deliveries/22e50d8c05292785406e24bf2aaa89e0dec38f19.m3u8",
+      "sourceid": "ni3wkd1n2v",
+      "title": "Revisiting JS (OOPS)",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079956",
+      "link": "https://embed-ssl.wistia.com/deliveries/de467ab158bf221090b59644f99f2a590b72d615.m3u8",
+      "sourceid": "vbthz26rar",
+      "title": "Object Prototypes",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079957",
+      "link": "https://embed-ssl.wistia.com/deliveries/3c392bf08cd9db5bd61de6342405d5a616c9a5d4.m3u8",
+      "sourceid": "ydl26pb6p9",
+      "title": "Factory Functions",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079958",
+      "link": "https://embed-ssl.wistia.com/deliveries/bbab08d70b0a49655a1db186bd4b988bc34443b9.m3u8",
+      "sourceid": "t8e4pneita",
+      "title": "New Operator",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079959",
+      "link": "https://embed-ssl.wistia.com/deliveries/2e82411e93381b58de1e8aa6d43835203fd0b545.m3u8",
+      "sourceid": "umttyy0tob",
+      "title": "Classes in JS",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607995a",
+      "link": "https://embed-ssl.wistia.com/deliveries/692ee9f8f36c3b4639da916facadf93f4d622c8f.m3u8",
+      "sourceid": "i7dipcw13c",
+      "title": "Inheritance",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607995c",
+      "link": "https://embed-ssl.wistia.com/deliveries/d7885bc4e556096810c05c3af08d9ca2f7779c9e.m3u8",
+      "sourceid": "ij1sqqgtyj",
+      "title": "What is REST?",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607995d",
+      "link": "https://embed-ssl.wistia.com/deliveries/e98c2fe3d264be367f84ca70628e9d2a92e9b86d.m3u8",
+      "sourceid": "z30zhqan05",
+      "title": "CRUD Operations",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607995e",
+      "link": "https://embed-ssl.wistia.com/deliveries/04f3b5d8627beed61ed6742a2f512234e6baa7c9.m3u8",
+      "sourceid": "fvdjvvlx2n",
+      "title": "Creating RESTful APIs",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607995f",
+      "link": "https://embed-ssl.wistia.com/deliveries/d35ccce8250c9f43a7407ae1e8306dabb2a521ac.m3u8",
+      "sourceid": "zxaii8tnz6",
+      "title": "Index Route",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079960",
+      "link": "https://embed-ssl.wistia.com/deliveries/c9f115ae838879fa7c0d1026ae47bff73a3fdcdb.m3u8",
+      "sourceid": "e3y6jzb8vj",
+      "title": "Create & New Route",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079961",
+      "link": "https://embed-ssl.wistia.com/deliveries/e496260c52249ef5be64c9780aa37e021faf242c.m3u8",
+      "sourceid": "fewi3jcto2",
+      "title": "Redirect",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079962",
+      "link": "https://embed-ssl.wistia.com/deliveries/b25bcbec8dcc70787574ff3d6086947b91b22445.m3u8",
+      "sourceid": "7klpjzw6ex",
+      "title": "Show Route",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079963",
+      "link": "https://embed-ssl.wistia.com/deliveries/44c85f0ec9d2ddc2cbe2ee85b14c24e1ad040790.m3u8",
+      "sourceid": "r0dejtg31g",
+      "title": "Creating Ids (UUID)",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079964",
+      "link": "https://embed-ssl.wistia.com/deliveries/2ed399b64bc0a72dc4bfd336474f1fc598b8cf2a.m3u8",
+      "sourceid": "nfms23xxgx",
+      "title": "Update Route",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079965",
+      "link": "https://embed-ssl.wistia.com/deliveries/8787f91144d3a8302e22d96a4da1473c84992b2d.m3u8",
+      "sourceid": "rybf24rlov",
+      "title": "Edit Route",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079966",
+      "link": "https://embed-ssl.wistia.com/deliveries/5333e31a5d2a716a8dcdb78c0d3eb54f18ad4c09.m3u8",
+      "sourceid": "e4jnenjy3o",
+      "title": "Destroy Route",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079967",
+      "link": "https://embed-ssl.wistia.com/deliveries/cb59cb54dc748661b94a8526173c0cc8b26eb4b8.m3u8",
+      "sourceid": "g4sxru9ogm",
+      "title": "What is a Database?",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079968",
+      "link": "https://embed-ssl.wistia.com/deliveries/1988d7e379ee66f72a27e01e979eda4748cfcd55.m3u8",
+      "sourceid": "3zz5o8n5ky",
+      "title": "SQL v/s NoSQL",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079969",
+      "link": "https://embed-ssl.wistia.com/deliveries/f2bd8c6e492ce88362533e495ae6490cfef08a3c.m3u8",
+      "sourceid": "iguaoqh77o",
+      "title": "What is SQL?",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607996a",
+      "link": "https://embed-ssl.wistia.com/deliveries/f4231224ac74d7f3f2bb90e475217af1c2cced8a.m3u8",
+      "sourceid": "lxeejarp76",
+      "title": "What is a Table?",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607996b",
+      "link": "https://embed-ssl.wistia.com/deliveries/ad9731c8b5f3747ff6e33228fde6902396dbdd9a.m3u8",
+      "sourceid": "2nh1p6u7jz",
+      "title": "(For Windows) Installation",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607996c",
+      "link": "https://embed-ssl.wistia.com/deliveries/84a471205e84b48fd7de9625ebdf547ddac590dd.m3u8",
+      "sourceid": "ethzgmrbq0",
+      "title": "(For Mac) Installation",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607996d",
+      "link": "https://embed-ssl.wistia.com/deliveries/7e40e714f44b0f6f927883d80b3cf5f80ea93d88.m3u8",
+      "sourceid": "5dn6hvuoxl",
+      "title": "Our First Database",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607996e",
+      "link": "https://embed-ssl.wistia.com/deliveries/85864a90541102ad56ae9903e9b1115260ac2d02.m3u8",
+      "sourceid": "c2gdr7hbfr",
+      "title": "Our First Table",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607996f",
+      "link": "https://embed-ssl.wistia.com/deliveries/23f70bbd3b4f64c300f707dbe21c48b60b6a8b18.m3u8",
+      "sourceid": "cqa217c5am",
+      "title": "Database Queries",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079970",
+      "link": "https://embed-ssl.wistia.com/deliveries/d3c7cb84edb9458bb1c297ab3db871d4064c6611.m3u8",
+      "sourceid": "3bunslv7hc",
+      "title": "CREATE Table",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079971",
+      "link": "https://embed-ssl.wistia.com/deliveries/86e9b0efee77f175c24235ef1f6341989b6971c6.m3u8",
+      "sourceid": "dl3kh32y7w",
+      "title": "What are Constraints?",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079972",
+      "link": "https://embed-ssl.wistia.com/deliveries/0968a7436e3a0884e44ef7241383c99ddba4c801.m3u8",
+      "sourceid": "6zmwtojttd",
+      "title": "Key Constraints",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079973",
+      "link": "https://embed-ssl.wistia.com/deliveries/099a021d7b0aba5eaa5ff3b452ac536e1a8ebe9f.m3u8",
+      "sourceid": "yiun5r13e9",
+      "title": "Primary & Foreign Keys",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079974",
+      "link": "https://embed-ssl.wistia.com/deliveries/94b60d70af3fdd896c70e03f6fa57553c220ce65.m3u8",
+      "sourceid": "7b0k1806m5",
+      "title": "INSERT into Table",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079975",
+      "link": "https://embed-ssl.wistia.com/deliveries/17c7611a2a231ddfb9979f69d58ff7ff21438e95.m3u8",
+      "sourceid": "4ay8nusd4e",
+      "title": "SELECT Command",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079976",
+      "link": "https://embed-ssl.wistia.com/deliveries/ce4fc85401ff50f8d033ab652ce4d9c0749212c8.m3u8",
+      "sourceid": "g6u80y1d0g",
+      "title": "Where Clause",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079977",
+      "link": "https://embed-ssl.wistia.com/deliveries/ba774c6f607368d6964cd574131adc9c05ad66fc.m3u8",
+      "sourceid": "hz5dwqmzds",
+      "title": "Operators in Where",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079978",
+      "link": "https://embed-ssl.wistia.com/deliveries/0be389be59d3b3361d79480daa840bbe14aeefb4.m3u8",
+      "sourceid": "jagv8ip4q9",
+      "title": "Frequently Used Operators",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079979",
+      "link": "https://embed-ssl.wistia.com/deliveries/25a1bd43d6ddb6d61ed9f0b70dffcb921d504706.m3u8",
+      "sourceid": "u4oxxgb6ee",
+      "title": "Limit Clause",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607997a",
+      "link": "https://embed-ssl.wistia.com/deliveries/28606a19556113fcd5e380d0ae49387063fa01ed.m3u8",
+      "sourceid": "3pv6q0wp45",
+      "title": "Order By Clause",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607997b",
+      "link": "https://embed-ssl.wistia.com/deliveries/ea88f9bfb8e8eadf4187d9eb5f5356a8883626b2.m3u8",
+      "sourceid": "i11istkr7l",
+      "title": "Aggregate Functions",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607997c",
+      "link": "https://embed-ssl.wistia.com/deliveries/ecde2331d1c5d50ea908a0fb43562cbf9cedfe3b.m3u8",
+      "sourceid": "4p4jplamxc",
+      "title": "Group By Clause",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607997d",
+      "link": "https://embed-ssl.wistia.com/deliveries/8230e38e578b42f308040e93fa0fecbcd43b83f9.m3u8",
+      "sourceid": "223x6qmada",
+      "title": "Having Clause",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607997e",
+      "link": "https://embed-ssl.wistia.com/deliveries/194625a616e1fd254cb05eac930331e6f4fb5910.m3u8",
+      "sourceid": "03cqd2c9px",
+      "title": "General Order",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c1607997f",
+      "link": "https://embed-ssl.wistia.com/deliveries/f153b17d1f930bd5ae33d82972808c77a4521d7c.m3u8",
+      "sourceid": "osofyniutv",
+      "title": "UPDATE Table",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079980",
+      "link": "https://embed-ssl.wistia.com/deliveries/bb5efb791bfa27f145c85008c661cfd0e87ef26f.m3u8",
+      "sourceid": "dwb8vohf8n",
+      "title": "DELETE Table",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf533f4aa82c16079981",
+      "link": "https://embed-ssl.wistia.com/deliveries/36becf9ec450b10b0104c2677c732fbb3bf9943b.m3u8",
+      "sourceid": "1ku8gmpxoq",
+      "title": "ALTER Table",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf543f4aa82c16079982",
+      "link": "https://embed-ssl.wistia.com/deliveries/025a97b09a55ed2da698e18daab751ca711ffa16.m3u8",
+      "sourceid": "386dryn9cl",
+      "title": "TRUNCATE Table",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf543f4aa82c16079983",
+      "link": "https://embed-ssl.wistia.com/deliveries/41b0c5e0d84f5524dee5ff273c3f3555a62bb5f2.m3u8",
+      "sourceid": "qwlsckm81d",
+      "title": "Practice Qs1",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf543f4aa82c16079984",
+      "link": "https://embed-ssl.wistia.com/deliveries/f0d19e859ca70984bc950e1337c19c285a80c298.m3u8",
+      "sourceid": "i5clyb95v6",
+      "title": "Practice Qs2",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf543f4aa82c16079985",
+      "link": "https://embed-ssl.wistia.com/deliveries/3f8bbe41bd440afd50e7f43a6439290a1b2e1adc.m3u8",
+      "sourceid": "quvbgtcmoa",
+      "title": "Using Faker",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf543f4aa82c16079986",
+      "link": "https://embed-ssl.wistia.com/deliveries/90418474d5dbddc54e7e6440fe7813384cea8e27.m3u8",
+      "sourceid": "lls9hh42ff",
+      "title": "MySQL Package",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf543f4aa82c16079987",
+      "link": "https://embed-ssl.wistia.com/deliveries/fc37667dda1a1d560d625ef061034323e229f9a7.m3u8",
+      "sourceid": "u2wyxvmahf",
+      "title": "Using SQL from CLI",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf543f4aa82c16079988",
+      "link": "https://embed-ssl.wistia.com/deliveries/116d64ec57a8304d630de282766cf1cc76501489.m3u8",
+      "sourceid": "0pby2dxdpw",
+      "title": "CREATE Table user",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf543f4aa82c16079989",
+      "link": "https://embed-ssl.wistia.com/deliveries/84850497c29de9fdedf88b0cd5f180d1cc9a17a5.m3u8",
+      "sourceid": "xgzr2bfyuw",
+      "title": "INSERT INTO user",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf543f4aa82c1607998a",
+      "link": "https://embed-ssl.wistia.com/deliveries/a0e248e5b5aca831e522b5d3fc13a9b56da124c3.m3u8",
+      "sourceid": "vi3exzka0t",
+      "title": "Insert in Bulk",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf543f4aa82c1607998b",
+      "link": "https://embed-ssl.wistia.com/deliveries/250fb7f40672d88b956d79c6f648b768346ad350.m3u8",
+      "sourceid": "40orj74lug",
+      "title": "Routing",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf543f4aa82c1607998c",
+      "link": "https://embed-ssl.wistia.com/deliveries/9c49e5ccb9e9a7cab5ad641657ca8b9a2d13e686.m3u8",
+      "sourceid": "fajnulc4cb",
+      "title": "Home Route",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf543f4aa82c1607998d",
+      "link": "https://embed-ssl.wistia.com/deliveries/29865e054dce59c601c7ad8c8a370142693779b6.m3u8",
+      "sourceid": "9y2gdhr4uq",
+      "title": "Add Template",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf543f4aa82c1607998e",
+      "link": "https://embed-ssl.wistia.com/deliveries/adecb51dd8b64b1b157def9458e316eba071021e.m3u8",
+      "sourceid": "o1mko1a2c2",
+      "title": "Show Route",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf543f4aa82c1607998f",
+      "link": "https://embed-ssl.wistia.com/deliveries/b3127faeec47f8fef785d734885a48af10d13899.m3u8",
+      "sourceid": "3xipznx4c1",
+      "title": "Edit Route",
+      "type": "wistia"
+    },
+    {
+      "id": "695fbf543f4aa82c16079990",
+      "link": "https://embed-ssl.wistia.com/deliveries/5f7c9f2b3ce1abc57f8fd619b93c6a6c818de6c6.m3u8",
+      "sourceid": "3eiyvgcr02",
+      "title": "Update Route",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da3bf075787c1020f95",
+      "link": "https://embed-ssl.wistia.com/deliveries/fc40ca2b998cd1a995bb4ff6087e7db637541786.m3u8",
+      "sourceid": "0awljac4zr",
+      "title": "The Mongo Shell",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da3bf075787c1020f96",
+      "link": "https://embed-ssl.wistia.com/deliveries/d27ce781d288617937fec8be2aad7996401e15a0.m3u8",
+      "sourceid": "4uehzs2cn8",
+      "title": "How we store data? (BSON)",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da3bf075787c1020f97",
+      "link": "https://embed-ssl.wistia.com/deliveries/08b73160fce952e3be3930fc2db5c9f22e61a99f.m3u8",
+      "sourceid": "4m2qpy9cg2",
+      "title": "Document & Collection",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da3bf075787c1020f98",
+      "link": "https://embed-ssl.wistia.com/deliveries/e113d9d0e5810f91bd3fba5b12ca0cd3f31d7791.m3u8",
+      "sourceid": "drcgv5p91x",
+      "title": "INSERT in DB (InsertOne)",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020f99",
+      "link": "https://embed-ssl.wistia.com/deliveries/b353bfc16739aab2e762a3b8e75406bf83182c36.m3u8",
+      "sourceid": "kgtfb0kzx7",
+      "title": "INSERT in DB (InsertMany)",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020f9a",
+      "link": "https://embed-ssl.wistia.com/deliveries/a61d24182aeb8a8e3fb995151af3314f0a95603a.m3u8",
+      "sourceid": "cb1adet0nn",
+      "title": "FIND in DB",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020f9b",
+      "link": "https://embed-ssl.wistia.com/deliveries/0340b515656545f12bc8aaf865b4338ee340aced.m3u8",
+      "sourceid": "lhi18n51nx",
+      "title": "Query Operators",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020f9c",
+      "link": "https://embed-ssl.wistia.com/deliveries/c95963d9c63f64cc0bb3b55ebecc165e4c7925d8.m3u8",
+      "sourceid": "gml4v562vq",
+      "title": "UPDATE in DB",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020f9d",
+      "link": "https://embed-ssl.wistia.com/deliveries/1f6d3f3fd84f01dddcf9dd2f03aacfb43604de15.m3u8",
+      "sourceid": "phs956azrm",
+      "title": "Nesting",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020f9e",
+      "link": "https://embed-ssl.wistia.com/deliveries/357fd2eda757c109544f6eaa555e4292cc9a0f33.m3u8",
+      "sourceid": "xjcyiwmf6c",
+      "title": "DELETE in DB",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020f9f",
+      "link": "https://embed-ssl.wistia.com/deliveries/85964ee0bd6d69d19ffd1512dcc79b020161613b.m3u8",
+      "sourceid": "0cnittrdp9",
+      "title": "What is mongoose?",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fa0",
+      "link": "https://embed-ssl.wistia.com/deliveries/1e5e56cc8b1ec491b24958533c0834a1ffdfb369.m3u8",
+      "sourceid": "e1sutiizmp",
+      "title": "Installation & Setup",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fa1",
+      "link": "https://embed-ssl.wistia.com/deliveries/86c27506bee9d16192f28e0572c778e44e534591.m3u8",
+      "sourceid": "qvzps25owz",
+      "title": "Schema",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fa2",
+      "link": "https://embed-ssl.wistia.com/deliveries/4c60b42b910c6ef6df540a7a04b5f516c50224ae.m3u8",
+      "sourceid": "w0rziv5tpp",
+      "title": "Models",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fa3",
+      "link": "https://embed-ssl.wistia.com/deliveries/6831ea3f511dfd1d398601dca0c15e5ee3491855.m3u8",
+      "sourceid": "u12tue939i",
+      "title": "Insert in Mongoose",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fa4",
+      "link": "https://embed-ssl.wistia.com/deliveries/daac5285b7204614e0aee498e47ac2099fe57e24.m3u8",
+      "sourceid": "kf2o68bsq7",
+      "title": "Insert Multiple",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fa5",
+      "link": "https://embed-ssl.wistia.com/deliveries/bf180ca77139087660122e63a8e9426e79c3fc6f.m3u8",
+      "sourceid": "tub5omp66q",
+      "title": "Find in Mongoose",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fa6",
+      "link": "https://embed-ssl.wistia.com/deliveries/3b615ade78a057533f60664433617153e89c36cd.m3u8",
+      "sourceid": "6a79ghgeou",
+      "title": "Update in Mongoose",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fa7",
+      "link": "https://embed-ssl.wistia.com/deliveries/759acb8f209a4dcbae2fbdf7f369844f6168fb0d.m3u8",
+      "sourceid": "w9ma3l2s5c",
+      "title": "FindAndUpdate",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fa8",
+      "link": "https://embed-ssl.wistia.com/deliveries/8081d0339b6f837873ffd2c80f168bf864a9191b.m3u8",
+      "sourceid": "ngfiuovugd",
+      "title": "Delete in Mongoose",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fa9",
+      "link": "https://embed-ssl.wistia.com/deliveries/c0484e3ea60bbed8e4a39602638f3db395dd743a.m3u8",
+      "sourceid": "v75rh9dtw2",
+      "title": "Schema Validations",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020faa",
+      "link": "https://embed-ssl.wistia.com/deliveries/178e916afbf6d4c7ecdf802945585fc88ec5f1df.m3u8",
+      "sourceid": "txqwblxz3y",
+      "title": "SchemaType Options",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fab",
+      "link": "https://embed-ssl.wistia.com/deliveries/49048f55f3c39930c230ea39f57fadcc42cf4067.m3u8",
+      "sourceid": "p0gaommmex",
+      "title": "Validation in Updation & Errors",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fac",
+      "link": "https://embed-ssl.wistia.com/deliveries/8ded1839fa6b51b858f3888b7782881f7d48358b.m3u8",
+      "sourceid": "gmalws2btx",
+      "title": "Basic Set Up",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fad",
+      "link": "https://embed-ssl.wistia.com/deliveries/88a4cb1e8f6edb0ec83588bd14aeedb5207e75c5.m3u8",
+      "sourceid": "0pcde82xvm",
+      "title": "Creating our Model (Chat)",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fae",
+      "link": "https://embed-ssl.wistia.com/deliveries/e8c95c231207f7c527967bd84d3ba73fa12a16fc.m3u8",
+      "sourceid": "11tytb823m",
+      "title": "Initialize Database",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020faf",
+      "link": "https://embed-ssl.wistia.com/deliveries/4bf8016bee129eaf449e53ee65d1957010b38d51.m3u8",
+      "sourceid": "k6hifgcyqo",
+      "title": "Index Route",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fb0",
+      "link": "https://embed-ssl.wistia.com/deliveries/907b632cd9ba66f8bcb25a88b249810bc6663ef7.m3u8",
+      "sourceid": "sldvflijbz",
+      "title": "New Route",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fb1",
+      "link": "https://embed-ssl.wistia.com/deliveries/95e5cccb41292b31ead42bf3b29ad35199ad35e0.m3u8",
+      "sourceid": "ksl8ef0mzp",
+      "title": "Create Route",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fb2",
+      "link": "https://embed-ssl.wistia.com/deliveries/8d43c14682e15969fa152e129db0897754488a67.m3u8",
+      "sourceid": "l7utuevm6i",
+      "title": "Using Date",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fb3",
+      "link": "https://embed-ssl.wistia.com/deliveries/30ff92d8efe142ee322994ea7ccf88d2164a56f0.m3u8",
+      "sourceid": "dp68wraabn",
+      "title": "Edit Route",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fb4",
+      "link": "https://embed-ssl.wistia.com/deliveries/28d695defb03a9ad777f7110488cd3c719d86d11.m3u8",
+      "sourceid": "mm0siwfqtb",
+      "title": "Update Route",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fb5",
+      "link": "https://embed-ssl.wistia.com/deliveries/e9566d6323509b5f6e4906652c724dacebe18901.m3u8",
+      "sourceid": "7v6wb7movo",
+      "title": "Destroy Route",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fb6",
+      "link": "https://embed-ssl.wistia.com/deliveries/d91ba5bfd5637c2a04383725654af70461aacdc0.m3u8",
+      "sourceid": "quebeltmdv",
+      "title": "Basic Set up",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fb7",
+      "link": "https://embed-ssl.wistia.com/deliveries/85732cbd754b54d96c1c81b1c053d03cc85c6b46.m3u8",
+      "sourceid": "6d7btdq74b",
+      "title": "Listing Model",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fb9",
+      "link": "https://embed-ssl.wistia.com/deliveries/75b6853f10d5badee62c51d35271a396b250de72.m3u8",
+      "sourceid": "vci9b51d8a",
+      "title": "Initialize Database",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fba",
+      "link": "https://embed-ssl.wistia.com/deliveries/2b8255045bd2c80bbd74aab01a84bd0f9901c5df.m3u8",
+      "sourceid": "padtyl8i63",
+      "title": "Index Route",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fbb",
+      "link": "https://embed-ssl.wistia.com/deliveries/41bfdaae5314c38e6a5f6bba4db2647a4a392034.m3u8",
+      "sourceid": "gbcermplc9",
+      "title": "READ (Show Route)",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fbc",
+      "link": "https://embed-ssl.wistia.com/deliveries/c0897721354af7240041ca692eb5c6f366ef35c8.m3u8",
+      "sourceid": "v8pxxxz74o",
+      "title": "CREATE (New & Create Route)",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fbd",
+      "link": "https://embed-ssl.wistia.com/deliveries/b72f67e5c8016f609995e698231d9cdf48e8bb7d.m3u8",
+      "sourceid": "18hjgjdz1v",
+      "title": "UPDATE (Edit & Update Route)",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fbe",
+      "link": "https://embed-ssl.wistia.com/deliveries/5321a6b95dbcb3ec0fae16ab743cbedd17191bd7.m3u8",
+      "sourceid": "kt2xetsbfj",
+      "title": "DELETE (Delete Route)",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fbf",
+      "link": "https://embed-ssl.wistia.com/deliveries/b31a10053662c68730a0ecaafe4979d2dd777969.m3u8",
+      "sourceid": "3kjp86ni52",
+      "title": "Creating Boilerplate",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fc0",
+      "link": "https://embed-ssl.wistia.com/deliveries/2acbc7c3eb6a65a9a6c13d7e2e34d345de702e4b.m3u8",
+      "sourceid": "cyed7pmlqk",
+      "title": "Navbar",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fc1",
+      "link": "https://embed-ssl.wistia.com/deliveries/438f7bb286fa04f31a3e19e355d3aae4902e80f5.m3u8",
+      "sourceid": "650z3jeojh",
+      "title": "Footer",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fc2",
+      "link": "https://embed-ssl.wistia.com/deliveries/6fff4b97353f405bcacd382a3984c53198b8f777.m3u8",
+      "sourceid": "rane7a56hg",
+      "title": "Styling Index",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fc3",
+      "link": "https://embed-ssl.wistia.com/deliveries/6064b8b953f40937e4dc944da8cc4b01184d89b0.m3u8",
+      "sourceid": "92sdsavynz",
+      "title": "Styling New Listing",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fc4",
+      "link": "https://embed-ssl.wistia.com/deliveries/fb0ae4b4b172089c21d529829243c74cccb1f4d6.m3u8",
+      "sourceid": "scvjrm7xi0",
+      "title": "Styling Edit Listing",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fc5",
+      "link": "https://embed-ssl.wistia.com/deliveries/3ebb501025494af59306574a63e6de5a1f52388c.m3u8",
+      "sourceid": "tq8r9zkgiu",
+      "title": "Styling Show Listing",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fc6",
+      "link": "https://embed-ssl.wistia.com/deliveries/e400697898c538f031a63ab6fb8bc46f5242896a.m3u8",
+      "sourceid": "w7fcmoa7ea",
+      "title": "What are Middlewares?",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fc7",
+      "link": "https://embed-ssl.wistia.com/deliveries/92086e9433e4d9f706985beab0e0f187b709db9d.m3u8",
+      "sourceid": "6nhcoqs0oz",
+      "title": "Our 1st Middleware",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fc8",
+      "link": "https://embed-ssl.wistia.com/deliveries/8667f3031dca041959351eaba67c6d12e38772a0.m3u8",
+      "sourceid": "yii6mu10fg",
+      "title": "Using next( )",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fc9",
+      "link": "https://embed-ssl.wistia.com/deliveries/3cb191795746fdec266e414cc0a3a85b33a60496.m3u8",
+      "sourceid": "8dyryjeckt",
+      "title": "Creating Utility Middleware",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fca",
+      "link": "https://embed-ssl.wistia.com/deliveries/3f9eb4d2e0f5041e283babc5cb2f5d1fda3adfea.m3u8",
+      "sourceid": "l1orlx8i62",
+      "title": "Exploring app.use( )",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fcb",
+      "link": "https://embed-ssl.wistia.com/deliveries/569a9e7e0b5d6efc4d2e8af5a7ebf77161362025.m3u8",
+      "sourceid": "bfj8tmlini",
+      "title": "API Token as Query String",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fcc",
+      "link": "https://embed-ssl.wistia.com/deliveries/c27b475a9f5354791c693f61d41e5526ed5b2fc7.m3u8",
+      "sourceid": "3c4a6boooq",
+      "title": "Passing multiple Middlewares",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fcd",
+      "link": "https://embed-ssl.wistia.com/deliveries/822cc0840af594d3748c6fd1a67e6401094e363b.m3u8",
+      "sourceid": "jfbkjrtp4o",
+      "title": "Error Handling (Express Default)",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fce",
+      "link": "https://embed-ssl.wistia.com/deliveries/f46a7758460fb34835d8f7ff0c8f1631bafd2c08.m3u8",
+      "sourceid": "xfsrzx90pq",
+      "title": "Error Handling Middleware",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fcf",
+      "link": "https://embed-ssl.wistia.com/deliveries/24d0054668dd1f6bb55b718f72926ac172c18154.m3u8",
+      "sourceid": "wja0055yrw",
+      "title": "Custom Error Class",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fd0",
+      "link": "https://embed-ssl.wistia.com/deliveries/550a1b5798781d6f78d944dfcb10db6a956bf527.m3u8",
+      "sourceid": "m09rojrzpr",
+      "title": "Default Status & Message",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fd1",
+      "link": "https://embed-ssl.wistia.com/deliveries/7b7f3eac570868eab96165210a92f2c8433616c0.m3u8",
+      "sourceid": "94bazcz96e",
+      "title": "Activity",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fd2",
+      "link": "https://embed-ssl.wistia.com/deliveries/74d209a9d2ec00b6fc4f7a7988847916587561cc.m3u8",
+      "sourceid": "82dpzvni15",
+      "title": "Handling Async Errors",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fd3",
+      "link": "https://embed-ssl.wistia.com/deliveries/948dc309dab1d66a5a2f794c5739b08857e71a7b.m3u8",
+      "sourceid": "79etvcdnf0",
+      "title": "Using try-catch",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fd4",
+      "link": "https://embed-ssl.wistia.com/deliveries/d072f82411d24b9204e70c0c4caaa13772957f26.m3u8",
+      "sourceid": "bt60ou3rlb",
+      "title": "Using wrapAsync",
+      "type": "wistia"
+    },
+    {
+      "id": "697a1da4bf075787c1020fd5",
+      "link": "https://embed-ssl.wistia.com/deliveries/6c9acac38b44a3ca64a6dac8e01f96b977ce13a5.m3u8",
+      "sourceid": "ozu52smexe",
+      "title": "Mongoose Errors",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7b4",
+      "link": "https://embed-ssl.wistia.com/deliveries/e7237d90a3f249e96464790cf7396aed46c0c342.m3u8",
+      "sourceid": "7am1gcq60c",
+      "title": "Client-Side Validation (Form)",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7b5",
+      "link": "https://embed-ssl.wistia.com/deliveries/754e3f0ce5128d93874faf33f545388e5b42be42.m3u8",
+      "sourceid": "sbpxojt8l6",
+      "title": "Success & Failure Text",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7b6",
+      "link": "https://embed-ssl.wistia.com/deliveries/8060fcd56edd6bd6af752cfe33986933381634e9.m3u8",
+      "sourceid": "nigb3hjrkt",
+      "title": "Custom Error Handling",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7b7",
+      "link": "https://embed-ssl.wistia.com/deliveries/75d59ef0ee542f798aed3db103c424ba5147428b.m3u8",
+      "sourceid": "wyeytboqic",
+      "title": "Add wrapAsync",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7b8",
+      "link": "https://embed-ssl.wistia.com/deliveries/a0b49ed5cdfbce8c1caa202f64b1b7b4f05590ef.m3u8",
+      "sourceid": "5x2hqudl6v",
+      "title": "Add ExpressError",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7b9",
+      "link": "https://embed-ssl.wistia.com/deliveries/30b15d8af25d29d8e1ca38a83f3430b80f58a45c.m3u8",
+      "sourceid": "hmygo3txi2",
+      "title": "Error.ejs",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7ba",
+      "link": "https://embed-ssl.wistia.com/deliveries/4d72dcc9a6d713d762cdcd0378c667a268391cd0.m3u8",
+      "sourceid": "m7pv21gvkm",
+      "title": "Validation for Schema",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7bb",
+      "link": "https://embed-ssl.wistia.com/deliveries/68e2727c24cf506981e71ad4cff829e8a6674054.m3u8",
+      "sourceid": "s4486r5y1o",
+      "title": "Validation for Schema (Middleware)",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7bc",
+      "link": "https://embed-ssl.wistia.com/deliveries/fc6aa5f37eccbaf76b4c9f62f5941925539bc1de.m3u8",
+      "sourceid": "knd9umcjlh",
+      "title": "SQL Relationships (One to One)",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7bd",
+      "link": "https://embed-ssl.wistia.com/deliveries/5d5b5cff6561e98b972abfc67cecdce4fe86a22a.m3u8",
+      "sourceid": "qyamkaowuf",
+      "title": "SQL Relationships (One to Many & Many to Many)",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7be",
+      "link": "https://embed-ssl.wistia.com/deliveries/953b4db84ac5ed1e77625120167d928a835ed333.m3u8",
+      "sourceid": "yebjj4hfr1",
+      "title": "One to Few (in Detail)",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7bf",
+      "link": "https://embed-ssl.wistia.com/deliveries/3ec12bf26c6818b41cd1b24c1a83a600a158195f.m3u8",
+      "sourceid": "s8x4kutwg2",
+      "title": "One to Few (Implementation)",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7c0",
+      "link": "https://embed-ssl.wistia.com/deliveries/cfb70bdbe1cf55b358ae468695c332f3ed61ce12.m3u8",
+      "sourceid": "wedtmkn888",
+      "title": "One to Many (in Detail)",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7c1",
+      "link": "https://embed-ssl.wistia.com/deliveries/fd43b904901a0008582650135c6fa9dacc950e70.m3u8",
+      "sourceid": "hcbiva80h9",
+      "title": "One to Many (Implementation)",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7c2",
+      "link": "https://embed-ssl.wistia.com/deliveries/c489da2ba9a2c6ad775f0b1d4f8f7e4a0651152d.m3u8",
+      "sourceid": "hpczat8mgc",
+      "title": "using Populate",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7c3",
+      "link": "https://embed-ssl.wistia.com/deliveries/6d9c2291890841f2b770c4d660d7cd62fabc97cf.m3u8",
+      "sourceid": "5oto44lqxz",
+      "title": "One to Squillions (in Detail)",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7c4",
+      "link": "https://embed-ssl.wistia.com/deliveries/918c7ec54992ca7b728f22c1bce33278a005ece1.m3u8",
+      "sourceid": "mdfx126701",
+      "title": "Reading Docs",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7c5",
+      "link": "https://embed-ssl.wistia.com/deliveries/32a7faf5bfb7a09cfa167b4e8b3f30716eda7822.m3u8",
+      "sourceid": "kxozknh2be",
+      "title": "Handling Deletion",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7c6",
+      "link": "https://embed-ssl.wistia.com/deliveries/e3902a8ed19845353bf62cd6f99727eb2ec3d23f.m3u8",
+      "sourceid": "etsthjv2kd",
+      "title": "Mongoose Middlewares",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7c7",
+      "link": "https://embed-ssl.wistia.com/deliveries/b98cf4106bb8cfda8c507a166ba4bd1b1cb9f5db.m3u8",
+      "sourceid": "1mlpyh2srx",
+      "title": "Creating Review Model",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7c8",
+      "link": "https://embed-ssl.wistia.com/deliveries/9d2c8a510d107708ced5c70293e2671db645fca7.m3u8",
+      "sourceid": "r0g2kfz548",
+      "title": "Create Reviews (Step 1)",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7c9",
+      "link": "https://embed-ssl.wistia.com/deliveries/a0ccb75d3ac9534b5758f16a58ee92b0889f81e9.m3u8",
+      "sourceid": "ofc44yytc0",
+      "title": "Create Reviews (Step 2)",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7ca",
+      "link": "https://embed-ssl.wistia.com/deliveries/05ba86161c9d69fe80ff31b392895c1dd7b8ec96.m3u8",
+      "sourceid": "0zvgoj6blb",
+      "title": "Validation for Reviews",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7cb",
+      "link": "https://embed-ssl.wistia.com/deliveries/16825abc6f2d62dd707b80db741a2d66937649bb.m3u8",
+      "sourceid": "d98osrktqw",
+      "title": "Render Reviews",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7cc",
+      "link": "https://embed-ssl.wistia.com/deliveries/24dcfabc6cfdc8e6fffa1c177ee41842cc42ee2c.m3u8",
+      "sourceid": "bijale2wm2",
+      "title": "Styling Reviews",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7cd",
+      "link": "https://embed-ssl.wistia.com/deliveries/2e06b55d94289b92a3c2aa2e4e4082fa399a8c11.m3u8",
+      "sourceid": "ou37f98pel",
+      "title": "Deleting Reviews",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7ce",
+      "link": "https://embed-ssl.wistia.com/deliveries/d7a7dae93d3807d5aeaea96f36aa93f87212e679.m3u8",
+      "sourceid": "81w7hj5pqq",
+      "title": "Handling : Delete Listing",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7d7",
+      "link": "https://embed-ssl.wistia.com/deliveries/3432e4e794cb4748a55ab58b6ce47d91af941b03.m3u8",
+      "sourceid": "zaa0nv6ozr",
+      "title": "What is Express Router",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7d8",
+      "link": "https://embed-ssl.wistia.com/deliveries/5016c0bef8266ae1ebcf8ddd2f522fb00748a056.m3u8",
+      "sourceid": "7bxicx3wq9",
+      "title": "Using Express Router",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7d9",
+      "link": "https://embed-ssl.wistia.com/deliveries/1d457db8cef0fbadb7e05fdd66c8db88f18fcb89.m3u8",
+      "sourceid": "hz8lf10az8",
+      "title": "Restructuring Listings",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7da",
+      "link": "https://embed-ssl.wistia.com/deliveries/d4fc6e6e27cc3c86d2efbe0d55a0bf99d784436e.m3u8",
+      "sourceid": "bi9vxs4kjg",
+      "title": "Restructuring Reviews",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7db",
+      "link": "https://embed-ssl.wistia.com/deliveries/e4d94e7003fea649cac8ee9ab35ce96d813ad233.m3u8",
+      "sourceid": "je26f7f5e7",
+      "title": "Web Cookies",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7dc",
+      "link": "https://embed-ssl.wistia.com/deliveries/6ecd950ec2e7505b383e6d2ce1853cc511079f74.m3u8",
+      "sourceid": "za7nulqm7s",
+      "title": "Sending Cookies",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7dd",
+      "link": "https://embed-ssl.wistia.com/deliveries/e1d0b6726f775019a4eb1de831fa13a34822abce.m3u8",
+      "sourceid": "3fp9if35jx",
+      "title": "Cookie Parser",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7de",
+      "link": "https://embed-ssl.wistia.com/deliveries/24fdc323a72872a3454c6dedd6abfd9e338f90f1.m3u8",
+      "sourceid": "cq2x9y57g7",
+      "title": "Signed Cookies",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7df",
+      "link": "https://embed-ssl.wistia.com/deliveries/5eec92606cfa6b16899b21f1372412f7e39b7f8f.m3u8",
+      "sourceid": "swf5bmln4w",
+      "title": "What is State?",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7e0",
+      "link": "https://embed-ssl.wistia.com/deliveries/15e0d7d9d53d76cff7154f7acf1505f244dcd7c9.m3u8",
+      "sourceid": "xuadmtppgo",
+      "title": "Express Sessions",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7e1",
+      "link": "https://embed-ssl.wistia.com/deliveries/26480592a0b2c1f36d890258f0ec11e0fb09cad3.m3u8",
+      "sourceid": "7h1z14mc2u",
+      "title": "Exploring Session Options",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7e2",
+      "link": "https://embed-ssl.wistia.com/deliveries/5de5d9a732325a72e55fb38d29cb4dde9eb08291.m3u8",
+      "sourceid": "y6a11wavc2",
+      "title": "Storing & Using Session Info",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7e3",
+      "link": "https://embed-ssl.wistia.com/deliveries/baa4f3e2075d3dbc9c552e1de723be94bb462aef.m3u8",
+      "sourceid": "trwz9mkl58",
+      "title": "Using connect-flash",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7e4",
+      "link": "https://embed-ssl.wistia.com/deliveries/b0da62a7e8746868f3cefb4499875a93815fecab.m3u8",
+      "sourceid": "xod9oycjog",
+      "title": "Using res.locals",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7e5",
+      "link": "https://embed-ssl.wistia.com/deliveries/16fe5b61bbdf27249170c052e4c20e2518f1aa79.m3u8",
+      "sourceid": "4llxj2yy6c",
+      "title": "Implement Sessions in Project",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7e6",
+      "link": "https://embed-ssl.wistia.com/deliveries/1b756b7aa90863efa55299e74f146c0792fd7ad2.m3u8",
+      "sourceid": "1lofdd47lu",
+      "title": "Cookie in SessionOptions",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7e7",
+      "link": "https://embed-ssl.wistia.com/deliveries/a941a932551eb9b8a95105dde6cdcde4f081fc8c.m3u8",
+      "sourceid": "994l9u1ek0",
+      "title": "Implement Flash in Project",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7e8",
+      "link": "https://embed-ssl.wistia.com/deliveries/72dceec45e96648dbb04ee808eed108f96f04d35.m3u8",
+      "sourceid": "kwv2plfybq",
+      "title": "Flash Success Includes",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7e9",
+      "link": "https://embed-ssl.wistia.com/deliveries/d8de893fea85d7086c933da393a03f3cd67c7f83.m3u8",
+      "sourceid": "nidpuxb53h",
+      "title": "Flash Failure Includes",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7ea",
+      "link": "https://embed-ssl.wistia.com/deliveries/ec60f7ebdca1dabf3de5060a71178c6eefc5f261.m3u8",
+      "sourceid": "p8kpsjdv6j",
+      "title": "Authentication v/s Authorization",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7eb",
+      "link": "https://embed-ssl.wistia.com/deliveries/9434b6aafc13e70886bca5b442e67df37a7795c8.m3u8",
+      "sourceid": "rjzwt5u9yy",
+      "title": "How are passwords stored?",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7ec",
+      "link": "https://embed-ssl.wistia.com/deliveries/3c84c9517ba05beebdac5ed2db7f300ac44c96f3.m3u8",
+      "sourceid": "rqc9egwp3t",
+      "title": "What is Hashing?",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7ed",
+      "link": "https://embed-ssl.wistia.com/deliveries/1b2c29901cddd48bf1241d010b5ce7313ee19b01.m3u8",
+      "sourceid": "0c9e3dot3n",
+      "title": "What is Salting?",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9118074cf9065806f7ee",
+      "link": "https://embed-ssl.wistia.com/deliveries/93827e06c05d16d8770292e08df3e67a8bbe6c44.m3u8",
+      "sourceid": "hdpmyf89dk",
+      "title": "Passport - Getting started",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9119074cf9065806f7ef",
+      "link": "https://embed-ssl.wistia.com/deliveries/7caf35304726086cd851a2752133571710428505.m3u8",
+      "sourceid": "fhh6272nza",
+      "title": "User Model",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9119074cf9065806f7f0",
+      "link": "https://embed-ssl.wistia.com/deliveries/b93db32493d94cfb773acb1f19d7114a6fa5256d.m3u8",
+      "sourceid": "o343d1yntx",
+      "title": "Configuring Strategy",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9119074cf9065806f7f1",
+      "link": "https://embed-ssl.wistia.com/deliveries/116b459c8d4f0191be73e4aa6f4d06b5ad20cb27.m3u8",
+      "sourceid": "rhueevmifw",
+      "title": "Demo User",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9119074cf9065806f7f2",
+      "link": "https://embed-ssl.wistia.com/deliveries/96954972cd820ce6c6b773d83a5515065095bb57.m3u8",
+      "sourceid": "fhn47yxahh",
+      "title": "SignUp User - GET",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9119074cf9065806f7f3",
+      "link": "https://embed-ssl.wistia.com/deliveries/63e0afd13803ff6ec624ea670e125213e612a8a5.m3u8",
+      "sourceid": "pdq45wn6mp",
+      "title": "SignUp User - POST",
+      "type": "wistia"
+    },
+    {
+      "id": "698c9119074cf9065806f7f4",
+      "link": "https://embed-ssl.wistia.com/deliveries/5472d93d2aa0132bf8d517da60f8473742624531.m3u8",
+      "sourceid": "unutybzr8y",
+      "title": "Login User",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b034695",
+      "link": "https://embed-ssl.wistia.com/deliveries/72722e595a3e8e21012dbe8c8f6f87ae83251dab.m3u8",
+      "sourceid": "axak80m4h4",
+      "title": "Connecting Login Route",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b034696",
+      "link": "https://embed-ssl.wistia.com/deliveries/5a1f80593628b9f8bc8f8ebdb4769097cdb99d74.m3u8",
+      "sourceid": "hjsgo9vpld",
+      "title": "LogOut User",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b034697",
+      "link": "https://embed-ssl.wistia.com/deliveries/5ddc1452d9aa4527819fa65c5fbe7ddd5dba21e3.m3u8",
+      "sourceid": "21tnwqaktf",
+      "title": "Add Styling",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b034698",
+      "link": "https://embed-ssl.wistia.com/deliveries/f3e70fc61df80cd797ffa9cefe98b012d29ca027.m3u8",
+      "sourceid": "kilni5wo7a",
+      "title": "Login after SignUp",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b034699",
+      "link": "https://embed-ssl.wistia.com/deliveries/484cc634ef96ecefd832d8b088ce6c01971ca37d.m3u8",
+      "sourceid": "gjl436ov1t",
+      "title": "post-Login Page",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b03469a",
+      "link": "https://embed-ssl.wistia.com/deliveries/5d3bacf2ec35581de171c1f542d957ede6f6c077.m3u8",
+      "sourceid": "vcdgegiury",
+      "title": "Listing Owner",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b03469b",
+      "link": "https://embed-ssl.wistia.com/deliveries/87892a6a7c879d8c635f8a0705d7b3c589dcd6d4.m3u8",
+      "sourceid": "2rnf8bjj07",
+      "title": "Starting with Authorization",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b03469c",
+      "link": "https://embed-ssl.wistia.com/deliveries/636b7366f9f7da28e58c1f5f1f8d2a453d19be0b.m3u8",
+      "sourceid": "nd26hp4lv3",
+      "title": "Authorization for /listings",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b03469d",
+      "link": "https://embed-ssl.wistia.com/deliveries/21cc757656b4aa8ba94a3154b8b5adb69bfc7b76.m3u8",
+      "sourceid": "udyisj4vdi",
+      "title": "Authorization for  /reviews (part1)",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b03469e",
+      "link": "https://embed-ssl.wistia.com/deliveries/f425a4d0e815fdd17ab6ecd78c29812352cebec0.m3u8",
+      "sourceid": "tlkw39e9aj",
+      "title": "Authorization for /reviews (part2)",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b03469f",
+      "link": "https://embed-ssl.wistia.com/deliveries/350c63dfa76a273c34e4fc63bfee39aa12d7d169.m3u8",
+      "sourceid": "8fy39s2j7h",
+      "title": "MVC - Model, View, Controller",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346a0",
+      "link": "https://embed-ssl.wistia.com/deliveries/35e7ef7e091321cdfbd4531f7d1f7598b4ac8fab.m3u8",
+      "sourceid": "hqb5ikdt9v",
+      "title": "MVC for Listings",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346a1",
+      "link": "https://embed-ssl.wistia.com/deliveries/fcf16feab55cd5cdc4cccbd1e37a4a813d6ece7d.m3u8",
+      "sourceid": "ujpjkb6ce1",
+      "title": "MVC for Reviews & Users",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346a2",
+      "link": "https://embed-ssl.wistia.com/deliveries/48a669ada1797d5835d4f20811eca27005f5e532.m3u8",
+      "sourceid": "0zk37e2ixe",
+      "title": "Router.route",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346a3",
+      "link": "https://embed-ssl.wistia.com/deliveries/ffb0b2f75137f1fe367c37c38c2e274bd8c30168.m3u8",
+      "sourceid": "hqgmpl4zk5",
+      "title": "Re-style Ratings",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346a4",
+      "link": "https://embed-ssl.wistia.com/deliveries/6f796ed89406767fa4f7aa047732f18876399443.m3u8",
+      "sourceid": "pf54k7cd8e",
+      "title": "Image Upload",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346a5",
+      "link": "https://embed-ssl.wistia.com/deliveries/0b34d022011f5d31cb33466d1db0a718c235ebb1.m3u8",
+      "sourceid": "ob4897uko2",
+      "title": "Manipulating Form",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346a6",
+      "link": "https://embed-ssl.wistia.com/deliveries/b19af4c8e42ea0e3546a38adef286b4cb9d08f0a.m3u8",
+      "sourceid": "70kv0wx8cd",
+      "title": "Cloud Setup",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346a7",
+      "link": "https://embed-ssl.wistia.com/deliveries/3a5ceb802dbf9045ffa59ccdeaf1ef5915023597.m3u8",
+      "sourceid": "j42xk9qts6",
+      "title": "Store Files",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346a8",
+      "link": "https://embed-ssl.wistia.com/deliveries/36d1c5f47c514d01988d1eba5ed6fe70556e060a.m3u8",
+      "sourceid": "0795a0xhod",
+      "title": "Save Link in Mongo",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346a9",
+      "link": "https://embed-ssl.wistia.com/deliveries/071a67c100ec864258484dad006a3de8870ded82.m3u8",
+      "sourceid": "69nfpysdrl",
+      "title": "Display Image",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346aa",
+      "link": "https://embed-ssl.wistia.com/deliveries/2c3c1b78927f083a26b1f7440e7863fd8a59d0bd.m3u8",
+      "sourceid": "nobbh6n9h9",
+      "title": "Edit Listing Image",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346ab",
+      "link": "https://embed-ssl.wistia.com/deliveries/d3bf0d753b66f55a2ffaa2c76b053da776fc125d.m3u8",
+      "sourceid": "p2bgqq52bv",
+      "title": "Image Preview for Edit Page",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346ac",
+      "link": "https://embed-ssl.wistia.com/deliveries/e07880b58420684fd4487f0d8f7e2a5289936d27.m3u8",
+      "sourceid": "7tamwifup0",
+      "title": "Getting Started with Maps",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346ad",
+      "link": "https://embed-ssl.wistia.com/deliveries/55ebdf6ba5c040062323c43ed184b1e36eab97d9.m3u8",
+      "sourceid": "amni959m38",
+      "title": "Our First Map",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346ae",
+      "link": "https://embed-ssl.wistia.com/deliveries/a8b7792ef2de2962572988f89a74a4e1a802a6b5.m3u8",
+      "sourceid": "ukkkquocp3",
+      "title": "Geocoding",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346af",
+      "link": "https://embed-ssl.wistia.com/deliveries/5ea5508c1645be659e9eb194360722247fb54065.m3u8",
+      "sourceid": "3oenoz3z6u",
+      "title": "Storing Coordinates",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346b0",
+      "link": "https://embed-ssl.wistia.com/deliveries/43fb3d52edfe9fecd9fb39d4d52dd410da162159.m3u8",
+      "sourceid": "cjdcig4z2e",
+      "title": "Map Marker",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346b1",
+      "link": "https://embed-ssl.wistia.com/deliveries/9add851598b3101935f0ff06c9e8d613adb512d4.m3u8",
+      "sourceid": "d8k0vm68ic",
+      "title": "Map Popup",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346b2",
+      "link": "https://embed-ssl.wistia.com/deliveries/42dc7ab1995abb75c89c72e542f8fd933d71a74a.m3u8",
+      "sourceid": "pa1pnfj8aa",
+      "title": "Fixing Home Page",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346b3",
+      "link": "https://embed-ssl.wistia.com/deliveries/bbfc689a1993ce1dc8e30569b4a837b1bd544f5c.m3u8",
+      "sourceid": "8gxw5b4y7p",
+      "title": "Add UI for Filters",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346b4",
+      "link": "https://embed-ssl.wistia.com/deliveries/903053478d65d33c5094388039f1de1888bc4516.m3u8",
+      "sourceid": "fjw51ngkmv",
+      "title": "Add UI for Tax Switch",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346b5",
+      "link": "https://embed-ssl.wistia.com/deliveries/95836bc3ed62f6a89e18fd291e4f3efbe681b2d2.m3u8",
+      "sourceid": "7x3sm1qy6f",
+      "title": "Making Tax Switch Functional",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346b6",
+      "link": "https://embed-ssl.wistia.com/deliveries/4440ef72786b1a2e8bbe906a395584746c6d8c40.m3u8",
+      "sourceid": "zi3ayj5ryx",
+      "title": "Add UI for Search",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346b7",
+      "link": "https://embed-ssl.wistia.com/deliveries/06cc42c9cb4def378569c0f4835d6da7ce408c6e.m3u8",
+      "sourceid": "dj8svy2t10",
+      "title": "Using Mongo Atlas",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346b8",
+      "link": "https://embed-ssl.wistia.com/deliveries/fda5cb739dcebf327b5f49cb16725858d7373a64.m3u8",
+      "sourceid": "tfpj3a7viw",
+      "title": "Mongo Session Store",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346b9",
+      "link": "https://embed-ssl.wistia.com/deliveries/ad167217783295466453e4507e5f7cb136fd896a.m3u8",
+      "sourceid": "9zh7bx8bu9",
+      "title": "Deployment with Render",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346ba",
+      "link": "https://embed-ssl.wistia.com/deliveries/963871bdea78f4aab5f1187ae86ccfe4dd902e2f.m3u8",
+      "sourceid": "339nbu31t1",
+      "title": "Push code to Github",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346bb",
+      "link": "https://embed-ssl.wistia.com/deliveries/ed126824488f301a58d9ae6f91f55108001c8e5d.m3u8",
+      "sourceid": "50spoo9e92",
+      "title": "Connect Render with Github",
+      "type": "wistia"
+    },
+    {
+      "id": "699c61a1ced765a87b0346bc",
+      "link": "https://embed-ssl.wistia.com/deliveries/414593d7aa1ec42d6a104429265a1d04fe3ea844.m3u8",
+      "sourceid": "famep2b2tx",
+      "title": "Create New Service",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084864",
+      "link": "https://embed-ssl.wistia.com/deliveries/c46bdcff887574c87c7d763ee81b00f246661ca2.m3u8",
+      "sourceid": "bg6w0q3cm5",
+      "title": "What is React?",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084865",
+      "link": "https://embed-ssl.wistia.com/deliveries/5b03b91a58848384d51c0cf031d28a4eb01b3fe5.m3u8",
+      "sourceid": "ya4eyet1bd",
+      "title": "What is JSX?",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084866",
+      "link": "https://embed-ssl.wistia.com/deliveries/e5f577783540eb0e4c1ecf398302dc567879002a.m3u8",
+      "sourceid": "tmx34tqxyw",
+      "title": "Set up Local Environment",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084867",
+      "link": "https://embed-ssl.wistia.com/deliveries/7c029bb660492d10bb582e3e89fac95b70540dac.m3u8",
+      "sourceid": "so4m01no1r",
+      "title": "Understanding our App",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084868",
+      "link": "https://embed-ssl.wistia.com/deliveries/9b414b01cc0aed180646b1e851ebb7be80a733dd.m3u8",
+      "sourceid": "oiv6k5uhyp",
+      "title": "Re-write App",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084869",
+      "link": "https://embed-ssl.wistia.com/deliveries/5bda1140dff54a8a8db1e970141329de4ac1f377.m3u8",
+      "sourceid": "i95l7ypjws",
+      "title": "Our 1st Component",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508486a",
+      "link": "https://embed-ssl.wistia.com/deliveries/a9b44489969c740ebd26fb8219df30ba737ed988.m3u8",
+      "sourceid": "xuawik3rbu",
+      "title": "Import-Export",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508486b",
+      "link": "https://embed-ssl.wistia.com/deliveries/7b1d603eea5f2ae91177307894954d54365ca54c.m3u8",
+      "sourceid": "xrgiwaj7zr",
+      "title": "Writing Markup in JSX",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508486c",
+      "link": "https://embed-ssl.wistia.com/deliveries/11ffc440c16441b86cd86a0699ff547379123a4e.m3u8",
+      "sourceid": "t9bq4re6ea",
+      "title": "React Fragment",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508486d",
+      "link": "https://embed-ssl.wistia.com/deliveries/8c25f848924983f17ce6c4118bcf29dea246b1bc.m3u8",
+      "sourceid": "8ik21xn74h",
+      "title": "JSX with Curly Braces",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508486e",
+      "link": "https://embed-ssl.wistia.com/deliveries/bb1f795fe22c50017a31353f04354b256e4331a4.m3u8",
+      "sourceid": "y87fix5f0u",
+      "title": "Structuring Components",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508486f",
+      "link": "https://embed-ssl.wistia.com/deliveries/fa6464b004a55232071b44090347759ee8d8e07e.m3u8",
+      "sourceid": "v10b0fe9xc",
+      "title": "Style Components",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084870",
+      "link": "https://embed-ssl.wistia.com/deliveries/e36c0826d5f308651a35536dbed578bec107725f.m3u8",
+      "sourceid": "t3nrugf6l0",
+      "title": "React Props",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084871",
+      "link": "https://embed-ssl.wistia.com/deliveries/07eca2ddc0c4ee5600fa9d179a8b8f34d4e669b7.m3u8",
+      "sourceid": "wi9k0tfzc2",
+      "title": "Passing Arrays to Props",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084872",
+      "link": "https://embed-ssl.wistia.com/deliveries/e5ccdd97727a5137fab0366b13914dd9479047dc.m3u8",
+      "sourceid": "mws1rfts5g",
+      "title": "Rendering Arrays",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084873",
+      "link": "https://embed-ssl.wistia.com/deliveries/769dea33213b61a8de87f9b3ec9ffacf0281067b.m3u8",
+      "sourceid": "8x01ev1kwg",
+      "title": "Conditionals",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084874",
+      "link": "https://embed-ssl.wistia.com/deliveries/1da3d00a42d556852f90fb744212a727820f2ac6.m3u8",
+      "sourceid": "xi0dt5mms5",
+      "title": "Dynamic Component Styling",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084875",
+      "link": "https://embed-ssl.wistia.com/deliveries/aa110cf2d3a29a3956f29cef6e3b34898a5ee317.m3u8",
+      "sourceid": "jfpodmzbld",
+      "title": "Activity",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084876",
+      "link": "https://embed-ssl.wistia.com/deliveries/f4e2f7b4ec24d0ef57299d2c107d25aa61fa3846.m3u8",
+      "sourceid": "b6anas0bh1",
+      "title": "Install React Developer Tools",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084877",
+      "link": "https://embed-ssl.wistia.com/deliveries/180d8fbac90e49e0b5efec1f1ee646b67caa4247.m3u8",
+      "sourceid": "my4w395r20",
+      "title": "Activity : Amazon Cards",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084878",
+      "link": "https://embed-ssl.wistia.com/deliveries/43e8f4e74e2dbbbef602afdefc61332a7a9f821f.m3u8",
+      "sourceid": "0sp5lg81b0",
+      "title": "Handling Click Events",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084879",
+      "link": "https://embed-ssl.wistia.com/deliveries/71a3a11d29ecd7f2d3f515b9ce3352f0fca58c20.m3u8",
+      "sourceid": "gzl8em1tqp",
+      "title": "Handling Non-Click Events",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508487a",
+      "link": "https://embed-ssl.wistia.com/deliveries/1a7bf130e690247ba6e55e55dc1e8ad66aaac105.m3u8",
+      "sourceid": "yodcu6w0m1",
+      "title": "Event Object",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508487b",
+      "link": "https://embed-ssl.wistia.com/deliveries/9345c649f97a807a24c4c0eed382469bf167c14e.m3u8",
+      "sourceid": "fqimb4ht3k",
+      "title": "State in React",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508487c",
+      "link": "https://embed-ssl.wistia.com/deliveries/5a74635af1403013f47c1ed4de6f3bcec9eb70d4.m3u8",
+      "sourceid": "r2wcxtv140",
+      "title": "Hooks",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508487d",
+      "link": "https://embed-ssl.wistia.com/deliveries/b376c9ca638c4959986b83c39c400985602c2c2a.m3u8",
+      "sourceid": "zdeu855ixu",
+      "title": "useState( )",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508487e",
+      "link": "https://embed-ssl.wistia.com/deliveries/31fadd6f797aede425b77b25c1e502ca79045332.m3u8",
+      "sourceid": "usofsc3v98",
+      "title": "Activity : Create LikeButton",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508487f",
+      "link": "https://embed-ssl.wistia.com/deliveries/f067c0472e4293f29df27511187fc2b593cd1cb4.m3u8",
+      "sourceid": "dt6964tm08",
+      "title": "Closure in JS",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084880",
+      "link": "https://embed-ssl.wistia.com/deliveries/c131e2b179b8f9ac12e992ce4f430cfed6f1e882.m3u8",
+      "sourceid": "iz2n2vjmjz",
+      "title": "Re-render : How does it work?",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084881",
+      "link": "https://embed-ssl.wistia.com/deliveries/c068f74d246d548bd17dd43dfbc14975641be31d.m3u8",
+      "sourceid": "m585p9eow1",
+      "title": "Callback in Set State Function",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084882",
+      "link": "https://embed-ssl.wistia.com/deliveries/0127e40ef1fe1c418e710dea326fa9620e0f111d.m3u8",
+      "sourceid": "wwmmfy0cd6",
+      "title": "More about State",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084883",
+      "link": "https://embed-ssl.wistia.com/deliveries/383e5b002c08a8740394d238ca8b04fa301cf836.m3u8",
+      "sourceid": "3wonpy2pw0",
+      "title": "Objects & State",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084884",
+      "link": "https://embed-ssl.wistia.com/deliveries/1d526944d2e290b07eaec34f14501723d3445f51.m3u8",
+      "sourceid": "beo1099wxc",
+      "title": "Arrays & State",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084885",
+      "link": "https://embed-ssl.wistia.com/deliveries/4809c8b70990c7b901a7b2e2bb7aa06352db5f92.m3u8",
+      "sourceid": "a825i8tzje",
+      "title": "Activity : Create a Todo",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084886",
+      "link": "https://embed-ssl.wistia.com/deliveries/e3b43348a44f90436caa493a8f948309842340b0.m3u8",
+      "sourceid": "f7ubavy8v7",
+      "title": "Unique Key for List Items",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084887",
+      "link": "https://embed-ssl.wistia.com/deliveries/64e252fad6701cbbb55cbeb75b7c53323e0e2201.m3u8",
+      "sourceid": "teldktkmez",
+      "title": "Deleting from Arrays",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084888",
+      "link": "https://embed-ssl.wistia.com/deliveries/9f7acbcd4c3a2a6200f80d6e32d82528a97a2243.m3u8",
+      "sourceid": "y7uode5dn6",
+      "title": "Update All in Array",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084889",
+      "link": "https://embed-ssl.wistia.com/deliveries/7b6c4157f3fb09d7b09c9a5e22f4ad429f76c633.m3u8",
+      "sourceid": "i5q5v1hr2r",
+      "title": "Update One in Array",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508488a",
+      "link": "https://embed-ssl.wistia.com/deliveries/5c0a8cfbf72b8c9fdabbac59b99f713727b9c1f1.m3u8",
+      "sourceid": "l978s9o5ij",
+      "title": "Add a \"Mark as Done\" Feature to Todo",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508488c",
+      "link": "https://embed-ssl.wistia.com/deliveries/cc941aee0a0d336b994879a882cbe370ffd5a3dc.m3u8",
+      "sourceid": "z771gmrti1",
+      "title": "Todo Solution - Mark as Done Feature",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508488d",
+      "link": "https://embed-ssl.wistia.com/deliveries/35329059be01212060b2ccc0f5695f3f96557dce.m3u8",
+      "sourceid": "4z93m00hon",
+      "title": "Lottery Game (Part a)",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508488e",
+      "link": "https://embed-ssl.wistia.com/deliveries/7d7fa0c5e209d800e1dbac1e4bbc35d84e3c198f.m3u8",
+      "sourceid": "9giy9lv015",
+      "title": "Lottery Game (Part b)",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508488f",
+      "link": "https://embed-ssl.wistia.com/deliveries/883a5175dc34a9d7159fb95d1d758814de695d3b.m3u8",
+      "sourceid": "oxdzk9uk30",
+      "title": "Changes to Lottery Game",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084890",
+      "link": "https://embed-ssl.wistia.com/deliveries/80708d189243d0da992b050e3f5d6e20e591fcc5.m3u8",
+      "sourceid": "arg0x3mva9",
+      "title": "Component Types",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084891",
+      "link": "https://embed-ssl.wistia.com/deliveries/f835ee158aea5a6107e3478d0b8a67b1e1f5e1c8.m3u8",
+      "sourceid": "gi8ga2zsna",
+      "title": "Ticket Component",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084892",
+      "link": "https://embed-ssl.wistia.com/deliveries/a41426838c034c39ce61c4dde90fded307de9d33.m3u8",
+      "sourceid": "n1ao7hgtu0",
+      "title": "Lottery Component",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084893",
+      "link": "https://embed-ssl.wistia.com/deliveries/27c2ff37593ad7a41741aee429909c78e5b31806.m3u8",
+      "sourceid": "74yflm0r2v",
+      "title": "Functions as Props",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084894",
+      "link": "https://embed-ssl.wistia.com/deliveries/9d7785fab69188e9548a96a39ffaa2ea226ff1a9.m3u8",
+      "sourceid": "guhw2i2jxe",
+      "title": "Forms in React",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084895",
+      "link": "https://embed-ssl.wistia.com/deliveries/e67225722fe244dd7e536128c6b11f546db3d3ca.m3u8",
+      "sourceid": "89lh8fsgg4",
+      "title": "Labels in React",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084896",
+      "link": "https://embed-ssl.wistia.com/deliveries/778bdd7c832bd2bae2a967296bd389e222910a2d.m3u8",
+      "sourceid": "hy0g5eqlku",
+      "title": "Handling Multiple Inputs",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084897",
+      "link": "https://embed-ssl.wistia.com/deliveries/fd1316906c39c890544d77a1a337f1713332fdd5.m3u8",
+      "sourceid": "z4y61yvusf",
+      "title": "Comments Form",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084898",
+      "link": "https://embed-ssl.wistia.com/deliveries/160c783ce15552f7e7e21f4929d336076b85fd6e.m3u8",
+      "sourceid": "1ykjjond26",
+      "title": "Show Comments",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f9675084899",
+      "link": "https://embed-ssl.wistia.com/deliveries/91fa20d910a61a5cfb1ad792cbbac837aadf0de5.m3u8",
+      "sourceid": "7os8jzsxf4",
+      "title": "Validations",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508489a",
+      "link": "https://embed-ssl.wistia.com/deliveries/cce4e064216d5291010e9221b6ef1fb1d420d606.m3u8",
+      "sourceid": "c6i6unqvzv",
+      "title": "useEffect( )",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508489b",
+      "link": "https://embed-ssl.wistia.com/deliveries/5def4273b0ea49db9be08284c97f626749859e03.m3u8",
+      "sourceid": "zjmt2jajqh",
+      "title": "Dependencies in useEffect( )",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508489c",
+      "link": "https://embed-ssl.wistia.com/deliveries/74b1240a0e94b2b2bc6781ec55dd4f8581aa99ae.m3u8",
+      "sourceid": "rwfpdm1q0v",
+      "title": "Use Cases",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508489d",
+      "link": "https://embed-ssl.wistia.com/deliveries/232ab7a3e0dea5d7dd33d9233583299dc76c6563.m3u8",
+      "sourceid": "acm1j41ylo",
+      "title": "Material UI",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508489e",
+      "link": "https://embed-ssl.wistia.com/deliveries/2bb9f83128642547ade763e872fa7497d817cd50.m3u8",
+      "sourceid": "is38j2wjex",
+      "title": "Building Search Box",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f967508489f",
+      "link": "https://embed-ssl.wistia.com/deliveries/13e66ecf7c33e2c3d14342708a82210922bfe869.m3u8",
+      "sourceid": "utsgl1nljr",
+      "title": "Using Weather API",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f96750848a0",
+      "link": "https://embed-ssl.wistia.com/deliveries/3e25288f2f9505d17e81e6d3c8f86bd44ac365cb.m3u8",
+      "sourceid": "2o2pt2ciyn",
+      "title": "Building Info Box",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f96750848a1",
+      "link": "https://embed-ssl.wistia.com/deliveries/d6014e6e9fd5a225320fbf49294758a558c1bdd2.m3u8",
+      "sourceid": "hjbrjeyypc",
+      "title": "Weather App Component",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f96750848a2",
+      "link": "https://embed-ssl.wistia.com/deliveries/5ecbfe34a7e60e155ca9e877bd21e2b7ce544ffe.m3u8",
+      "sourceid": "vawttplzk8",
+      "title": "Added Feature",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f96750848a3",
+      "link": "https://embed-ssl.wistia.com/deliveries/a113969889479dead068f12c48ec85b2a0b4c70d.m3u8",
+      "sourceid": "x40uj8jslk",
+      "title": "Introduction to Tailwind",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f96750848a4",
+      "link": "https://embed-ssl.wistia.com/deliveries/d90ec9318a160a8e5bfb8e6062a400728aea108b.m3u8",
+      "sourceid": "evn5ufgz6f",
+      "title": "Tailwind CLI",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f96750848a5",
+      "link": "https://embed-ssl.wistia.com/deliveries/17d76974da14197621f0534317f8e015676469bb.m3u8",
+      "sourceid": "pyn4neoymm",
+      "title": "Typography & Styling",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f96750848a6",
+      "link": "https://embed-ssl.wistia.com/deliveries/2341c5f3995a8953f54935f39c056bd5962972be.m3u8",
+      "sourceid": "9syzoh23hf",
+      "title": "Colors & Spacing",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f96750848a7",
+      "link": "https://embed-ssl.wistia.com/deliveries/5700dbd8b8006040567fe146b8a28c0636e6ca9b.m3u8",
+      "sourceid": "dzw4bwn8xp",
+      "title": "Breakpoints in Tailwind",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f96750848a8",
+      "link": "https://embed-ssl.wistia.com/deliveries/505378bb0b33aafbc5019ae584cbfa64e3d845bd.m3u8",
+      "sourceid": "p0zruxts9x",
+      "title": "Apply Directive",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f96750848a9",
+      "link": "https://embed-ssl.wistia.com/deliveries/c0079af17d25e68b00d627a1baaca8568ae0bff3.m3u8",
+      "sourceid": "5ontnjieof",
+      "title": "Design a Card in Tailwind",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f96750848aa",
+      "link": "https://embed-ssl.wistia.com/deliveries/9272bc89d9446a839518f0a66b190cebbd9e9693.m3u8",
+      "sourceid": "v8uu56lx9r",
+      "title": "What is Redux?",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f96750848ab",
+      "link": "https://embed-ssl.wistia.com/deliveries/67c5f54302ad7ea559c07b3dec0f86724e20fa38.m3u8",
+      "sourceid": "ii6bc1g6f0",
+      "title": "Understanding Terms",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f96750848ac",
+      "link": "https://embed-ssl.wistia.com/deliveries/971c31a76de95327cd1042a04b95da0addffc076.m3u8",
+      "sourceid": "ii4u1p1vgt",
+      "title": "Setup Project",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f96750848ad",
+      "link": "https://embed-ssl.wistia.com/deliveries/5584d63c0ca9a3accbbaa1ae876cfae29862bcbf.m3u8",
+      "sourceid": "g9txxm3n9w",
+      "title": "Configuring Store",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f96750848ae",
+      "link": "https://embed-ssl.wistia.com/deliveries/b33844009f8681465d0ed1e1574df1bcdbedfb50.m3u8",
+      "sourceid": "pgyyvg2m6o",
+      "title": "Deciding Actions",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f96750848af",
+      "link": "https://embed-ssl.wistia.com/deliveries/b029b2271c7eeea0a8d568cf45a6cf4b4c46db08.m3u8",
+      "sourceid": "n2zyjawgmi",
+      "title": "Creating Reducers",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f96750848b0",
+      "link": "https://embed-ssl.wistia.com/deliveries/72c5fefe46c8776b1e058a32ac92df888d69e404.m3u8",
+      "sourceid": "qgmui16li6",
+      "title": "Todo Component (Provider & useSelector)",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f96750848b1",
+      "link": "https://embed-ssl.wistia.com/deliveries/ca331c12d88776caefd9e1fc3d6ed9d2eb65a916.m3u8",
+      "sourceid": "ri7yw7knn1",
+      "title": "AddTodo (Dispatching Actions)",
+      "type": "wistia"
+    },
+    {
+      "id": "69a991fe35734f96750848b2",
+      "link": "https://embed-ssl.wistia.com/deliveries/00caa01154ec370e3a617e9f5fb7a2c669fe365a.m3u8",
+      "sourceid": "fk6nknvz5h",
+      "title": "Delete Todo",
+      "type": "wistia"
+    }
+  ],
+  "courseId": "sigma-10",
+  "updatedAt": "2026-06-19T04:24:11.581Z",
+  "isFromDatabase": true
+}
