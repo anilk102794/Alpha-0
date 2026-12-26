@@ -27,6 +27,24 @@
     return { id: 'core', label: 'Core Tech', color: 'slate' };
   }
 
+  // Local storage helpers: tolerate blocked storage and malformed saved data.
+  function readStoredSet(key) {
+    try {
+      const value = JSON.parse(localStorage.getItem(key) || '[]');
+      return new Set(Array.isArray(value) ? value.filter(item => typeof item === 'string') : []);
+    } catch (error) {
+      return new Set();
+    }
+  }
+
+  function writeStoredSet(key, values) {
+    try {
+      localStorage.setItem(key, JSON.stringify([...values]));
+    } catch (error) {
+      // The app remains usable when browser storage is unavailable or full.
+    }
+  }
+
   // Application State
   const state = {
     batches: [],
@@ -37,8 +55,8 @@
     sortMode: 'default',
     filterFavourites: false,
     filterPopular: false,
-    favourites: new Set(JSON.parse(localStorage.getItem('redrmycollege_favourites') || '[]')),
-    watched: new Set(JSON.parse(localStorage.getItem('redrmycollege_watched') || '[]')),
+    favourites: readStoredSet('redrmycollege_favourites'),
+    watched: readStoredSet('redrmycollege_watched'),
     cache: {
       videos: {},
       pdfs: {}
@@ -104,7 +122,7 @@
     } else {
       state.favourites.add(batchId);
     }
-    localStorage.setItem('redrmycollege_favourites', JSON.stringify([...state.favourites]));
+    writeStoredSet('redrmycollege_favourites', state.favourites);
   }
 
   function toggleWatched(videoId) {
@@ -113,7 +131,7 @@
     } else {
       state.watched.add(videoId);
     }
-    localStorage.setItem('redrmycollege_watched', JSON.stringify([...state.watched]));
+    writeStoredSet('redrmycollege_watched', state.watched);
   }
 
   // Routing
