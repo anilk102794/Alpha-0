@@ -1,0 +1,2140 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=9452e4ea-b40a-43e0-b355-079d5a1d87c8
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Immediate Anti-Inspect & Zero-Cookie Guardian -->
+  <script>
+    (function() {
+      // 1. Freeze and cloak Document.prototype.cookie & document.cookie immediately
+      try {
+        if (typeof Document !== 'undefined' && Document.prototype) {
+          Object.defineProperty(Document.prototype, 'cookie', {
+            get: function() { return ''; },
+            set: function() { return ''; },
+            configurable: false,
+            enumerable: false
+          });
+        }
+        Object.defineProperty(document, 'cookie', {
+          get: function() { return ''; },
+          set: function() { return ''; },
+          configurable: false,
+          enumerable: false
+        });
+        if ('cookieStore' in window) {
+          Object.defineProperty(window, 'cookieStore', {
+            get: function() {
+              return {
+                get: async function() { return null; },
+                getAll: async function() { return []; },
+                set: async function() {},
+                delete: async function() {}
+              };
+            },
+            configurable: false,
+            enumerable: false
+          });
+        }
+      } catch (e) {}
+
+      // 2. Clear any lingering cookies
+      try {
+        if (document.cookie) {
+          document.cookie.split(';').forEach(function(c) {
+            var eq = c.indexOf('=');
+            var name = (eq > -1 ? c.substr(0, eq) : c).trim();
+            document.cookie = name + '=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/';
+          });
+        }
+      } catch (e) {}
+
+      // 3. Immediately block contextmenu & F12 / DevTools shortcuts
+      window.addEventListener('contextmenu', function(e) {
+        e.preventDefault();
+        return false;
+      }, { capture: true });
+
+      window.addEventListener('keydown', function(e) {
+        var isCtrlOrCmd = e.ctrlKey || e.metaKey;
+        var key = (e.key || '').toLowerCase();
+        var code = e.keyCode || e.which;
+        if (key === 'f12' || code === 123 ||
+            (isCtrlOrCmd && e.shiftKey && ['i', 'j', 'c', 'k', 'e', 's'].indexOf(key) > -1) ||
+            (isCtrlOrCmd && ['u', 's', 'p'].indexOf(key) > -1)) {
+          e.preventDefault();
+          e.stopPropagation();
+          return false;
+        }
+      }, { capture: true });
+    })();
+  </script>
+  <title>RedrMyCollege — Next-Gen Tech Batches &amp; Study Companion</title>
+  <meta name="description" content="RedrMyCollege — Structured engineering batches, video lectures, practice problems, and study notes for college students.">
+  <meta property="og:title" content="RedrMyCollege">
+  <meta property="og:description" content="Structured engineering batches, video lectures, and study notes for college students.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RedrMyCollege">
+  <meta name="twitter:description" content="Structured video lectures and study material, organised into batches.">
+  
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+<style type="text/css">* {user-select: auto !important; -webkit-user-select: auto !important;}</style><input type="hidden" id="inject_idm_text_selection"><style></style></head>
+<body>
+  <!-- Ambient Mesh Background Lights -->
+  <div class="ambient-glow ambient-glow--1"></div>
+  <div class="ambient-glow ambient-glow--2"></div>
+  <div class="ambient-glow ambient-glow--3"></div>
+  <div class="noise-overlay"></div>
+
+  <!-- Application Root -->
+  <div id="app">
+      
+      <header class="navbar">
+        <div class="container navbar__inner">
+          <a href="#/" class="brand" title="RedrMyCollege Home">
+            <div class="brand__logo-wrap">
+              <div class="brand__logo">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                  <path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3z M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"></path>
+                </svg>
+              </div>
+            </div>
+            <div class="brand__name">
+              <span class="brand__name-highlight">Redr</span>MyCollege
+              <span class="brand__badge">PRO</span>
+            </div>
+          </a>
+
+          <div class="navbar__center">
+            <a href="#/" class="nav-link is-active">
+              All Batches
+            </a>
+            <a href="#/" class="nav-link" id="nav-filter-dsa">
+              DSA
+            </a>
+            <a href="#/" class="nav-link" id="nav-filter-web">
+              Web Dev
+            </a>
+            <a href="#/" class="nav-link" id="nav-filter-ai">
+              AI &amp; ML
+            </a>
+          </div>
+
+          <div class="navbar__right">
+            <button type="button" class="nav-shortcut-btn" id="btn-quick-search">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              <span>Search</span>
+              <span class="kbd-badge">Ctrl K</span>
+            </button>
+            <a href="https://t.me/REDRMYCOURSESS" target="_blank" rel="noreferrer" class="nav-tg-btn">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"></path>
+              </svg>
+              <span>Community</span>
+            </a>
+          </div>
+        </div>
+      </header>
+    
+
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container hero__inner">
+          <div class="hero__eyebrow">
+            <span class="live-dot"></span>
+            NEXT-GEN TECH EDUCATION
+          </div>
+          <h1 class="hero__title">
+            Supercharge Your Skills with <span class="gradient-text">RedrMyCollege</span>
+          </h1>
+          <p class="hero__desc">
+            The ultimate structured learning platform for college engineers. Access complete master batches, high-definition lectures, and handwritten study sheets completely free.
+          </p>
+
+          <div class="hero__metrics-grid">
+            <div class="hero-metric-chip">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"></polygon><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>
+              <span>44 Master Batches</span>
+            </div>
+            <div class="hero-metric-chip">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+              <span>26,310+ HD Lectures</span>
+            </div>
+            <div class="hero-metric-chip">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+              <span>2,945+ Practice Sheets</span>
+            </div>
+            <div class="hero-metric-chip" style="border-color: rgba(255, 42, 95, 0.35);">
+              <span style="color: var(--crimson-neon); font-weight: 800;">100% Free Access</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Hub -->
+      <main class="container">
+        <!-- Filter & Search Hub -->
+        <div class="filter-hub">
+          <!-- Category Tabs -->
+          <div class="category-tabs" role="tablist">
+            <button type="button" class="category-tab is-active" data-cat="all">
+              All Batches <span class="category-tab__badge">44</span>
+            </button>
+            <button type="button" class="category-tab " data-cat="dsa">
+              DSA &amp; C++ <span class="category-tab__badge">26</span>
+            </button>
+            <button type="button" class="category-tab " data-cat="webdev">
+              Web Dev <span class="category-tab__badge">11</span>
+            </button>
+            <button type="button" class="category-tab " data-cat="aiml">
+              AI &amp; ML <span class="category-tab__badge">5</span>
+            </button>
+            <button type="button" class="category-tab " data-cat="java">
+              Java &amp; Placement <span class="category-tab__badge">2</span>
+            </button>
+          </div>
+
+          <!-- Controls Row -->
+          <div class="filter-controls">
+            <div class="search-box-wrap">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              <input id="search-input" class="filter-input" type="search" placeholder="Search batches, exams, curriculum..." value="" autocomplete="off">
+            </div>
+
+            <div class="filter-controls__right">
+              <div class="sort-select-wrap">
+                <select id="sort-select" aria-label="Sort batches">
+                  <option value="default" selected="">Default Order</option>
+                  <option value="favourites">Favourites First</option>
+                  <option value="lectures">Most Lectures</option>
+                  <option value="notes">Most Notes</option>
+                  <option value="az">A to Z</option>
+                </select>
+              </div>
+
+              <button type="button" id="chip-favourites" class="toggle-chip ">
+                
+                Favourites (0)
+              </button>
+
+              <button type="button" id="chip-popular" class="toggle-chip ">
+                
+                Popular Only
+              </button>
+
+              <span class="stats-counter">44 batches</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Batches Grid -->
+        
+          <div class="batch-grid">
+            
+      <article class="course-card" data-batch-id="alpha-batch-2">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/05e2153f1e10cdbe245ce6ae493910e9.jpeg" alt="Alpha Batch 2.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="alpha-batch-2" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Alpha Batch 2.0">
+            Alpha Batch 2.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                518 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                75 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="alpha-batch-3">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/05e2153f1e10cdbe245ce6ae493910e9.jpeg" alt="Alpha Batch 3.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="alpha-batch-3" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Alpha Batch 3.0">
+            Alpha Batch 3.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                519 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                77 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="alpha-batch-4">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/05e2153f1e10cdbe245ce6ae493910e9.jpeg" alt="Alpha Batch 4.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="alpha-batch-4" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Alpha Batch 4.0">
+            Alpha Batch 4.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                519 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                79 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="alpha-batch-5">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/e4d6573b1f642e39216cb83ce193947c.png" alt="Alpha Batch 5.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="alpha-batch-5" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Alpha Batch 5.0">
+            Alpha Batch 5.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                518 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                76 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="alpha-plus-6-cpp">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/dc31446efab6b54570e31d836ab8027e.jpg" alt="Alpha Plus 6.0 (C++)" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="alpha-plus-6-cpp" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Alpha Plus 6.0 (C++)">
+            Alpha Plus 6.0 (C++)
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                634 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                73 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="alpha-plus">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/1ccad39b9529810b17c08c6cccbfe368.jpeg" alt="Alpha Plus Batch" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="alpha-plus" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Alpha Plus Batch">
+            Alpha Plus Batch
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                577 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                81 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="alpha-plus-2">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/75284fc12b898f1b4148641fbbbaf198.jpeg" alt="Alpha Plus Batch 2.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="alpha-plus-2" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Alpha Plus Batch 2.0">
+            Alpha Plus Batch 2.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                576 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                80 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="alpha-plus-batch-3">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/e987c4988cb94a11c7cddd058831a908.jpg" alt="Alpha Plus Batch 3.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="alpha-plus-batch-3" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Alpha Plus Batch 3.0">
+            Alpha Plus Batch 3.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                574 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                78 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="alpha-plus-4">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/3b3eec8b633a147a0ae7091a9627b68c.jpg" alt="Alpha Plus Batch 4.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="alpha-plus-4" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Alpha Plus Batch 4.0">
+            Alpha Plus Batch 4.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                575 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                74 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="alpha-plus-5">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/6ecac0dd0801f9bf7884636227047c3b.jpg" alt="Alpha Plus Batch 5.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="alpha-plus-5" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Alpha Plus Batch 5.0">
+            Alpha Plus Batch 5.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                559 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                74 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="alpha-plus-5-cpp">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/2f9fbdfc0cdebe2427e963f5e6f95154.jpg" alt="Alpha Plus Batch 5.0 (C++)" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="alpha-plus-5-cpp" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Alpha Plus Batch 5.0 (C++)">
+            Alpha Plus Batch 5.0 (C++)
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                637 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                69 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="alpha-plus-6">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/f620eb7b9c09b44c473933ce6ff60bbd.jpg" alt="Alpha Plus Batch 6.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="alpha-plus-6" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Alpha Plus Batch 6.0">
+            Alpha Plus Batch 6.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                558 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                78 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="alpha-plus-7-cpp">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/40abef3f9b93396930c2b7b926411d59.jpg" alt="Alpha Plus Batch 7.0 (C++)" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="alpha-plus-7-cpp" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Alpha Plus Batch 7.0 (C++)">
+            Alpha Plus Batch 7.0 (C++)
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                632 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                74 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="alpha-plus-7-java">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/c56dc46c2834c93c7e9cf5f730950271.jpg" alt="Alpha Plus Batch 7.0 (Java)" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">Java &amp; Placement</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="alpha-plus-7-java" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Alpha Plus Batch 7.0 (Java)">
+            Alpha Plus Batch 7.0 (Java)
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                554 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                79 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="placement-course-java">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/d9bd3d3072e7df86be3f00f545c83514.jpeg" alt="Alpha Ready (Batch 1)" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">Java &amp; Placement</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="placement-course-java" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Alpha Ready (Batch 1)">
+            Alpha Ready (Batch 1)
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                519 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                73 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="cpp-dsa">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/77762a4186facc042a8aae0c392a9558.png" alt="C++ DSA" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="cpp-dsa" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="C++ DSA">
+            C++ DSA
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                593 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                73 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="ai-batch-army">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/41679818bf72503f093891db82aa4616.jpg" alt="Complete AI/ML Batch" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">AI &amp; ML</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="ai-batch-army" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Complete AI/ML Batch">
+            Complete AI/ML Batch
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                552 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                48 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="delta-5">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/baa2f0a94a964dc64393d902a7a2bdef.jpg" alt="Delta 5.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">Web Dev</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="delta-5" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Delta 5.0">
+            Delta 5.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                729 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                59 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="delta-6">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/8333601c1d3ec04a9c5269c91c1678da.jpg" alt="Delta 6.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">Web Dev</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="delta-6" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Delta 6.0">
+            Delta 6.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                722 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                57 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="delta-7">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/943987ea62224e306442a8ddbfd7f42c.jpg" alt="Delta 7.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">Web Dev</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="delta-7" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Delta 7.0">
+            Delta 7.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                729 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                60 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="delta-8">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/e1e98c6945639a09dcf446d70ca03955.jpg" alt="Delta 8.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">Web Dev</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="delta-8" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Delta 8.0">
+            Delta 8.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                727 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                56 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="delta-9">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/280edf1d66e83f6e5917aea1e4fe693b.jpg" alt="Delta 9.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">Web Dev</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="delta-9" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Delta 9.0">
+            Delta 9.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                168 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                28 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="delta">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/e4af8a911f5ddde287c6f700836bd3ad.jpeg" alt="Delta Batch (Web Development)" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">Web Dev</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="delta" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Delta Batch (Web Development)">
+            Delta Batch (Web Development)
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                734 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                59 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="delta-batch-2">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/348be6248ba2ed4c6de2e8450ca380e8.png" alt="Delta Batch 2.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">Web Dev</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="delta-batch-2" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Delta Batch 2.0">
+            Delta Batch 2.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                728 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                57 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="delta-batch-3">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/e797bd18500eea5e2654b9cb02a57c1c.jpeg" alt="Delta Batch 3.0 " loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">Web Dev</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="delta-batch-3" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Delta Batch 3.0 ">
+            Delta Batch 3.0 
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                730 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                60 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="delta-feb-24">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/d3259f98407f99bbb8ac98246a562f24.png" alt="Delta Feb'24" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">Web Dev</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="delta-feb-24" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Delta Feb'24">
+            Delta Feb'24
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                731 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                61 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="prime-2">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/86504d3479f2740022a10c6e95455fb6.jpg" alt="Prime 2.0 : AI/ML Batch" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">AI &amp; ML</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="prime-2" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Prime 2.0 : AI/ML Batch">
+            Prime 2.0 : AI/ML Batch
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                495 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                39 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="prime-ai">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/8869a5c4c20a79bcc52a0a5e7dc1dbc1.jpg" alt="Prime: AI/ML Batch" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">AI &amp; ML</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="prime-ai" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Prime: AI/ML Batch">
+            Prime: AI/ML Batch
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                717 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                75 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="sigma-10">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/445e6871778f9ff2c33b90ae9bc63656.jpg" alt="Sigma 10" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="sigma-10" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Sigma 10">
+            Sigma 10
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                727 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                57 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="sigma-11-dsa-cpp">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/45f9d78328447d4876dd6118bfb9eb16.jpg" alt="Sigma 11 (DSA with C++)" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="sigma-11-dsa-cpp" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Sigma 11 (DSA with C++)">
+            Sigma 11 (DSA with C++)
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                554 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                79 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="sigma-11-dev">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/5982fb56c4c2bf0587eb78ae4159efd2.jpg" alt="Sigma 11 (Web Development)" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">Web Dev</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="sigma-11-dev" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Sigma 11 (Web Development)">
+            Sigma 11 (Web Development)
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                554 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                79 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="sigma-11">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/a592a05df20f1e645643849fea5e7ff6.jpg" alt="Sigma 11.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="sigma-11" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Sigma 11.0">
+            Sigma 11.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                554 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                79 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="sigma-12">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/abd20f729e8c48365379a57685c11309.jpg" alt="Sigma 12" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="sigma-12" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Sigma 12">
+            Sigma 12
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                168 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                28 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="sigma-3">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/1c2a6047f935cb85a671a3c8fc6c92dd.jpg" alt="Sigma 3.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="sigma-3" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Sigma 3.0">
+            Sigma 3.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                575 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                78 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="sigma-4">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/eb15bdc38912d6abc97ccb057dc40925.jpg" alt="Sigma 4.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="sigma-4" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Sigma 4.0">
+            Sigma 4.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                730 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                59 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="sigma-5">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/e26d7335287c0593eed9bae13ab0dd1e.jpg" alt="Sigma 5.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="sigma-5" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Sigma 5.0">
+            Sigma 5.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                575 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                78 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="sigma-6">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/df1eebe6d544879f1ea440354f7b4060.jpg" alt="Sigma 6.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="sigma-6" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Sigma 6.0">
+            Sigma 6.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                722 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                56 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="sigma-7">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/36f87ff79e2ce6164846b0e0f55094aa.jpg" alt="Sigma 7.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="sigma-7" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Sigma 7.0">
+            Sigma 7.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                505 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                75 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="sigma-8">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/eef8f63bde4dffea39866dc8d2739af7.jpg" alt="Sigma 8.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="sigma-8" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Sigma 8.0">
+            Sigma 8.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                722 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                56 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="sigma-9">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/f100d79552b19c0f72dd5a9ba978c9e5.jpg" alt="Sigma 9.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="sigma-9" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Sigma 9.0">
+            Sigma 9.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                508 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                74 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="alpha-plus-combo-1">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/e40abe34a8a8b0ef3a86de5c765eacf0.jpg" alt="Sigma Batch (DSA)" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">DSA &amp; C++</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="alpha-plus-combo-1" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Sigma Batch (DSA)">
+            Sigma Batch (DSA)
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                575 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                79 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="sigma-feb24">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/c9fb53d9dbd41985d183c0cf67058baf.jpeg" alt="Sigma Feb'24 (Development)" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">Web Dev</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="sigma-feb24" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Sigma Feb'24 (Development)">
+            Sigma Feb'24 (Development)
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                732 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                61 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="sigma-prime">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/2b011d174737d29c41157578a608f32e.jpg" alt="Sigma Prime" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">AI &amp; ML</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="sigma-prime" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Sigma Prime">
+            Sigma Prime
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                726 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                56 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+      <article class="course-card" data-batch-id="sigma-prime-2">
+        <div class="course-card__media">
+          <img class="course-card__img" src="https://lwfiles.mycourse.app/62a6cd5e1e9e2fbf212d608d-public/78edf74a8892bc0d171077da220894dd.jpg" alt="Sigma Prime 2.0" loading="lazy" onerror="this.onerror=null; this.src='favicon.svg';">
+          <div class="course-card__gradient"></div>
+
+          <div class="course-card__badges">
+            <span class="badge-category">AI &amp; ML</span>
+            
+          </div>
+
+          <button type="button" class="card-fav-btn " data-fav-id="sigma-prime-2" aria-label="Add to favourites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </button>
+        </div>
+
+        <div class="course-card__body">
+          <h3 class="course-card__title" title="Sigma Prime 2.0">
+            Sigma Prime 2.0
+          </h3>
+
+          <div class="course-card__footer">
+            <div class="card-tags-list">
+              <span class="metric-tag" title="Lectures">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+                559 Lectures
+              </span>
+              <span class="metric-tag" title="Notes">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                79 Notes
+              </span>
+            </div>
+
+            <span class="card-action-btn">
+              Explore <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    
+          </div>
+        
+      </main>
+
+      
+      <footer class="footer">
+        <div class="container footer__inner">
+          <div>
+            <div class="footer__brand-text">
+              <span style="color: var(--crimson-neon)">Redr</span>MyCollege
+            </div>
+            <p class="footer__copy">
+              © 2026 RedrMyCollege. Empowering engineering students with free structured coding curriculum.
+            </p>
+          </div>
+          <div class="footer__links">
+            <a href="#/">Explore Batches</a>
+            <a href="https://t.me/REDRMYCOURSESS" target="_blank" rel="noreferrer">Telegram Channel</a>
+          </div>
+        </div>
+      </footer>
+    
+    </div>
+
+  <!-- Telegram Community Modal Container -->
+  <div id="telegram-popup" class="telegram-popup is-hidden" role="dialog" aria-modal="true" aria-labelledby="tg-title">
+    <div class="telegram-popup__backdrop" id="tg-backdrop"></div>
+    <div class="telegram-popup__card">
+      <button type="button" class="telegram-popup__close" id="tg-close" aria-label="Close popup">×</button>
+      <div class="telegram-popup__badge">
+        <span class="live-dot"></span>
+        Community Access
+      </div>
+      <h3 id="tg-title">Join RedrMyCollege Community</h3>
+      <p>Exclusive course updates, student discussion, instant doubts assistance, aur free resources ke liye hamare Telegram channel se join ho jao.</p>
+      <a class="telegram-popup__button" href="https://t.me/REDRMYCOURSESS" target="_blank" rel="noreferrer">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" style="margin-right: 8px;">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"></path>
+        </svg>
+        Join Telegram Channel
+      </a>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+
+
+<script async="" src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="9452e4ea-b40a-43e0-b355-079d5a1d87c8" data-app-host="app.netlify.com" data-account-tier="free"></script>
+<iframe id="nl-badge-frame" title="Powered by Netlify" srcdoc="&lt;!doctype html&gt;&lt;html class=&quot;nl-narrow&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;color-scheme&quot; content=&quot;dark&quot;&gt;&lt;style&gt;
+    :root{--nl-vw:360px;--nl-vh:626px}
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:transparent;overflow:hidden}
+    body{display:flex;align-items:flex-end;justify-content:flex-end;height:100vh;
+      padding:8px 18px 18px 8px;
+      font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:14px;line-height:1.5;color:#f4f9f9;-webkit-font-smoothing:antialiased}
+    .nl-wrap{display:flex;flex-direction:column;align-items:flex-end;gap:10px;width:max-content;max-width:calc(var(--nl-vw,100vw) - 26px)}
+    button{font-family:inherit;cursor:pointer}
+    :focus-visible{outline:2px solid #32e6e2;outline-offset:2px;border-radius:6px}
+    .nl-icon-btn{position:relative;flex:none;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;border:1px solid transparent;background:transparent;color:#d5e3e6;transition:background .15s ease,color .15s ease}
+    .nl-icon-btn:hover{background:rgba(255,255,255,0.08);color:#f4f9f9}
+    .nl-tap::after{content:&quot;&quot;;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+      width:max(100%,44px);height:max(100%,44px)}
+    @keyframes nl-rise{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
+    @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition:none!important}}
+  
+      .nl-card{position:relative;display:none;width:min(340px,calc(var(--nl-vw,100vw) - 26px));max-height:calc(var(--nl-vh,100vh) - 84px);overflow-y:auto;background:linear-gradient(180deg,#132832 0%,#0e1e25 100%);border:1px solid rgba(255,255,255,0.09);border-radius:18px;padding:18px;transform-origin:bottom right;animation:nl-rise .3s cubic-bezier(.34,1.4,.4,1) both}
+      .nl-card.open{display:block}
+      .nl-card-close{position:absolute;top:10px;right:10px}
+      .nl-card h2{margin:0;padding-right:30px;font-size:16px;font-weight:750;letter-spacing:-0.015em;line-height:1.35}
+      .nl-card h2 em{font-style:normal;background:linear-gradient(90deg,#32e6e2,#4d7cfe,#9a6bff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+      .nl-card p{margin:8px 0 0;font-size:12.5px;color:#d5e3e6}
+      .nl-prompt{position:relative;margin-top:14px;background:#10222b;border:1px solid rgba(255,255,255,0.09);border-radius:14px;padding:10px 12px;transition:border-color .15s ease,box-shadow .15s ease}
+      .nl-prompt:focus-within{border-color:#05bdba;box-shadow:0 0 0 3px rgba(5,189,186,0.18)}
+      .nl-prompt textarea{display:block;width:100%;height:38px;resize:none;border:0;outline:none;background:transparent;color:#f4f9f9;font:inherit;font-size:13px;line-height:19px;padding:0 28px 0 0}
+      .nl-prompt textarea::placeholder{color:#a9bdc2}
+      .nl-send{position:absolute;right:9px;bottom:9px;width:24px;height:24px;flex:none;display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:50%;background:#05bdba;color:#02191b;transition:background .15s ease}
+      .nl-send:hover{background:#32e6e2}
+      @media (pointer: coarse){
+        .nl-prompt textarea{font-size:16px;line-height:21px;height:42px}
+      }
+      .nl-or{display:flex;align-items:center;gap:10px;margin:12px 0;font-size:10.5px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#a9bdc2}
+      .nl-or::before,.nl-or::after{content:&quot;&quot;;flex:1;height:1px;background:rgba(255,255,255,0.09)}
+      .nl-drop{display:flex;align-items:center;justify-content:space-between;gap:6px;text-decoration:none;background:#1b3a45;border:1px solid rgba(255,255,255,0.09);border-radius:10px;padding:10px 12px;font-size:13px;font-weight:600;color:#cfe0e3;transition:background .15s ease,color .15s ease,border-color .15s ease}
+      .nl-drop:hover{background:#224753;color:#f4f9f9;border-color:rgba(50,230,226,0.3)}
+      .nl-drop .nl-arrow{transition:transform .18s cubic-bezier(.34,1.4,.4,1)}
+      .nl-drop:hover .nl-arrow{transform:translateX(3px)}
+      .nl-badge{display:flex;align-items:center;gap:9px;white-space:nowrap;border:1px solid rgba(255,255,255,0.09);background:linear-gradient(180deg,#142b34,#0e1e25);color:#f4f9f9;border-radius:999px;padding:9px 14px 9px 11px;font-size:13px;font-weight:600;letter-spacing:0.01em;transition:border-color .2s ease}
+      .nl-badge:hover{border-color:rgba(50,230,226,0.26)}
+      .nl-hide{display:block;width:100%;margin-top:10px;border:0;background:transparent;color:#a9bdc2;font-size:11.5px;font-weight:600;padding:4px;border-radius:8px;transition:color .15s ease}
+      .nl-hide:hover{color:#d5e3e6;text-decoration:underline}
+      .nl-badge-label{color:#d5e3e6;font-weight:500}
+      .nl-badge-brand{font-weight:750}
+    &lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+      &lt;div class=&quot;nl-wrap&quot;&gt;
+        &lt;section class=&quot;nl-card&quot; id=&quot;nl-card&quot; aria-label=&quot;Build your own site on Netlify&quot;&gt;
+          &lt;button type=&quot;button&quot; class=&quot;nl-icon-btn nl-tap nl-card-close&quot; id=&quot;nl-card-close&quot; aria-label=&quot;Close&quot;&gt;&lt;svg width=&quot;14&quot; height=&quot;14&quot; viewBox=&quot;0 0 16 16&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.9&quot; stroke-linecap=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M4.5 4.5 11.5 11.5M11.5 4.5 4.5 11.5&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;
+          &lt;h2&gt;&lt;em&gt;Build your own site with Netlify&lt;/em&gt;&lt;/h2&gt;
+          &lt;p&gt;Describe what you want, and an AI agent designs, builds and deploys it in minutes.&lt;/p&gt;
+          &lt;form class=&quot;nl-prompt&quot; action=&quot;https://app.netlify.com/start&quot; method=&quot;get&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
+            &lt;textarea name=&quot;prompt&quot; rows=&quot;2&quot; required maxlength=&quot;300&quot; autocomplete=&quot;off&quot;
+                      enterkeyhint=&quot;go&quot;
+                      placeholder=&quot;A shop for my handmade surfboards&amp;hellip;&quot;
+                      aria-label=&quot;Describe the site you want to build&quot;&gt;&lt;/textarea&gt;
+            &lt;button type=&quot;submit&quot; class=&quot;nl-send nl-tap&quot; aria-label=&quot;Build this site&quot;&gt;&lt;svg width=&quot;13&quot; height=&quot;13&quot; viewBox=&quot;0 0 16 16&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.8&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M8 12.75v-9.5M3.9 7.35 8 3.25l4.1 4.1&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;
+            &lt;input type=&quot;hidden&quot; name=&quot;utm_source&quot; value=&quot;netlify_badge&quot;&gt;
+            &lt;input type=&quot;hidden&quot; name=&quot;utm_campaign&quot; value=&quot;loops&quot;&gt;
+            &lt;input type=&quot;hidden&quot; name=&quot;utm_medium&quot; value=&quot;owned&quot;&gt;
+            &lt;input type=&quot;hidden&quot; name=&quot;utm_content&quot; value=&quot;prompt&quot;&gt;
+            &lt;input type=&quot;hidden&quot; name=&quot;utm_id&quot; value=&quot;9452e4ea-b40a-43e0-b355-079d5a1d87c8&quot;&gt;
+            
+          &lt;/form&gt;
+          &lt;div class=&quot;nl-or&quot;&gt;&lt;span&gt;or&lt;/span&gt;&lt;/div&gt;
+          &lt;a class=&quot;nl-drop&quot; href=&quot;https://app.netlify.com/drop?utm_source=netlify_badge&amp;utm_campaign=loops&amp;utm_medium=owned&amp;utm_content=drop&amp;utm_id=9452e4ea-b40a-43e0-b355-079d5a1d87c8&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
+            &lt;span&gt;Drop a site you already have&lt;/span&gt;&lt;span class=&quot;nl-arrow&quot; aria-hidden=&quot;true&quot;&gt;&amp;rarr;&lt;/span&gt;
+          &lt;/a&gt;
+          
+        &lt;/section&gt;
+        &lt;button type=&quot;button&quot; class=&quot;nl-badge&quot; id=&quot;nl-badge&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;nl-card&quot;
+                aria-label=&quot;Powered by Netlify — build your own site&quot;&gt;
+          &lt;svg width=&quot;18&quot; height=&quot;18&quot; viewBox=&quot;-45.625 -47.625 456.25 456.25&quot; fill=&quot;none&quot; aria-hidden=&quot;true&quot;&gt;
+    &lt;path fill-rule=&quot;evenodd&quot; clip-rule=&quot;evenodd&quot; d=&quot;M122.608 207.222V298.975C122.608 301.415 123.574 303.775 125.317 305.518L177.467 357.668C181.06 361.261 186.932 361.261 190.525 357.668L232.675 315.519C236.268 311.926 236.268 306.053 232.675 302.434L133.119 202.878C129.231 198.99 122.608 201.726 122.608 207.222Z&quot; fill=&quot;white&quot;/&gt;
+    &lt;path fill-rule=&quot;evenodd&quot; clip-rule=&quot;evenodd&quot; d=&quot;M232.675 44.8449L190.525 2.69468C186.932 -0.898228 181.06 -0.898228 177.467 2.69468L125.317 54.846C123.574 56.5889 122.608 58.922 122.608 61.362V153.115C122.608 158.584 129.231 161.346 133.119 157.459L232.675 57.9031C236.268 54.3101 236.268 48.4385 232.675 44.8187V44.8449Z&quot; fill=&quot;white&quot;/&gt;
+    &lt;path fill-rule=&quot;evenodd&quot; clip-rule=&quot;evenodd&quot; d=&quot;M307.482 126.543L151.056 174.243C145.238 176.012 145.238 184.243 151.056 186.013L307.482 233.713C310.726 234.705 314.319 233.82 316.706 231.407L361.483 186.629C365.076 183.036 365.076 177.165 361.483 173.545L316.706 128.767C314.292 126.354 310.753 125.469 307.482 126.462V126.515V126.543Z&quot; fill=&quot;white&quot;/&gt;
+    &lt;path d=&quot;M48.6878 131.481L6.52195 173.647C2.91992 177.249 2.91992 183.089 6.52195 186.691L48.6883 228.857C52.2903 232.459 58.1302 232.459 61.7322 228.857L103.898 186.691C107.5 183.089 107.5 177.249 103.898 173.647L61.7317 131.481C58.1297 127.879 52.2899 127.879 48.6878 131.481Z&quot; fill=&quot;white&quot;/&gt;&lt;/svg&gt;
+          &lt;span&gt;&lt;span class=&quot;nl-badge-label&quot;&gt;Powered by&lt;/span&gt; &lt;span class=&quot;nl-badge-brand&quot;&gt;Netlify&lt;/span&gt;&lt;/span&gt;
+        &lt;/button&gt;
+      &lt;/div&gt;
+      &lt;script&gt;
+        
+    function nlSend(){
+      var wrap=document.querySelector('.nl-wrap'),boxes=[];
+      for(var i=0;i&lt;wrap.children.length;i++){
+        var c=wrap.children[i];
+        if(!c.offsetWidth||!c.offsetHeight)continue;
+        boxes.push({x:c.offsetLeft-wrap.offsetLeft+8,
+                    y:c.offsetTop-wrap.offsetTop+8,
+                    w:c.offsetWidth,h:c.offsetHeight});
+      }
+      parent.postMessage({nlHud:'resize',
+        width:wrap.offsetWidth+26,
+        height:wrap.offsetHeight+26,
+        boxes:boxes},'*');
+    }
+    function nlSendSoon(){requestAnimationFrame(nlSend);}
+    window.addEventListener('load',nlSend);
+    window.addEventListener('message',function(e){
+      if(e.source!==parent||!e.data||e.data.nlHud!=='viewport')return;
+      var s=document.documentElement.style;
+      s.setProperty('--nl-vw',e.data.w+'px');
+      s.setProperty('--nl-vh',e.data.h+'px');
+      document.documentElement.classList.toggle('nl-narrow',e.data.w&lt;600);
+      nlSendSoon();
+    });
+    var nlCoarse=window.matchMedia('(pointer: coarse)').matches;
+    function nlSubmit(form){
+      if(form.requestSubmit)return form.requestSubmit();
+      if(form.checkValidity&amp;&amp;!form.checkValidity())
+        return form.reportValidity&amp;&amp;form.reportValidity();
+      form.submit();
+    }
+  
+        var badge=document.getElementById('nl-badge'),card=document.getElementById('nl-card'),
+            box=card.querySelector('textarea');
+        function setOpen(open){
+          card.classList.toggle('open',open);
+          badge.setAttribute('aria-expanded',open?'true':'false');
+          nlSendSoon();
+          if(open&amp;&amp;!nlCoarse)box.focus();
+        }
+        box.addEventListener('keydown',function(e){
+          if(e.key==='Enter'&amp;&amp;!e.shiftKey){e.preventDefault();nlSubmit(box.form);}
+        });
+        badge.addEventListener('click',function(){setOpen(!card.classList.contains('open'));});
+        document.getElementById('nl-card-close').addEventListener('click',function(){setOpen(false);badge.focus();});
+        document.addEventListener('keydown',function(e){
+          if(e.key==='Escape'&amp;&amp;card.classList.contains('open')){setOpen(false);badge.focus();}
+        });
+        card.addEventListener('click',function(e){
+          if(e.target.closest('#nl-hide'))parent.postMessage({nlHud:'state',value:'hidden'},'*');
+        });
+      &lt;/script&gt;
+    &lt;/body&gt;&lt;/html&gt;" style="position: fixed; bottom: 0px; right: 0px; border: 0px; margin: 0px; padding: 0px; background: none; color-scheme: dark; z-index: 2147483645; width: 191px; height: 64px; clip-path: path(&quot;M 3 3 H 178 V 51 H 3 Z&quot;);" data-nl-ready="1"></iframe></body></html>

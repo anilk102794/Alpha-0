@@ -1,0 +1,18 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff2a5f"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#ff2a5f" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+  <rect width="180" height="180" rx="40" fill="#090d16"/>
+  <rect x="2" y="2" width="176" height="176" rx="38" stroke="url(#grad)" stroke-width="4" stroke-opacity="0.6"/>
+  <!-- Stylized R Monogram & Cap -->
+  <path d="M52 42h40c22.091 0 40 16.118 40 36s-17.909 36-40 36H78v28H52V42zm26 48h14c7.732 0 14-5.373 14-12s-6.268-12-14-12H78v24z" fill="url(#grad)" filter="url(#glow)"/>
+  <path d="M96 114l34 34h-32l-22-26 10-8h10z" fill="url(#grad)"/>
+  <!-- Graduation Diamond Accent -->
+  <polygon points="135,46 147,56 135,66 123,56" fill="#38bdf8"/>
+</svg>
