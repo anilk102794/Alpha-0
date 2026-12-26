@@ -1,0 +1,3472 @@
+{
+  "videos": [
+    {
+      "id": "69bf0fd6109eb5ff43037396",
+      "link": "https://embed-ssl.wistia.com/deliveries/e528840417b04bc457dfcafdeaa133bbbd28d750.m3u8",
+      "sourceid": "u7ki7cc289",
+      "title": "Orientation Session (Recording)",
+      "type": "wistia"
+    },
+    {
+      "id": "69c9aa282b713d4a5d0badf3",
+      "link": "https://embed-ssl.wistia.com/deliveries/9fe472ab417447d71885e70256b0b7aa04bd14f4.m3u8",
+      "sourceid": "ssf5hf60sh",
+      "title": "Linkedin Mentorship Session (Recording)",
+      "type": "wistia"
+    },
+    {
+      "id": "69bd5da3d9aef2b58c01da15",
+      "link": "https://embed-ssl.wistia.com/deliveries/63aeff88e944378d3a8278ff6884982f74185cfb.m3u8",
+      "sourceid": "wkujeejs3a",
+      "title": "Course Objective",
+      "type": "wistia"
+    },
+    {
+      "id": "69bd5da3d9aef2b58c01da16",
+      "link": "https://embed-ssl.wistia.com/deliveries/46e9f750ccf6c76fb09604f20930d245e634529d.m3u8",
+      "sourceid": "rsniy0riw6",
+      "title": "What will we Learn?",
+      "type": "wistia"
+    },
+    {
+      "id": "69bd5da3d9aef2b58c01da17",
+      "link": "https://embed-ssl.wistia.com/deliveries/ebcef255ab7723d1ae842cb694f69615f04ae8da.m3u8",
+      "sourceid": "4i3oxtsq3k",
+      "title": "Schedule",
+      "type": "wistia"
+    },
+    {
+      "id": "69bd5da3d9aef2b58c01da18",
+      "link": "https://embed-ssl.wistia.com/deliveries/f2b7832cfa7bae2cb0347e763544aa354d643da4.m3u8",
+      "sourceid": "855fmh02ab",
+      "title": "Why did we choose Python?",
+      "type": "wistia"
+    },
+    {
+      "id": "69bd5da3d9aef2b58c01da19",
+      "link": "https://embed-ssl.wistia.com/deliveries/fee75a0ccb9134afb48d57517a664854a466685e.m3u8",
+      "sourceid": "cz0f5pamfs",
+      "title": "Tools to Install",
+      "type": "wistia"
+    },
+    {
+      "id": "69bd5da3d9aef2b58c01da1b",
+      "link": "https://embed-ssl.wistia.com/deliveries/70073f9f96361fd63291625843f908c8c03fcd9a.m3u8",
+      "sourceid": "bq8e34txli",
+      "title": "Using Visual Studio Code",
+      "type": "wistia"
+    },
+    {
+      "id": "69bd5da3d9aef2b58c01da1c",
+      "link": "https://embed-ssl.wistia.com/deliveries/9b847092757f4ae3460f3d91fa835c92b7d2f1a8.m3u8",
+      "sourceid": "fpa8hfpqqg",
+      "title": "Our First Program",
+      "type": "wistia"
+    },
+    {
+      "id": "69bd5da3d9aef2b58c01da1d",
+      "link": "https://embed-ssl.wistia.com/deliveries/ae64ffcef138b412a5ce691c3af8d48d2da1d724.m3u8",
+      "sourceid": "n8gqwiclkc",
+      "title": "Variables in Python",
+      "type": "wistia"
+    },
+    {
+      "id": "69bd5da3d9aef2b58c01da1e",
+      "link": "https://embed-ssl.wistia.com/deliveries/7d7d1dbcf27ac459e0d4c13b5c2c1c802df4fe1f.m3u8",
+      "sourceid": "hlf54dd4xw",
+      "title": "Data Types in Python",
+      "type": "wistia"
+    },
+    {
+      "id": "69bd5da3d9aef2b58c01da1f",
+      "link": "https://embed-ssl.wistia.com/deliveries/2c127a3b0388d8cea5d808e0462e62212a140255.m3u8",
+      "sourceid": "v1gbqf2yeg",
+      "title": "Keywords & Comments",
+      "type": "wistia"
+    },
+    {
+      "id": "69bd5da3d9aef2b58c01da20",
+      "link": "https://embed-ssl.wistia.com/deliveries/6d54d42094d40d3ca6a923ddb34e6fb2fea024e7.m3u8",
+      "sourceid": "6nm3mlt9s8",
+      "title": "Style Guide",
+      "type": "wistia"
+    },
+    {
+      "id": "69bd5da3d9aef2b58c01da21",
+      "link": "https://embed-ssl.wistia.com/deliveries/9c047a7634841bc09019a9b5e8ce26321c1d4180.m3u8",
+      "sourceid": "ovgnnzfio4",
+      "title": "Arithmetic Operators",
+      "type": "wistia"
+    },
+    {
+      "id": "69bd5da3d9aef2b58c01da22",
+      "link": "https://embed-ssl.wistia.com/deliveries/03723616e97efb9a4243b73e1d91252292dfc900.m3u8",
+      "sourceid": "o1w2wu8se3",
+      "title": "Relational Operators",
+      "type": "wistia"
+    },
+    {
+      "id": "69bd5da3d9aef2b58c01da23",
+      "link": "https://embed-ssl.wistia.com/deliveries/bb3b47ba1d7cfc88d6976749fb8806777e6031a4.m3u8",
+      "sourceid": "ioqw0jzmf3",
+      "title": "Assignment Operators",
+      "type": "wistia"
+    },
+    {
+      "id": "69bd5da3d9aef2b58c01da24",
+      "link": "https://embed-ssl.wistia.com/deliveries/200d2e6945e2c542b553cead5973f0bf07caffc0.m3u8",
+      "sourceid": "t994m2lbt5",
+      "title": "Logical Operators",
+      "type": "wistia"
+    },
+    {
+      "id": "69bd5da3d9aef2b58c01da25",
+      "link": "https://embed-ssl.wistia.com/deliveries/0d42dc6d75acc91d7b73c965773fd1f4e05b2e93.m3u8",
+      "sourceid": "vwuhakkgkb",
+      "title": "Operator Precedence",
+      "type": "wistia"
+    },
+    {
+      "id": "69bd5da3d9aef2b58c01da26",
+      "link": "https://embed-ssl.wistia.com/deliveries/00b28dcfb71c34ac6367616553991c6c79741e18.m3u8",
+      "sourceid": "f6coq9ckzz",
+      "title": "Type Conversion & Casting",
+      "type": "wistia"
+    },
+    {
+      "id": "69bd5da3d9aef2b58c01da27",
+      "link": "https://embed-ssl.wistia.com/deliveries/d9e56abd4ed524199c4cdc69e57e9c1771f2859d.m3u8",
+      "sourceid": "v2k8lnbh2k",
+      "title": "Taking User Input",
+      "type": "wistia"
+    },
+    {
+      "id": "69bd5da3d9aef2b58c01da28",
+      "link": "https://embed-ssl.wistia.com/deliveries/bed1fb219bbb8fd34b031feb7c98ca688498bdd1.m3u8",
+      "sourceid": "rfqo3lea0c",
+      "title": "Average of 2 Nums",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c1f1847bed6280e0455",
+      "link": "https://embed-ssl.wistia.com/deliveries/55a5f4ecdfc587721867156c3240489f4815882b.m3u8",
+      "sourceid": "o6scziys0t",
+      "title": "Conditional Statements in Python",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c1f1847bed6280e0456",
+      "link": "https://embed-ssl.wistia.com/deliveries/849920afa4c7de1676de5affc2bc69b51a53da57.m3u8",
+      "sourceid": "pz71ifiv96",
+      "title": "Practice Examples (Conditionals)",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c1f1847bed6280e0457",
+      "link": "https://embed-ssl.wistia.com/deliveries/4d91844d64a645410d93cee5e2de484092f628fa.m3u8",
+      "sourceid": "8f6i81islo",
+      "title": "Odd or Even",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c1f1847bed6280e0458",
+      "link": "https://embed-ssl.wistia.com/deliveries/e4351048a57a4ea6a196d952efdbff9d91ca9cdb.m3u8",
+      "sourceid": "reulhpja6h",
+      "title": "Nesting",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c1f1847bed6280e0459",
+      "link": "https://embed-ssl.wistia.com/deliveries/cea29285d1bb430eaaae317e5ac1e6993de54c57.m3u8",
+      "sourceid": "vn35pnfpve",
+      "title": "Match case in Python",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c1f1847bed6280e045a",
+      "link": "https://embed-ssl.wistia.com/deliveries/7c3778b1221d8fd8bcb4dad67b0585e157b948fc.m3u8",
+      "sourceid": "nf1j03perk",
+      "title": "Loops using while",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c1f1847bed6280e045b",
+      "link": "https://embed-ssl.wistia.com/deliveries/edb0f381128323868ef1cdba3297331fe1b76854.m3u8",
+      "sourceid": "h5mm71ua4s",
+      "title": "Practice Examples (Loops)",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c1f1847bed6280e045c",
+      "link": "https://embed-ssl.wistia.com/deliveries/64e148993b6f6d916201f0cf8589e074c62d738e.m3u8",
+      "sourceid": "fbbn2l8qrp",
+      "title": "Multiplication Table of N",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c1f1847bed6280e045d",
+      "link": "https://embed-ssl.wistia.com/deliveries/40269d8d0c8c1b6b17f398ad9f53d3c19b7d072d.m3u8",
+      "sourceid": "0lygufiv5g",
+      "title": "Break & Continue",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c1f1847bed6280e045e",
+      "link": "https://embed-ssl.wistia.com/deliveries/f715260025527026b774e10cf99f6847d76749c6.m3u8",
+      "sourceid": "6vbr73fwz0",
+      "title": "Loops using for",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c1f1847bed6280e045f",
+      "link": "https://embed-ssl.wistia.com/deliveries/6c750655cbfa8a35f247937a57473918b7797eeb.m3u8",
+      "sourceid": "9rmrts6ezs",
+      "title": "Vowel Count",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c1f1847bed6280e0460",
+      "link": "https://embed-ssl.wistia.com/deliveries/b7ed1034e73a38b7dbccb42889518354e3336432.m3u8",
+      "sourceid": "h88w7q8wx6",
+      "title": "range( ) Function",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c1f1847bed6280e0461",
+      "link": "https://embed-ssl.wistia.com/deliveries/57c77f6c4857dc4e4b67954b391962158b0aa3bb.m3u8",
+      "sourceid": "a78py3keyr",
+      "title": "Sum of N numbers",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c1f1847bed6280e0462",
+      "link": "https://embed-ssl.wistia.com/deliveries/b62dc0a916921a422836ed8f90865c34cedb80c8.m3u8",
+      "sourceid": "7vxm4oef15",
+      "title": "Functions in Python",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c1f1847bed6280e0463",
+      "link": "https://embed-ssl.wistia.com/deliveries/7242d6a262215ac2662627c82b84937477ff2822.m3u8",
+      "sourceid": "e2405u9l4v",
+      "title": "Practice Examples (Functions)",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c1f1847bed6280e0464",
+      "link": "https://embed-ssl.wistia.com/deliveries/246cb999fd3b9a74397e25e26f9a15a743511451.m3u8",
+      "sourceid": "0cb63612ru",
+      "title": "Types of Functions",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c1f1847bed6280e0465",
+      "link": "https://embed-ssl.wistia.com/deliveries/5b18274c70913bb3db752812fee91b9c56d56530.m3u8",
+      "sourceid": "7t6crrtwod",
+      "title": "Lambda Functions",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c1f1847bed6280e0466",
+      "link": "https://embed-ssl.wistia.com/deliveries/78a961106f03fb003520646a93eb94643b4c8ff6.m3u8",
+      "sourceid": "01eegarow9",
+      "title": "Factorial of N",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d774",
+      "link": "https://embed-ssl.wistia.com/deliveries/c637bbf23d81550542f4e7dc6ec690fa93c22099.m3u8",
+      "sourceid": "6l88u1h9za",
+      "title": "Strings in Python",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d775",
+      "link": "https://embed-ssl.wistia.com/deliveries/5ae123506c2a921bb02eb3c8566cbac110191c03.m3u8",
+      "sourceid": "4tk7gwi3at",
+      "title": "Slicing in Strings",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d776",
+      "link": "https://embed-ssl.wistia.com/deliveries/d53958ecee08e9e72960b9cd7134ab7498c54d6a.m3u8",
+      "sourceid": "8xfu1615xl",
+      "title": "String Formatting - f-string & format( )",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d777",
+      "link": "https://embed-ssl.wistia.com/deliveries/966db926228efbfba1a173472d27b9e01efe5491.m3u8",
+      "sourceid": "lu1ewbnygw",
+      "title": "Lists in Python",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d778",
+      "link": "https://embed-ssl.wistia.com/deliveries/8013dbe5358cc0e37090742209ab4a36c538d747.m3u8",
+      "sourceid": "xg4s5p42x4",
+      "title": "List Methods",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d779",
+      "link": "https://embed-ssl.wistia.com/deliveries/131aac574cbe005facbc36ff22068e757e80c3ca.m3u8",
+      "sourceid": "dqx8qp1vxn",
+      "title": "Using Loops with Lists",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d77a",
+      "link": "https://embed-ssl.wistia.com/deliveries/b7c5e104a396203296b9b7fdc92b5e863260a004.m3u8",
+      "sourceid": "lgigl82p06",
+      "title": "Tuples in Python",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d77b",
+      "link": "https://embed-ssl.wistia.com/deliveries/975176e14f8241007aa7eae040eb600758d7a935.m3u8",
+      "sourceid": "r01vaql6er",
+      "title": "Tuple Methods",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d77c",
+      "link": "https://embed-ssl.wistia.com/deliveries/3c05a7f2996458f670a9940cc1b9e67e0650398d.m3u8",
+      "sourceid": "9kujh99adj",
+      "title": "Dictionary in Python",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d77d",
+      "link": "https://embed-ssl.wistia.com/deliveries/5973826a83c4921caf1d108775de594fb933e7fb.m3u8",
+      "sourceid": "54emumh5yf",
+      "title": "Dictionary Methods",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d77e",
+      "link": "https://embed-ssl.wistia.com/deliveries/ce033aec25727d6b6b327662e55e2a7c8a1aeb2b.m3u8",
+      "sourceid": "v0xrrkefuz",
+      "title": "Sets in Python",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d77f",
+      "link": "https://embed-ssl.wistia.com/deliveries/823df4e5a69317c397bbe8ef74fc1a09c1dccd7f.m3u8",
+      "sourceid": "mpsi6e41su",
+      "title": "Set Methods",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d780",
+      "link": "https://embed-ssl.wistia.com/deliveries/ab724f346cd3555f4376ef7c7a6d934a16b20387.m3u8",
+      "sourceid": "vce9s2rns9",
+      "title": "Practice Problem (Part a & b)",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d781",
+      "link": "https://embed-ssl.wistia.com/deliveries/46f269fe733e8b45c7b067a6d4d2efe91e13bff6.m3u8",
+      "sourceid": "m4qmhpnm1u",
+      "title": "Practice Problem (Part c)",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d784",
+      "link": "https://embed-ssl.wistia.com/deliveries/a79d05d309c065bf1217ecec89f008815b844552.m3u8",
+      "sourceid": "k39rkw3xp1",
+      "title": "What is Object Oriented Programming?",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d785",
+      "link": "https://embed-ssl.wistia.com/deliveries/c61d48468357f3645c419ca128d5f682bb03bf84.m3u8",
+      "sourceid": "vw3b286wyw",
+      "title": "Classes & Objects",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d786",
+      "link": "https://embed-ssl.wistia.com/deliveries/bfb6e0ce2cad9015e28c1ec1befb7165e8baab74.m3u8",
+      "sourceid": "pjap31z8gw",
+      "title": "Attributes & Methods",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d787",
+      "link": "https://embed-ssl.wistia.com/deliveries/d6f3199958887bfc2e70bf871c4aada2d40e2534.m3u8",
+      "sourceid": "df6tlth3mb",
+      "title": "Constructor - init( ) Method",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d788",
+      "link": "https://embed-ssl.wistia.com/deliveries/88c43caf7fc84a1ac6503a80784b09ad9a726e63.m3u8",
+      "sourceid": "hxaqlsq524",
+      "title": "Types of Constructors",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d789",
+      "link": "https://embed-ssl.wistia.com/deliveries/f9d6c717380071ee00d2990eea027b1b2c07ac20.m3u8",
+      "sourceid": "72osru30vz",
+      "title": "Attributes - class & instance",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d78a",
+      "link": "https://embed-ssl.wistia.com/deliveries/47898f6acafbc3d76ba4ec1dee88f0cf5529b040.m3u8",
+      "sourceid": "18a8djxwyo",
+      "title": "Instance Methods",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d78b",
+      "link": "https://embed-ssl.wistia.com/deliveries/6db13552534ec4033321dca4e8f9e02547ce2567.m3u8",
+      "sourceid": "5b3g65164h",
+      "title": "Class Methods",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d78c",
+      "link": "https://embed-ssl.wistia.com/deliveries/5a38ed72cde8bda4742665f9c4134f9064470e86.m3u8",
+      "sourceid": "8yrqih9g4h",
+      "title": "Static Methods",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d78d",
+      "link": "https://embed-ssl.wistia.com/deliveries/c045090809b244716fb56c92c21692e673505d4c.m3u8",
+      "sourceid": "elrj0yduvu",
+      "title": "Practice Problem",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d78e",
+      "link": "https://embed-ssl.wistia.com/deliveries/52bcd60c39f1f19e2920c1e48f492d9247c7b647.m3u8",
+      "sourceid": "jpyim7eo4j",
+      "title": "Encapsulation in OOPs",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d78f",
+      "link": "https://embed-ssl.wistia.com/deliveries/9c9259b778dfd1a289f088be9dbb0521338ab258.m3u8",
+      "sourceid": "1bt77o9ytp",
+      "title": "Inheritance in OOPs",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d790",
+      "link": "https://embed-ssl.wistia.com/deliveries/8b6dea20dcdc2191792a3b7ca82db3cfda67fc01.m3u8",
+      "sourceid": "ezer7luj9u",
+      "title": "Types of Inheritance",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d791",
+      "link": "https://embed-ssl.wistia.com/deliveries/8b1c5927fd2de6cf181a22c05a22be660083e452.m3u8",
+      "sourceid": "5nydgy6buu",
+      "title": "Abstraction",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d792",
+      "link": "https://embed-ssl.wistia.com/deliveries/5609ffa00311fc7c8cce92d6d431d53eeb6011ac.m3u8",
+      "sourceid": "5sj6a5f3cv",
+      "title": "Polymorphism (Function Overriding)",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d793",
+      "link": "https://embed-ssl.wistia.com/deliveries/07fda42355b4f50bbf7935e90a89ed89eeeac371.m3u8",
+      "sourceid": "8tl255uzkj",
+      "title": "Polymorphism (Duck Typing)",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d79a",
+      "link": "https://embed-ssl.wistia.com/deliveries/248243b6bdf2677ed883584ab961ad508e005c9a.m3u8",
+      "sourceid": "33dnbl5iei",
+      "title": "File I/O",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d79b",
+      "link": "https://embed-ssl.wistia.com/deliveries/67a15c05e3c14b638f1b73345863de31fc6f2668.m3u8",
+      "sourceid": "biq4liy3et",
+      "title": "Operations on Files",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d79c",
+      "link": "https://embed-ssl.wistia.com/deliveries/39170e7a241d6f33dd1f048eeb8554000c26ef1c.m3u8",
+      "sourceid": "cyc8b3byc3",
+      "title": "Modes in File Operations",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d79d",
+      "link": "https://embed-ssl.wistia.com/deliveries/3d83dd5beee89f094efe101b06cc99b6ba782ab9.m3u8",
+      "sourceid": "h12ektwve8",
+      "title": "\"with\" Keyword",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d79e",
+      "link": "https://embed-ssl.wistia.com/deliveries/dd52e8e6f1332ceb13a38923faa19d316d1ed56f.m3u8",
+      "sourceid": "njkyy5q7av",
+      "title": "Delete Files",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d79f",
+      "link": "https://embed-ssl.wistia.com/deliveries/3b7b1a15dbe85a7dab3ecf30d0dd61d2db5bf5d7.m3u8",
+      "sourceid": "cidy5sphq3",
+      "title": "Practice Problem",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d7a0",
+      "link": "https://embed-ssl.wistia.com/deliveries/9d95feb42a5b13b003ede3eceefa2d77453231d1.m3u8",
+      "sourceid": "9ecaznp59j",
+      "title": "Exception Handling",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d7a1",
+      "link": "https://embed-ssl.wistia.com/deliveries/3161b521d5c2d3d6a999b5df680df0ead1d0c889.m3u8",
+      "sourceid": "ik5xvv8xnb",
+      "title": "\"finally\" Keyword",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d7a2",
+      "link": "https://embed-ssl.wistia.com/deliveries/dd87931d9aedc75063b1329e2f46b7adf9ba6f13.m3u8",
+      "sourceid": "1soiyhqh3o",
+      "title": "List Comprehensions",
+      "type": "wistia"
+    },
+    {
+      "id": "69c66c30e5b6ef91e706d7a3",
+      "link": "https://embed-ssl.wistia.com/deliveries/530f9f6bdff196eb05f425402939c3c69010e006.m3u8",
+      "sourceid": "94cfnqn6cl",
+      "title": "Working with JSON Module",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d1b802d98c160a9755",
+      "link": "https://embed-ssl.wistia.com/deliveries/913e21b05e7d56eb7ac4b75efd44955f6bbb11ff.m3u8",
+      "sourceid": "kgvtfjnsxq",
+      "title": "Installing Anaconda",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d1b802d98c160a9756",
+      "link": "https://embed-ssl.wistia.com/deliveries/7651f7194b24338c9c46073e5b857480aa4aab64.m3u8",
+      "sourceid": "hiuxe2bdoh",
+      "title": "Conda Prompt",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d1b802d98c160a9757",
+      "link": "https://embed-ssl.wistia.com/deliveries/614922b512459ef79f122b32554fa8ee70e9ba41.m3u8",
+      "sourceid": "zmt8jvss6a",
+      "title": "Installing Jupyter Notebook",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d1b802d98c160a9758",
+      "link": "https://embed-ssl.wistia.com/deliveries/5bcee067da8431b4ead588927de732ce7239b4d9.m3u8",
+      "sourceid": "io4jfpg4t2",
+      "title": "Installing Jupyter Lab",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d1b802d98c160a9759",
+      "link": "https://embed-ssl.wistia.com/deliveries/06c37618513668b18989ac706bc836a61d906a07.m3u8",
+      "sourceid": "3dmcy5ib1g",
+      "title": "Thinking in Terms of Data",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d1b802d98c160a975a",
+      "link": "https://embed-ssl.wistia.com/deliveries/646eb117dd9baccaa404d179a68e421d84d72dc6.m3u8",
+      "sourceid": "2jsshhyuf4",
+      "title": "Getting started",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d1b802d98c160a975b",
+      "link": "https://embed-ssl.wistia.com/deliveries/1478b934433196eacd1a3fb23602acc6ac6a7722.m3u8",
+      "sourceid": "rcvltjfx8g",
+      "title": "Set up JSON data",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d1b802d98c160a975c",
+      "link": "https://embed-ssl.wistia.com/deliveries/ccd59e8815394a1eb82c219b56d84cb337e7c277.m3u8",
+      "sourceid": "814hbm1xx2",
+      "title": "Amazon Store : Clean & Structure Data",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d1b802d98c160a975d",
+      "link": "https://embed-ssl.wistia.com/deliveries/1b75dedc3bf32b248dd86af717c2d5e838f95e76.m3u8",
+      "sourceid": "zm95r9gk2s",
+      "title": "Amazon Store : Meaningful Insights",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d1b802d98c160a975e",
+      "link": "https://embed-ssl.wistia.com/deliveries/8632527a1eca22edf53685f93f403a1a0652315a.m3u8",
+      "sourceid": "apdtleee5m",
+      "title": "Amazon Store : Recommendation Feature",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d1b802d98c160a9762",
+      "link": "https://embed-ssl.wistia.com/deliveries/9699b4a51beff7e47e3fc84afef2a270620dba11.m3u8",
+      "sourceid": "69ke3d9r5b",
+      "title": "Introduction to NumPy",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d1b802d98c160a9763",
+      "link": "https://embed-ssl.wistia.com/deliveries/62b408dbd19ce35af877dc4f2fdabe04e7c2fe41.m3u8",
+      "sourceid": "0menrb8d5d",
+      "title": "Installation & Usage",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d1b802d98c160a9764",
+      "link": "https://embed-ssl.wistia.com/deliveries/974676ac3a7f32cec6e194349af24b7b977ab3e9.m3u8",
+      "sourceid": "t9b19y4v48",
+      "title": "Python List vs NumPy Array",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d1b802d98c160a9765",
+      "link": "https://embed-ssl.wistia.com/deliveries/37fbf5c02fb105e7b8dcd300dd75a86381a9d711.m3u8",
+      "sourceid": "ju2ddr2nv8",
+      "title": "Creating Arrays from Lists",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d1b802d98c160a9766",
+      "link": "https://embed-ssl.wistia.com/deliveries/e0f8547325c2f650db4f74c4910010d26cf70309.m3u8",
+      "sourceid": "5iplmxxil7",
+      "title": "Creating Arrays (using built-in methods)",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d1b802d98c160a9767",
+      "link": "https://embed-ssl.wistia.com/deliveries/f20280467bbe1fe7a86687ce0a17fbf4bf3b4a0e.m3u8",
+      "sourceid": "ztadlc3ksd",
+      "title": "Array Properties",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d1b802d98c160a9768",
+      "link": "https://embed-ssl.wistia.com/deliveries/e75ecd7972289bbb9be504b9c184b90a3ec14059.m3u8",
+      "sourceid": "g43xyemepf",
+      "title": "Reshaping Arrays",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d2b802d98c160a9769",
+      "link": "https://embed-ssl.wistia.com/deliveries/bb8d8167ab2e02a48cfb4a675bc7744a3c4e64e5.m3u8",
+      "sourceid": "dtkfnodj4o",
+      "title": "Indexing on Arrays",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d2b802d98c160a976a",
+      "link": "https://embed-ssl.wistia.com/deliveries/36c3cb42eaefa0f6676107281243fe9a2a5adcfb.m3u8",
+      "sourceid": "pwy2sg1iqc",
+      "title": "Slicing Arrays",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d2b802d98c160a976b",
+      "link": "https://embed-ssl.wistia.com/deliveries/41d38a1444f78d5a360d1eb493d0632920f71f0d.m3u8",
+      "sourceid": "k6ce5wn9m2",
+      "title": "Copy v/s View in Slice",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d2b802d98c160a976c",
+      "link": "https://embed-ssl.wistia.com/deliveries/bbf0348b03d93f752efc6097e5de214560f0da1f.m3u8",
+      "sourceid": "a1ps6mwmr6",
+      "title": "Common NumPy Data Types",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d2b802d98c160a976d",
+      "link": "https://embed-ssl.wistia.com/deliveries/eaffcfc30b510b10625fa2e7e3cce797ec766a7a.m3u8",
+      "sourceid": "rg5p1u4tgt",
+      "title": "Multi-dimensional Arrays & Axes",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d2b802d98c160a976e",
+      "link": "https://embed-ssl.wistia.com/deliveries/e833399ae9687d13c8e58a6029a8d92b5655aff1.m3u8",
+      "sourceid": "ci3dcxj6xf",
+      "title": "3D Arrays",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d2b802d98c160a976f",
+      "link": "https://embed-ssl.wistia.com/deliveries/29f7bdd16da4fc7cc7392eccf1323e17531c18c8.m3u8",
+      "sourceid": "ucepob2tq7",
+      "title": "Vectorization & Broadcasting",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d2b802d98c160a9770",
+      "link": "https://embed-ssl.wistia.com/deliveries/dc108b8d22a4ead81eb6a7044d3e277a23c6b637.m3u8",
+      "sourceid": "r2i7jhccv9",
+      "title": "Vector Normalization",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d2b802d98c160a9771",
+      "link": "https://embed-ssl.wistia.com/deliveries/f8a99ca4c8490f220ad9eef5146c4396c477b226.m3u8",
+      "sourceid": "0aediq7ff3",
+      "title": "Math -  Mean & Standard Deviation",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d2b802d98c160a9772",
+      "link": "https://embed-ssl.wistia.com/deliveries/467d430e85a0c56a1d68bc8b6546232664a52ab0.m3u8",
+      "sourceid": "jt3b28xt4c",
+      "title": "Mathematical Functions (Aggregate)",
+      "type": "wistia"
+    },
+    {
+      "id": "69cf81d2b802d98c160a9773",
+      "link": "https://embed-ssl.wistia.com/deliveries/c40ab08122b5877faec01ebf72aa3fc64c416e74.m3u8",
+      "sourceid": "xjpk2xy5gu",
+      "title": "Other Math functions",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f044584",
+      "link": "https://embed-ssl.wistia.com/deliveries/42701d6d19f631b596fb94b4262c62bfd63f9fca.m3u8",
+      "sourceid": "1z0ficbm8j",
+      "title": "Data Science Process",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f044585",
+      "link": "https://embed-ssl.wistia.com/deliveries/99f02b253b86c40a490e6b0b6c88726d8cc10ee1.m3u8",
+      "sourceid": "qhkv6bi8my",
+      "title": "What is EDA?",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f044586",
+      "link": "https://embed-ssl.wistia.com/deliveries/44415d87dca9c9209adb8520ef85616d256acf09.m3u8",
+      "sourceid": "l64bki74v7",
+      "title": "Introduction to Pandas",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f044587",
+      "link": "https://embed-ssl.wistia.com/deliveries/2a721c1c01696a0f2ed07fa3572aea5cd3773870.m3u8",
+      "sourceid": "2qdc3hm8a2",
+      "title": "Series in Pandas",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f044588",
+      "link": "https://embed-ssl.wistia.com/deliveries/4d14c03c8b786421a3738b908aea3c442aaafbd1.m3u8",
+      "sourceid": "4l1adodv9j",
+      "title": "Series Properties",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f044589",
+      "link": "https://embed-ssl.wistia.com/deliveries/461a13265a51165d68f15a385dd46d3ddbc2e9e9.m3u8",
+      "sourceid": "1q0o36kt6e",
+      "title": "DataFrame in Pandas",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f04458a",
+      "link": "https://embed-ssl.wistia.com/deliveries/08eeff0a08176b89aecd998fd60dfa5701812f34.m3u8",
+      "sourceid": "6qgp6l51mo",
+      "title": "Pandas with csv & json data - give file",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f04458b",
+      "link": "https://embed-ssl.wistia.com/deliveries/b997e21be0d9cceeee707057e554f37ca0fef8d4.m3u8",
+      "sourceid": "3encmmjkep",
+      "title": "DataFrame Methods",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f04458c",
+      "link": "https://embed-ssl.wistia.com/deliveries/490f36c23c01846ecd507f0fb72893cdf3da0fb1.m3u8",
+      "sourceid": "820htqg30a",
+      "title": "Using Kaggle DataSet",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f04458d",
+      "link": "https://embed-ssl.wistia.com/deliveries/626107914393b84fe34442e01c7475f736c35dfa.m3u8",
+      "sourceid": "3cvhes7ek1",
+      "title": "Indexing & Selecting Data",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f04458e",
+      "link": "https://embed-ssl.wistia.com/deliveries/da9103b610f67f808d536807adeffccb5a57fd19.m3u8",
+      "sourceid": "vb6u2xyoxq",
+      "title": "Filtering Data",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f04458f",
+      "link": "https://embed-ssl.wistia.com/deliveries/f8979cda7c8c7d787f27d4d4646a2896c34b258c.m3u8",
+      "sourceid": "6uz8fq9j2m",
+      "title": "Filtering Data using Query",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f044590",
+      "link": "https://embed-ssl.wistia.com/deliveries/de61fc3a5e45b6ba0f8ab7e32ba5b80a4032f083.m3u8",
+      "sourceid": "goujt5w5sk",
+      "title": "Data Cleaning (Handle Missing Values) - give file",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f044591",
+      "link": "https://embed-ssl.wistia.com/deliveries/1169782a50b09002498a1cfa0dc68cab97739056.m3u8",
+      "sourceid": "73fb5w9b4v",
+      "title": "Data Cleaning (Handle Duplicates)",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f044592",
+      "link": "https://embed-ssl.wistia.com/deliveries/9c82ae43dd9a070605075567152b968da0214144.m3u8",
+      "sourceid": "64dmeq7zwy",
+      "title": "Data Cleaning (Handle Data Types)",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f044593",
+      "link": "https://embed-ssl.wistia.com/deliveries/38edfd775879e7f6290b494582020fc44e52af01.m3u8",
+      "sourceid": "7jipbe29ri",
+      "title": "Data Cleaning (Handle Strings)",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f044597",
+      "link": "https://embed-ssl.wistia.com/deliveries/0309da94a59358772e65e45352434aecd00b66b2.m3u8",
+      "sourceid": "vhcexlqmj3",
+      "title": "Data Transformation",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f044598",
+      "link": "https://embed-ssl.wistia.com/deliveries/220370d2a519234a75a064504d274f766bba6e0b.m3u8",
+      "sourceid": "3ybev5ysir",
+      "title": "Data Transformation (other Methods)",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f044599",
+      "link": "https://embed-ssl.wistia.com/deliveries/3b791f181cb9185f54f91aa888c7930778e859da.m3u8",
+      "sourceid": "6xzs5e3qfy",
+      "title": "Practice Task",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f04459a",
+      "link": "https://embed-ssl.wistia.com/deliveries/3b574113096ebb1cfb358c8e9df4ddb99039c0fa.m3u8",
+      "sourceid": "zebkuoje73",
+      "title": "Writing data to csv & json files",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f04459b",
+      "link": "https://embed-ssl.wistia.com/deliveries/dfa05d1e9857866a19e3ecf44ce3992b3f398f4c.m3u8",
+      "sourceid": "nfq4x38bsv",
+      "title": "Group by & Aggregation",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f04459c",
+      "link": "https://embed-ssl.wistia.com/deliveries/92e9276b3bf3ce90e165ad292fc17335b493a967.m3u8",
+      "sourceid": "5vj659ivt2",
+      "title": "Melt & Pivot for Reshaping",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f04459d",
+      "link": "https://embed-ssl.wistia.com/deliveries/d72235f7c1878e09f162607ab61f5c5952fda854.m3u8",
+      "sourceid": "8dpl7ms1f0",
+      "title": "Basic Visualization with Pandas",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f04459e",
+      "link": "https://embed-ssl.wistia.com/deliveries/6ca2f7f1601abbb5370022cbcf16cb16997de419.m3u8",
+      "sourceid": "jr7v7mkovw",
+      "title": "Merge & Join Data",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f04459f",
+      "link": "https://embed-ssl.wistia.com/deliveries/f8250fb22e418b9b34b14b8433472c15bfe2023c.m3u8",
+      "sourceid": "xr85srv6ay",
+      "title": "Data Concatenation with Pandas",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445a2",
+      "link": "https://embed-ssl.wistia.com/deliveries/4fbc0cf92a122810a3fb7e305ba05000ef7f07e0.m3u8",
+      "sourceid": "o0m4sw46g6",
+      "title": "What is Data Collection?",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445a3",
+      "link": "https://embed-ssl.wistia.com/deliveries/caf7d8bf92a52cf8da9abafab57ceadb445d933a.m3u8",
+      "sourceid": "8gbtdvgtid",
+      "title": "Multiple Sources for Data Science",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445a4",
+      "link": "https://embed-ssl.wistia.com/deliveries/c8eac8c55f1ca0981565b6b6d90dd40616e3ca51.m3u8",
+      "sourceid": "9ebyzzrrqw",
+      "title": "Starting with SQL",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445a5",
+      "link": "https://embed-ssl.wistia.com/deliveries/7d4ffa597925420018a9cf585808c536e1e17d31.m3u8",
+      "sourceid": "3xucxtgby3",
+      "title": "What is a Database?",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445a6",
+      "link": "https://embed-ssl.wistia.com/deliveries/f472234b1bca11e0489e85bacd8d4b5107782637.m3u8",
+      "sourceid": "s9a8u673mw",
+      "title": "SQL v/s NoSQL",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445a7",
+      "link": "https://embed-ssl.wistia.com/deliveries/5929df120b1f8ab7657f8b21a2b2ca083d3d820f.m3u8",
+      "sourceid": "793ipq2iuw",
+      "title": "What is SQL?",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445a8",
+      "link": "https://embed-ssl.wistia.com/deliveries/f4231224ac74d7f3f2bb90e475217af1c2cced8a.m3u8",
+      "sourceid": "lxeejarp76",
+      "title": "What is a Table?",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445a9",
+      "link": "https://embed-ssl.wistia.com/deliveries/ad9731c8b5f3747ff6e33228fde6902396dbdd9a.m3u8",
+      "sourceid": "2nh1p6u7jz",
+      "title": "(For Windows) Installation",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445aa",
+      "link": "https://embed-ssl.wistia.com/deliveries/84a471205e84b48fd7de9625ebdf547ddac590dd.m3u8",
+      "sourceid": "ethzgmrbq0",
+      "title": "(For Mac) Installation",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445ab",
+      "link": "https://embed-ssl.wistia.com/deliveries/7e40e714f44b0f6f927883d80b3cf5f80ea93d88.m3u8",
+      "sourceid": "5dn6hvuoxl",
+      "title": "Our First Database",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445ac",
+      "link": "https://embed-ssl.wistia.com/deliveries/85864a90541102ad56ae9903e9b1115260ac2d02.m3u8",
+      "sourceid": "c2gdr7hbfr",
+      "title": "Our First Table",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445ad",
+      "link": "https://embed-ssl.wistia.com/deliveries/23f70bbd3b4f64c300f707dbe21c48b60b6a8b18.m3u8",
+      "sourceid": "cqa217c5am",
+      "title": "Database Queries",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445ae",
+      "link": "https://embed-ssl.wistia.com/deliveries/d3c7cb84edb9458bb1c297ab3db871d4064c6611.m3u8",
+      "sourceid": "3bunslv7hc",
+      "title": "CREATE Table",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445af",
+      "link": "https://embed-ssl.wistia.com/deliveries/86e9b0efee77f175c24235ef1f6341989b6971c6.m3u8",
+      "sourceid": "dl3kh32y7w",
+      "title": "What are Constraints?",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445b0",
+      "link": "https://embed-ssl.wistia.com/deliveries/0968a7436e3a0884e44ef7241383c99ddba4c801.m3u8",
+      "sourceid": "6zmwtojttd",
+      "title": "Key Constraints",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445b1",
+      "link": "https://embed-ssl.wistia.com/deliveries/099a021d7b0aba5eaa5ff3b452ac536e1a8ebe9f.m3u8",
+      "sourceid": "yiun5r13e9",
+      "title": "Primary & Foreign Keys",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445b2",
+      "link": "https://embed-ssl.wistia.com/deliveries/94b60d70af3fdd896c70e03f6fa57553c220ce65.m3u8",
+      "sourceid": "7b0k1806m5",
+      "title": "INSERT into Table",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445b3",
+      "link": "https://embed-ssl.wistia.com/deliveries/17c7611a2a231ddfb9979f69d58ff7ff21438e95.m3u8",
+      "sourceid": "4ay8nusd4e",
+      "title": "SELECT Command",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445b4",
+      "link": "https://embed-ssl.wistia.com/deliveries/ce4fc85401ff50f8d033ab652ce4d9c0749212c8.m3u8",
+      "sourceid": "g6u80y1d0g",
+      "title": "Where Clause",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445b5",
+      "link": "https://embed-ssl.wistia.com/deliveries/ba774c6f607368d6964cd574131adc9c05ad66fc.m3u8",
+      "sourceid": "hz5dwqmzds",
+      "title": "Operators in Where",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445b6",
+      "link": "https://embed-ssl.wistia.com/deliveries/0be389be59d3b3361d79480daa840bbe14aeefb4.m3u8",
+      "sourceid": "jagv8ip4q9",
+      "title": "Frequently Used Operators",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445b7",
+      "link": "https://embed-ssl.wistia.com/deliveries/25a1bd43d6ddb6d61ed9f0b70dffcb921d504706.m3u8",
+      "sourceid": "u4oxxgb6ee",
+      "title": "Limit Clause",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445b8",
+      "link": "https://embed-ssl.wistia.com/deliveries/28606a19556113fcd5e380d0ae49387063fa01ed.m3u8",
+      "sourceid": "3pv6q0wp45",
+      "title": "Order By Clause",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445b9",
+      "link": "https://embed-ssl.wistia.com/deliveries/ea88f9bfb8e8eadf4187d9eb5f5356a8883626b2.m3u8",
+      "sourceid": "i11istkr7l",
+      "title": "Aggregate Functions",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445ba",
+      "link": "https://embed-ssl.wistia.com/deliveries/ecde2331d1c5d50ea908a0fb43562cbf9cedfe3b.m3u8",
+      "sourceid": "4p4jplamxc",
+      "title": "Group By Clause",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445bb",
+      "link": "https://embed-ssl.wistia.com/deliveries/8230e38e578b42f308040e93fa0fecbcd43b83f9.m3u8",
+      "sourceid": "223x6qmada",
+      "title": "Having Clause",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445bc",
+      "link": "https://embed-ssl.wistia.com/deliveries/194625a616e1fd254cb05eac930331e6f4fb5910.m3u8",
+      "sourceid": "03cqd2c9px",
+      "title": "General Order",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445bd",
+      "link": "https://embed-ssl.wistia.com/deliveries/f153b17d1f930bd5ae33d82972808c77a4521d7c.m3u8",
+      "sourceid": "osofyniutv",
+      "title": "UPDATE Table",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77cf036902f9f0445be",
+      "link": "https://embed-ssl.wistia.com/deliveries/bb5efb791bfa27f145c85008c661cfd0e87ef26f.m3u8",
+      "sourceid": "dwb8vohf8n",
+      "title": "DELETE Table",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445bf",
+      "link": "https://embed-ssl.wistia.com/deliveries/36becf9ec450b10b0104c2677c732fbb3bf9943b.m3u8",
+      "sourceid": "1ku8gmpxoq",
+      "title": "ALTER Table",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445c0",
+      "link": "https://embed-ssl.wistia.com/deliveries/025a97b09a55ed2da698e18daab751ca711ffa16.m3u8",
+      "sourceid": "386dryn9cl",
+      "title": "TRUNCATE Table",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445c1",
+      "link": "https://embed-ssl.wistia.com/deliveries/41b0c5e0d84f5524dee5ff273c3f3555a62bb5f2.m3u8",
+      "sourceid": "qwlsckm81d",
+      "title": "Practice Set 1",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445c2",
+      "link": "https://embed-ssl.wistia.com/deliveries/f0d19e859ca70984bc950e1337c19c285a80c298.m3u8",
+      "sourceid": "i5clyb95v6",
+      "title": "Practice Set 2",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445c6",
+      "link": "https://embed-ssl.wistia.com/deliveries/c8a6ebf30a4ba64fe3538956eb1c92bf91233d47.m3u8",
+      "sourceid": "bh8b4ti9xf",
+      "title": "Transactions & ACID Properties",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445c7",
+      "link": "https://embed-ssl.wistia.com/deliveries/d3e7a19a4409449868bcdf4eecdc86801ba5a93c.m3u8",
+      "sourceid": "7iqpgquce6",
+      "title": "Commit in Transactions",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445c8",
+      "link": "https://embed-ssl.wistia.com/deliveries/fce3b41d5c906ff910232a0590f6580be652e97e.m3u8",
+      "sourceid": "bsq75tl16o",
+      "title": "Rollbacks & Savepoints",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445c9",
+      "link": "https://embed-ssl.wistia.com/deliveries/0518f1bf2fbb08292a63370d481ada519e6aad2a.m3u8",
+      "sourceid": "1auo175nsj",
+      "title": "JOINs in SQL (Inner Join)",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445ca",
+      "link": "https://embed-ssl.wistia.com/deliveries/34072ae380ff9c1cc1ea97f890815ed79ace7d65.m3u8",
+      "sourceid": "bkxa0cylk4",
+      "title": "Left Join & Right Join",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445cb",
+      "link": "https://embed-ssl.wistia.com/deliveries/8158250f019ce89e18a0a0ff2fe71b1f6737406e.m3u8",
+      "sourceid": "7c49y8yy9z",
+      "title": "Outer Join & Cross Join",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445cc",
+      "link": "https://embed-ssl.wistia.com/deliveries/2f6d77bc8f7461c75bfccdd609fdea0e2f31cf7b.m3u8",
+      "sourceid": "fbxp2449n5",
+      "title": "Self Join",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445cd",
+      "link": "https://embed-ssl.wistia.com/deliveries/aed79a54a3e5a0ce0621a808ea1b572a51215d8b.m3u8",
+      "sourceid": "eql4qg21im",
+      "title": "Practice Problem - Exclusive Joins",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445ce",
+      "link": "https://embed-ssl.wistia.com/deliveries/df5ed03475c70a2e284eaac1eed9ad3c5a4e60ee.m3u8",
+      "sourceid": "2wz2imjy0g",
+      "title": "Sub-Queries in SQL",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445cf",
+      "link": "https://embed-ssl.wistia.com/deliveries/7734d9e1ac7a70594d1ee3f96db7fd371730a7fc.m3u8",
+      "sourceid": "ce89u977jm",
+      "title": "Views in SQL",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445d0",
+      "link": "https://embed-ssl.wistia.com/deliveries/f781396b250e34ab7a278150eca8569dd1e70d7c.m3u8",
+      "sourceid": "k5qbyrvgf1",
+      "title": "Index in SQL",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445d1",
+      "link": "https://embed-ssl.wistia.com/deliveries/16520dc1d964807fa1e0650daf6d0eb3b1fd1d5f.m3u8",
+      "sourceid": "wbwrmub0dj",
+      "title": "Composite Index",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445d2",
+      "link": "https://embed-ssl.wistia.com/deliveries/845da3bcf03821264723af89c3d3361549ef4813.m3u8",
+      "sourceid": "5hrqbfl6up",
+      "title": "Stored Procedures",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445d3",
+      "link": "https://embed-ssl.wistia.com/deliveries/1290facac0698d19a2c682ec828d58373a2b0985.m3u8",
+      "sourceid": "7p9zu3vvk3",
+      "title": "Call & Drop Procedures",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445d5",
+      "link": "https://embed-ssl.wistia.com/deliveries/55c64734a9e527f0751595a790a8444428f15112.m3u8",
+      "sourceid": "8ummo0chxk",
+      "title": "Population Techniques (Recap)",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445d6",
+      "link": "https://embed-ssl.wistia.com/deliveries/5743a76e84ecfd9e80d0bb86b9697cfd51f79f63.m3u8",
+      "sourceid": "qcs8cinsza",
+      "title": "Working with APIs",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445d7",
+      "link": "https://embed-ssl.wistia.com/deliveries/15866c8fbe19e8020da446b83067f567727ece1a.m3u8",
+      "sourceid": "zkhqhpwbw6",
+      "title": "Homework Problem",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445d8",
+      "link": "https://embed-ssl.wistia.com/deliveries/b753b0147f567bc5d4f4894f941953d8b9dc0916.m3u8",
+      "sourceid": "nrghkg1pwb",
+      "title": "Starting with Web Scraping",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445d9",
+      "link": "https://embed-ssl.wistia.com/deliveries/171315a712c82fd32659099be7b68171b0022871.m3u8",
+      "sourceid": "ct8shy7y5q",
+      "title": "HTML Overview",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445da",
+      "link": "https://embed-ssl.wistia.com/deliveries/b9d0e17c25f7e8be370cd99aa90371617c5d7866.m3u8",
+      "sourceid": "r577zytuwo",
+      "title": "Important Tags in HTML",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445db",
+      "link": "https://embed-ssl.wistia.com/deliveries/bb286cede6da44105bab8801722c61c0bb848ec1.m3u8",
+      "sourceid": "5us1301qjp",
+      "title": "Attributes in HTML",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445dc",
+      "link": "https://embed-ssl.wistia.com/deliveries/810398afc7220eb2cc56c7e288b13405fa3880e8.m3u8",
+      "sourceid": "mh739mvdds",
+      "title": "Web Scraping (requests Library)",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445dd",
+      "link": "https://embed-ssl.wistia.com/deliveries/ee0f33275382dacb6c96d645865bb440543ebf2d.m3u8",
+      "sourceid": "pqquortnku",
+      "title": "Additional Techniques",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445de",
+      "link": "https://embed-ssl.wistia.com/deliveries/65ee491aaf88d9644d7b81e8b238eaa0e68cac90.m3u8",
+      "sourceid": "uyeq1zbo34",
+      "title": "Web Scraping (using BeautifulSoup)",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445df",
+      "link": "https://embed-ssl.wistia.com/deliveries/4b8f74fd1480a5c261ca1a47068e8a35e3a7bd06.m3u8",
+      "sourceid": "e9qy6amxw7",
+      "title": "BeautifulSoup Methods & Attributes",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445e0",
+      "link": "https://embed-ssl.wistia.com/deliveries/f8cbc820869b0e19700bbe1e87c10ed58dd45598.m3u8",
+      "sourceid": "bcllvvjhux",
+      "title": "Storing Collected Data",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445e5",
+      "link": "https://embed-ssl.wistia.com/deliveries/412a9e22b5772201d0340d54f88613220333fb5d.m3u8",
+      "sourceid": "qxbvokwmqj",
+      "title": "Introduction to HTML",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445e6",
+      "link": "https://embed-ssl.wistia.com/deliveries/cd2b09138a118fa18a91dfd0685fe52964bbe9bc.m3u8",
+      "sourceid": "9ifsi19vbr",
+      "title": "HTML Elements & Tags",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445e7",
+      "link": "https://embed-ssl.wistia.com/deliveries/07665907760150e4f483fc2f11d15e1e8e0b1e6e.m3u8",
+      "sourceid": "fp2h3r3nvu",
+      "title": "Hello World",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445e8",
+      "link": "https://embed-ssl.wistia.com/deliveries/15ba79251d1cf3c913d135b9f14922a6ace14ff2.m3u8",
+      "sourceid": "g9na6rypsh",
+      "title": "Paragraph Element",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445e9",
+      "link": "https://embed-ssl.wistia.com/deliveries/ea6ec0bfe01dcf4c27a3083ff05e967d11105ce0.m3u8",
+      "sourceid": "sobe72tnxk",
+      "title": "Heading Elements",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445ea",
+      "link": "https://embed-ssl.wistia.com/deliveries/3f8bfcb336a1eb01d71317f944b9b0d07361bf16.m3u8",
+      "sourceid": "cfoqf4a3hc",
+      "title": "Practice Qs (Level1A)",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445eb",
+      "link": "https://embed-ssl.wistia.com/deliveries/cac0ddbbed75a73566c8f0f6b4ef89430db74476.m3u8",
+      "sourceid": "t51tsv4qzq",
+      "title": "Boilerplate Code",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445ec",
+      "link": "https://embed-ssl.wistia.com/deliveries/f9558799af6dd5226b98f5d9c7758575eea2c6cd.m3u8",
+      "sourceid": "vw5us5aovy",
+      "title": "Lists in HTML",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445ed",
+      "link": "https://embed-ssl.wistia.com/deliveries/e75adc50958b5b4229b92edf8cf60de5d991f7a2.m3u8",
+      "sourceid": "bpffcphcpm",
+      "title": "Attributes in HTML",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445ee",
+      "link": "https://embed-ssl.wistia.com/deliveries/0714ff1450c2447d207d172406774f5e9c02bdc1.m3u8",
+      "sourceid": "bp0yxwp6ec",
+      "title": "Anchor Element",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445ef",
+      "link": "https://embed-ssl.wistia.com/deliveries/69361c9c59a1e55d1a0125ddb592df78da35a0f1.m3u8",
+      "sourceid": "6huct4z3gr",
+      "title": "Image Element",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445f0",
+      "link": "https://embed-ssl.wistia.com/deliveries/1847f198b4a0e3c0bcc414938323cb4fb0f0c45a.m3u8",
+      "sourceid": "9t250om9ez",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445f1",
+      "link": "https://embed-ssl.wistia.com/deliveries/1326d0effb1c9f0f8234c27b9379de0352b78b47.m3u8",
+      "sourceid": "cdy348g59o",
+      "title": "More HTML Tags",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445f2",
+      "link": "https://embed-ssl.wistia.com/deliveries/6ed58caf4a272ead571b6ce86ff0d2cf78ed6e44.m3u8",
+      "sourceid": "3pi93h105v",
+      "title": "Comments in HTML",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445f3",
+      "link": "https://embed-ssl.wistia.com/deliveries/94bfaa50e24636c45e1827f5b096b4136fef251e.m3u8",
+      "sourceid": "g5mlw0qcsu",
+      "title": "Is HTML Case Sensitive?",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445f4",
+      "link": "https://embed-ssl.wistia.com/deliveries/c2aa5ecc37c2ca691563bab6d79f23dfd420c910.m3u8",
+      "sourceid": "danqem6ygu",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445f5",
+      "link": "https://embed-ssl.wistia.com/deliveries/621ac84c202c7a7106b1569a89b4b6ac2f0aa8af.m3u8",
+      "sourceid": "7oowvmgcal",
+      "title": "Inline v/s Block",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445f6",
+      "link": "https://embed-ssl.wistia.com/deliveries/b91de49992e84c50152c80517ecb4865d3553695.m3u8",
+      "sourceid": "d8z01byr2y",
+      "title": "Div Element",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445f7",
+      "link": "https://embed-ssl.wistia.com/deliveries/45b6759da2041110e9d9b09a7194690d55cb0704.m3u8",
+      "sourceid": "3iel3ki50u",
+      "title": "Span Element",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445f8",
+      "link": "https://embed-ssl.wistia.com/deliveries/5e62f9d9f2cea2e81eca7c58188ff0a9141e3974.m3u8",
+      "sourceid": "irg61p1y6j",
+      "title": "Hr Tag",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445f9",
+      "link": "https://embed-ssl.wistia.com/deliveries/c33caf105871b421ba255ba9d88818cd5c14baf1.m3u8",
+      "sourceid": "3q1oq3tkzi",
+      "title": "Sup & Sub Tags",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445fa",
+      "link": "https://embed-ssl.wistia.com/deliveries/ce28f91eed4b5dd8327db4b51e00a9e12f505717.m3u8",
+      "sourceid": "in3zq099r2",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445fb",
+      "link": "https://embed-ssl.wistia.com/deliveries/8a25822f488b7993016519654be36caaa2b904ef.m3u8",
+      "sourceid": "u4f772478e",
+      "title": "Semantic Markup",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445fc",
+      "link": "https://embed-ssl.wistia.com/deliveries/6b3864f73aedb8e0781a428e51f037c77a6464be.m3u8",
+      "sourceid": "1aubc783az",
+      "title": "Semantic Tags",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445fd",
+      "link": "https://embed-ssl.wistia.com/deliveries/0b4adddc5b558103a3b11b0caef4bd1d2eb3f8ae.m3u8",
+      "sourceid": "lnmjqscmau",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445fe",
+      "link": "https://embed-ssl.wistia.com/deliveries/7529bd44575fe860273da616ba5dfe10fdff0192.m3u8",
+      "sourceid": "6x68liv18j",
+      "title": "HTML Entities",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f0445ff",
+      "link": "https://embed-ssl.wistia.com/deliveries/e709ef717c7310aba99aa40188766a403ff5f958.m3u8",
+      "sourceid": "panzbsb5d6",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f044600",
+      "link": "https://embed-ssl.wistia.com/deliveries/d051d1b26efb404ee74699232f25393270eb7071.m3u8",
+      "sourceid": "oeylvd5qgx",
+      "title": "Emmets",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f044601",
+      "link": "https://embed-ssl.wistia.com/deliveries/acea4dc68537331c6675a07a9c14d6ffcd999527.m3u8",
+      "sourceid": "0df8zr5u37",
+      "title": "Further Understanding HTML",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f044602",
+      "link": "https://embed-ssl.wistia.com/deliveries/6a45fb2117404047c0c53e344b9a7e87efd9f01e.m3u8",
+      "sourceid": "3hvrosdm8f",
+      "title": "Tables in HTML",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f044603",
+      "link": "https://embed-ssl.wistia.com/deliveries/980475976c6b21b218375777ba4ce41dbc3408fc.m3u8",
+      "sourceid": "9hj8qvduqg",
+      "title": "Semantics in Tables",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f044604",
+      "link": "https://embed-ssl.wistia.com/deliveries/2d914f119db969aacbd72b98652e54ba6d1b13a2.m3u8",
+      "sourceid": "y3fba8sjfj",
+      "title": "Colspan & Rowspan Attributes",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f044605",
+      "link": "https://embed-ssl.wistia.com/deliveries/81cbe9ab82e3d4020abaf99a535cd60093b2038e.m3u8",
+      "sourceid": "v5xwozhqwu",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f044606",
+      "link": "https://embed-ssl.wistia.com/deliveries/4496e95acab8218c9e0be13e0d8b43d615877f80.m3u8",
+      "sourceid": "wqzoijwsmu",
+      "title": "Forms in HTML",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f044607",
+      "link": "https://embed-ssl.wistia.com/deliveries/12cab8aa0e67b561628321ea1a025ff713066d0d.m3u8",
+      "sourceid": "9t4nndd5hn",
+      "title": "Input - Form Element",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f044608",
+      "link": "https://embed-ssl.wistia.com/deliveries/2edba33562c00d26845afaf9c9520ac0f4dcc879.m3u8",
+      "sourceid": "x9fphbckn0",
+      "title": "Placeholders & Labels",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f044609",
+      "link": "https://embed-ssl.wistia.com/deliveries/4529d538b96a1aab904901c564758dbe5d9f0973.m3u8",
+      "sourceid": "wtl2o0wcx0",
+      "title": "Button Element",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f04460a",
+      "link": "https://embed-ssl.wistia.com/deliveries/6c9ed42a3662a42e2fd71a754e372265c6babe45.m3u8",
+      "sourceid": "n5jeloaqqb",
+      "title": "Name Attribute",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f04460b",
+      "link": "https://embed-ssl.wistia.com/deliveries/cd9582397415a652bd6ce20e1ea34093f9570937.m3u8",
+      "sourceid": "ld7h6159vx",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f04460c",
+      "link": "https://embed-ssl.wistia.com/deliveries/19db41656f11b998ba66f949d34b7e2408707e06.m3u8",
+      "sourceid": "34d4owbgi6",
+      "title": "Checkbox - Input Element",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f04460d",
+      "link": "https://embed-ssl.wistia.com/deliveries/32d2b9a1887aad45958ed84f273e958b3989de57.m3u8",
+      "sourceid": "1wh0t07j78",
+      "title": "Radio - Input Element",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f04460e",
+      "link": "https://embed-ssl.wistia.com/deliveries/11ed91a00524ebf069c183c4c238233db93b935a.m3u8",
+      "sourceid": "kz09bpvkds",
+      "title": "Select - Input Element",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f04460f",
+      "link": "https://embed-ssl.wistia.com/deliveries/c96cf33c93eca4f00dde2875c07cd18dd1b02357.m3u8",
+      "sourceid": "l7ei4jbh8a",
+      "title": "Range - Input Element",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f044610",
+      "link": "https://embed-ssl.wistia.com/deliveries/9d6e56a5bb74c4c7abc88e822c751e9c372137a9.m3u8",
+      "sourceid": "d5zkf46pzf",
+      "title": "Text Area",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f044611",
+      "link": "https://embed-ssl.wistia.com/deliveries/454707b7da2e79d13ba51925b26c447b7d33a6ca.m3u8",
+      "sourceid": "4kxssr644i",
+      "title": "Practice Qs",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f044612",
+      "link": "https://embed-ssl.wistia.com/deliveries/143f44a53e6b735e35cefa369e616d6fe42a4aeb.m3u8",
+      "sourceid": "kqljvfc65h",
+      "title": "Solution - Part 1",
+      "type": "wistia"
+    },
+    {
+      "id": "69d7f77df036902f9f044613",
+      "link": "https://embed-ssl.wistia.com/deliveries/4f5ebfa47337593807495ae5380fcfda7b71de9f.m3u8",
+      "sourceid": "5xrfqzdiiy",
+      "title": "Solution - Part 2",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e2e4e866bddd0cda44",
+      "link": "https://embed-ssl.wistia.com/deliveries/aad7b4169cfda433b5bcef3a60ef943743aa7016.m3u8",
+      "sourceid": "fsgb33n371",
+      "title": "What is Data Visualization?",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e2e4e866bddd0cda45",
+      "link": "https://embed-ssl.wistia.com/deliveries/37e0149acf4561da6dac08611ad91854b672690d.m3u8",
+      "sourceid": "1cb6l0dkfo",
+      "title": "How to Plot data?",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e2e4e866bddd0cda46",
+      "link": "https://embed-ssl.wistia.com/deliveries/e956c7f4af782f69300178f0b5e978871fe336cc.m3u8",
+      "sourceid": "s6wkhkyr85",
+      "title": "Introduction to Matplotlib",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e2e4e866bddd0cda47",
+      "link": "https://embed-ssl.wistia.com/deliveries/fa529323aa31e5eca52d8fd7eb266f91c81ca987.m3u8",
+      "sourceid": "6lvuyhlwn9",
+      "title": "Important Plot Methods",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e2e4e866bddd0cda48",
+      "link": "https://embed-ssl.wistia.com/deliveries/2ae92a14f37053074cc25b3713de05cb197aff2d.m3u8",
+      "sourceid": "wons0ygx7u",
+      "title": "Multiple datasets on Line Plot",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e2e4e866bddd0cda49",
+      "link": "https://embed-ssl.wistia.com/deliveries/b6b9cbfaa0879457e126c21d3b423d6ff2aa8514.m3u8",
+      "sourceid": "50mcx3772c",
+      "title": "Format Strings",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda4a",
+      "link": "https://embed-ssl.wistia.com/deliveries/1e83423150e2f1a24096c3404f1ac00d686c0d90.m3u8",
+      "sourceid": "xu2b5sgkq2",
+      "title": "Styling & Saving Plots",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda4b",
+      "link": "https://embed-ssl.wistia.com/deliveries/2229f23067842b7958f9a14b06a380643577dc82.m3u8",
+      "sourceid": "80urc4ufqp",
+      "title": "Common Plots & Charts",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda4c",
+      "link": "https://embed-ssl.wistia.com/deliveries/bf361cccf7641a706eea36870ac7704d9def93cf.m3u8",
+      "sourceid": "lkgestw0gk",
+      "title": "Bar Charts (Vertical)",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda4d",
+      "link": "https://embed-ssl.wistia.com/deliveries/9bec3381741dffa1484d35916497993bdcba1c54.m3u8",
+      "sourceid": "zmy5z3z0hn",
+      "title": "Add Bar labels",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda4e",
+      "link": "https://embed-ssl.wistia.com/deliveries/eed8191808188a806c57d7db1bea672653d5cf16.m3u8",
+      "sourceid": "stkwa1obt6",
+      "title": "Multiple datasets on Bar Chart",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda4f",
+      "link": "https://embed-ssl.wistia.com/deliveries/64ddcf4e5de7225835ade21bb9e5d6148f3291f0.m3u8",
+      "sourceid": "0n9y2k1d8p",
+      "title": "Bar Charts (Horizontal)",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda50",
+      "link": "https://embed-ssl.wistia.com/deliveries/80b9c54c46bb13545a0d82a23dd1a67dd899b5f9.m3u8",
+      "sourceid": "otbqe2atra",
+      "title": "Scatter Plots",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda51",
+      "link": "https://embed-ssl.wistia.com/deliveries/43aeb9ec61447162dfbe0d29737d550a7f60bf5b.m3u8",
+      "sourceid": "7jfdpfi452",
+      "title": "Customizations on Scatter Plots",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda52",
+      "link": "https://embed-ssl.wistia.com/deliveries/ea1683eba9e92a9628b41a1f3a30273b2c9181c2.m3u8",
+      "sourceid": "p30tfvnzzm",
+      "title": "Add Annotations",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda53",
+      "link": "https://embed-ssl.wistia.com/deliveries/9d561992248118708eb9550bac5a763440e7f843.m3u8",
+      "sourceid": "qy5c1imdps",
+      "title": "Multiple datasets on Scatter Plots",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda54",
+      "link": "https://embed-ssl.wistia.com/deliveries/581ae442349ca5bd577e88be45f0f1a240ad4c24.m3u8",
+      "sourceid": "kln5qlj9uv",
+      "title": "Pie Charts",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda55",
+      "link": "https://embed-ssl.wistia.com/deliveries/f7a9241fcfcd253c8327504cf96b1d6a374c5e4e.m3u8",
+      "sourceid": "s02iun4x64",
+      "title": "Customizations on Pie Charts",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda59",
+      "link": "https://embed-ssl.wistia.com/deliveries/b39888cd63536f1031dfefa84e4a6ce0e11256a1.m3u8",
+      "sourceid": "bkixz97yry",
+      "title": "Histograms",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda5a",
+      "link": "https://embed-ssl.wistia.com/deliveries/2de8670cab7a36f9878da8982da4e07f18fc7572.m3u8",
+      "sourceid": "q165wtmntr",
+      "title": "Multiple datasets on Histogram",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda5b",
+      "link": "https://embed-ssl.wistia.com/deliveries/0c61ffb78c844f8eba51ab37df45fa14a5f8e1f0.m3u8",
+      "sourceid": "xle06as0is",
+      "title": "axvline in Histogram",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda5c",
+      "link": "https://embed-ssl.wistia.com/deliveries/3ce0c312fe96b34530eb2214a283829591c91dac.m3u8",
+      "sourceid": "x88hc13ngl",
+      "title": "Box Plots",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda5d",
+      "link": "https://embed-ssl.wistia.com/deliveries/e15fb428d27597a57d4876a39762fc11941e66a2.m3u8",
+      "sourceid": "3ud690pcnh",
+      "title": "Operations on Box Plot",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda5e",
+      "link": "https://embed-ssl.wistia.com/deliveries/8f2b113a2845c04e758c9a211e874bd721f0defc.m3u8",
+      "sourceid": "k1uvqy769h",
+      "title": "Stack Plots",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda5f",
+      "link": "https://embed-ssl.wistia.com/deliveries/3957a2ed021dd3e56ecaa5c6d1f5601e09ff32fd.m3u8",
+      "sourceid": "azkde4x0nb",
+      "title": "Subplots",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda60",
+      "link": "https://embed-ssl.wistia.com/deliveries/ce72028265518ff0508f4690d2bdcf0fcb4d6d07.m3u8",
+      "sourceid": "p8o7bwiv3f",
+      "title": "Modern Matplotlib",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda61",
+      "link": "https://embed-ssl.wistia.com/deliveries/3a772032e5d9e0ca9f8860362eb4735158ac1f67.m3u8",
+      "sourceid": "v2uqvhxvwo",
+      "title": "Practice Task (Weekly Temperature)",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda62",
+      "link": "https://embed-ssl.wistia.com/deliveries/df7bf469c21beaa382ebac7d34cbcc51758364f0.m3u8",
+      "sourceid": "dmh7foaora",
+      "title": "Introduction to Seaborn",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda63",
+      "link": "https://embed-ssl.wistia.com/deliveries/0c5c901b09ab84cde7a9d0b8a17cfbcfb09f7b6f.m3u8",
+      "sourceid": "70mph2luk6",
+      "title": "Creating Plots with Seaborn",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda64",
+      "link": "https://embed-ssl.wistia.com/deliveries/6a805b3b5c79d8ce156e066e90867a1b50c120fc.m3u8",
+      "sourceid": "edk3anytnd",
+      "title": "Relational Plots in Seaborn",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda65",
+      "link": "https://embed-ssl.wistia.com/deliveries/482cc49f568adbecd56864969cc879eb9319d341.m3u8",
+      "sourceid": "8onvo7itic",
+      "title": "Categorical Plots in Seaborn",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda66",
+      "link": "https://embed-ssl.wistia.com/deliveries/c16a2e10492086a8daca590c13d00493e8dbd453.m3u8",
+      "sourceid": "g9if89xtly",
+      "title": "Distribution Plots in Seaborn",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda67",
+      "link": "https://embed-ssl.wistia.com/deliveries/4bdf905803feca9457395be99d4db2f657925c38.m3u8",
+      "sourceid": "bwaqjkm5ry",
+      "title": "Relational Plots in Seaborn - Heatmaps",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda68",
+      "link": "https://embed-ssl.wistia.com/deliveries/0bd4f4f3e9cd013b55e303ab705642dfd7bc1069.m3u8",
+      "sourceid": "3hoymm8c4u",
+      "title": "Best Practices for Data Visualization",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda6f",
+      "link": "https://embed-ssl.wistia.com/deliveries/55ece5f90a2a3c2f386989b6837609083617c7fb.m3u8",
+      "sourceid": "qfe9qdt7bv",
+      "title": "Math for AI",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda70",
+      "link": "https://embed-ssl.wistia.com/deliveries/ce7502ccc8bfdbb3ab2840a54062c26b196df3de.m3u8",
+      "sourceid": "8fu5wl4lmw",
+      "title": "Understanding Probability",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda71",
+      "link": "https://embed-ssl.wistia.com/deliveries/7526deeaa3d07d5b48ca9e63a72cdfbb6d4ce268.m3u8",
+      "sourceid": "kk7mlt67pd",
+      "title": "Probability Examples",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda72",
+      "link": "https://embed-ssl.wistia.com/deliveries/633a52c936aa2d3a08c8c2225df7919b10e9b31d.m3u8",
+      "sourceid": "6e3b1n3zzv",
+      "title": "Solving Practice Problems",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda73",
+      "link": "https://embed-ssl.wistia.com/deliveries/f70314c74c7b0b7f51df8c530f451657c5ab4291.m3u8",
+      "sourceid": "qzhbrxie0c",
+      "title": "Types of Events",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda74",
+      "link": "https://embed-ssl.wistia.com/deliveries/1f32822466f78520bc573fe0400bfabd5ac3feb6.m3u8",
+      "sourceid": "kqpfw9emj2",
+      "title": "Complementary Rule",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda75",
+      "link": "https://embed-ssl.wistia.com/deliveries/e4dfcc21810c009aa715ca163aa74a1bfe30041a.m3u8",
+      "sourceid": "h8k41w3vvp",
+      "title": "Addition Rule",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda76",
+      "link": "https://embed-ssl.wistia.com/deliveries/d8c3271f92709f225f97e7fbb1327d90d01dc7ce.m3u8",
+      "sourceid": "83djtjjdv6",
+      "title": "Multiplication Rule",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda77",
+      "link": "https://embed-ssl.wistia.com/deliveries/caee923ed983417686317d0b99d111d98e2dc184.m3u8",
+      "sourceid": "2dvvxnfa4o",
+      "title": "Solving Practice Problems",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda78",
+      "link": "https://embed-ssl.wistia.com/deliveries/a3a9f2c768b7624f76ae208a4564112d92b5066e.m3u8",
+      "sourceid": "dkib564s1r",
+      "title": "Conditional Probability",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda79",
+      "link": "https://embed-ssl.wistia.com/deliveries/31ed3657b2c3ec1db2180bfed6c859869da26bd3.m3u8",
+      "sourceid": "pm57f6vzv2",
+      "title": "Law of Total Probability",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda7a",
+      "link": "https://embed-ssl.wistia.com/deliveries/96a55c52bd2c41bcc2ca5f585617f8d72c30822a.m3u8",
+      "sourceid": "guqdjig197",
+      "title": "Bayes' Theorem",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda7b",
+      "link": "https://embed-ssl.wistia.com/deliveries/af09431d41ec4edc3edd8818ee2d998ee1726b10.m3u8",
+      "sourceid": "0uslddrroc",
+      "title": "Solving Practice Problem",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda7c",
+      "link": "https://embed-ssl.wistia.com/deliveries/37faf8ec32ea3a4813c5f3f48d58de56b29d7bab.m3u8",
+      "sourceid": "g8z7zat626",
+      "title": "Random Variables",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda7d",
+      "link": "https://embed-ssl.wistia.com/deliveries/fb4ffdc80c0d07a5ebb396620dabe2dfd067df26.m3u8",
+      "sourceid": "o1xnxuai7m",
+      "title": "Mean, Median & Mode",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda7e",
+      "link": "https://embed-ssl.wistia.com/deliveries/75c5e102bc86a79c2040b40698fcb707ba2a2abb.m3u8",
+      "sourceid": "3tmawleeb0",
+      "title": "Variance & Standard Deviation",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda7f",
+      "link": "https://embed-ssl.wistia.com/deliveries/0745d637d70bbb162f3406275b472e22e2008ba9.m3u8",
+      "sourceid": "bo89msmd5k",
+      "title": "Probability Distributions & its Types",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda80",
+      "link": "https://embed-ssl.wistia.com/deliveries/4bce27d02e28c82f427d29e5375c8d5263fda7b1.m3u8",
+      "sourceid": "a8d4e6c2gu",
+      "title": "Binomial Distribution",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda81",
+      "link": "https://embed-ssl.wistia.com/deliveries/d3c0856c73c4d5e69683c015660a5d7e777d426f.m3u8",
+      "sourceid": "9y2qlcbac2",
+      "title": "Uniform Distribution",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda82",
+      "link": "https://embed-ssl.wistia.com/deliveries/e01ca89858b7c1aa3cafbbf6f11ab2ee1ab9d774.m3u8",
+      "sourceid": "ed49901v3y",
+      "title": "Normal Distribution",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda83",
+      "link": "https://embed-ssl.wistia.com/deliveries/d83624b099226b18dc6db567c35add5e6e6cf8bd.m3u8",
+      "sourceid": "73737ydpl4",
+      "title": "Central Limit Theorem",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda87",
+      "link": "https://embed-ssl.wistia.com/deliveries/34d39d1b24e3bea1ee7137cd2ad5c229a6e3032c.m3u8",
+      "sourceid": "rk80unxzv2",
+      "title": "Introduction to Linear Algebra",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda88",
+      "link": "https://embed-ssl.wistia.com/deliveries/255f160a31d6f5e23b2f752b0fa1cab5524c03a1.m3u8",
+      "sourceid": "f4kfc9t6ul",
+      "title": "Straight Lines",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda89",
+      "link": "https://embed-ssl.wistia.com/deliveries/334a9bbba0fc5551d70c435b2c7b7b5fd159bb0e.m3u8",
+      "sourceid": "ipqrjhmdas",
+      "title": "Distance between 2 Points",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda8a",
+      "link": "https://embed-ssl.wistia.com/deliveries/65e9f353580b1d8ca70bd36c38a69425aee4ecf1.m3u8",
+      "sourceid": "ojs9wfb2wa",
+      "title": "Parallel & Perpendicular Lines",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda8b",
+      "link": "https://embed-ssl.wistia.com/deliveries/847261fc0f4fbd5fefccdf65d8d13d45341070ee.m3u8",
+      "sourceid": "bspkggeup7",
+      "title": "Distance between Parallel Lines",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda8c",
+      "link": "https://embed-ssl.wistia.com/deliveries/9ecc0bf44b5b3408e70bb37cc8e61fa9bfc4d309.m3u8",
+      "sourceid": "bvyhymkmfq",
+      "title": "Practice Problem",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda8d",
+      "link": "https://embed-ssl.wistia.com/deliveries/c5d083b00830e585120f2618f5368b22a7b0d183.m3u8",
+      "sourceid": "dzy41qzk6u",
+      "title": "Vectors",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda8e",
+      "link": "https://embed-ssl.wistia.com/deliveries/fc6cb19f9790c2c17893a6f477dec4067295cbec.m3u8",
+      "sourceid": "hodyf3it2c",
+      "title": "Vector Addition",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda8f",
+      "link": "https://embed-ssl.wistia.com/deliveries/2368ef0a2d5ff208ad9a7f0af9d68b03b1700967.m3u8",
+      "sourceid": "jrgc0od12d",
+      "title": "Scalar Multiplication",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda90",
+      "link": "https://embed-ssl.wistia.com/deliveries/37037e69c0a7e9f72acef2654056db7d9d844109.m3u8",
+      "sourceid": "ivy3kgq23s",
+      "title": "Dot Product",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda91",
+      "link": "https://embed-ssl.wistia.com/deliveries/c940d196f2fefe732db60b04d44474f609eecc9d.m3u8",
+      "sourceid": "tofnbpjrvb",
+      "title": "Cross Product",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda92",
+      "link": "https://embed-ssl.wistia.com/deliveries/3d9877673595dd18c6232ce71f9a86c8598349be.m3u8",
+      "sourceid": "o4zi0lkedn",
+      "title": "Matrix",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda93",
+      "link": "https://embed-ssl.wistia.com/deliveries/8a397ecd5bdcdae38ece467a194d59fceaa6baa4.m3u8",
+      "sourceid": "gm91ue1zyu",
+      "title": "Operations on Matrices",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda94",
+      "link": "https://embed-ssl.wistia.com/deliveries/94d947337741148402c5ecfbd0c48aa1c73e21de.m3u8",
+      "sourceid": "61mk4h9a2w",
+      "title": "Determinants",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda95",
+      "link": "https://embed-ssl.wistia.com/deliveries/32ee8eda2daa8fb9631a48a419ca2b8ec4224c29.m3u8",
+      "sourceid": "b70zkpx5dl",
+      "title": "Eigen Vectors & Eigen Values",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda96",
+      "link": "https://embed-ssl.wistia.com/deliveries/9afe6cf31386bc6886297bad4e661495e261ba7a.m3u8",
+      "sourceid": "jycobe27zg",
+      "title": "Calculus Introduction",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda97",
+      "link": "https://embed-ssl.wistia.com/deliveries/d0e9cc2801f7c1dd3e47eca051d7ef5e626dc2fe.m3u8",
+      "sourceid": "plqq2czrkk",
+      "title": "Functions",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda98",
+      "link": "https://embed-ssl.wistia.com/deliveries/fd0a661989cb598c221b1fe89adf9ccbbb9fdf49.m3u8",
+      "sourceid": "hhrnhm1g1s",
+      "title": "Composite Functions",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda99",
+      "link": "https://embed-ssl.wistia.com/deliveries/bf95639bac35085461b302ea114c53d0dce3707b.m3u8",
+      "sourceid": "f4djgcsu78",
+      "title": "Functions: Scalar Multiplication & Addition",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda9a",
+      "link": "https://embed-ssl.wistia.com/deliveries/156f5eeaffc78b0c8d7142f9e859b08da8b0914c.m3u8",
+      "sourceid": "9lqwemfxtb",
+      "title": "Input: Scalar Multiplication & Addition",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda9b",
+      "link": "https://embed-ssl.wistia.com/deliveries/a5c5da1d920289a01ba433e34199f2ee74df310c.m3u8",
+      "sourceid": "ipj7k47qh5",
+      "title": "Differentiation",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda9c",
+      "link": "https://embed-ssl.wistia.com/deliveries/9dd287f22779c2b7d83b5fcb3e05fca26d23b091.m3u8",
+      "sourceid": "a0xhfm1ody",
+      "title": "Differentiation Rules",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda9d",
+      "link": "https://embed-ssl.wistia.com/deliveries/6b3dc7f2f58708731d0a55f855097fc005a8af10.m3u8",
+      "sourceid": "gs6c29o9yn",
+      "title": "Finding Minima / Maxima",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e3e4e866bddd0cda9e",
+      "link": "https://embed-ssl.wistia.com/deliveries/7d014c169cfc597d8d28d4bcf3fa143937255d27.m3u8",
+      "sourceid": "kjnr01wzv4",
+      "title": "Practice Problem",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e4e4e866bddd0cdaa2",
+      "link": "https://embed-ssl.wistia.com/deliveries/231aeca43413d015b2e91c50e9a994b69e160041.m3u8",
+      "sourceid": "qx5qawigg9",
+      "title": "Introduction to Machine Learning",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e4e4e866bddd0cdaa3",
+      "link": "https://embed-ssl.wistia.com/deliveries/ebec3ec6123b2d070fec33d97c96d1b09af0178e.m3u8",
+      "sourceid": "ib5b88gsqv",
+      "title": "Types of ML (Supervised)",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e4e4e866bddd0cdaa4",
+      "link": "https://embed-ssl.wistia.com/deliveries/e1b265ee874e727af29492ac86b37dd47b1d4f4a.m3u8",
+      "sourceid": "wrj2evavqr",
+      "title": "Types of ML (Unsupervised & RL)",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e4e4e866bddd0cdaa5",
+      "link": "https://embed-ssl.wistia.com/deliveries/ce598ba33670fafbb5efaa8fded903ed608c2075.m3u8",
+      "sourceid": "3tgjmvprll",
+      "title": "Supervised Machine Learning",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e4e4e866bddd0cdaa6",
+      "link": "https://embed-ssl.wistia.com/deliveries/42efabc2219bdc1594dc05b0dd4ac87e1c36f783.m3u8",
+      "sourceid": "lnjvopovck",
+      "title": "Regression & Classification",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e4e4e866bddd0cdaa7",
+      "link": "https://embed-ssl.wistia.com/deliveries/f0cf1df3ccb7deec823e91dea7fa13edd5ef94b8.m3u8",
+      "sourceid": "84e01xmr0x",
+      "title": "Introduction to sklearn",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e4e4e866bddd0cdaa8",
+      "link": "https://embed-ssl.wistia.com/deliveries/97b574fba9a2d3300c298962152893926927a4dc.m3u8",
+      "sourceid": "oz5drkelx5",
+      "title": "Linear Regression (Algorithm 1)",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e4e4e866bddd0cdaa9",
+      "link": "https://embed-ssl.wistia.com/deliveries/796baa3a30cb8281ae24a956fee59ebd0e03b130.m3u8",
+      "sourceid": "6wgx3aesyc",
+      "title": "What is Best Fit Line?",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e4e4e866bddd0cdaaa",
+      "link": "https://embed-ssl.wistia.com/deliveries/cc4b36d9aefa1305aa7826ab14fa0695fc7bd701.m3u8",
+      "sourceid": "1xccx3m4aa",
+      "title": "What is Cost Function?",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e4e4e866bddd0cdaab",
+      "link": "https://embed-ssl.wistia.com/deliveries/12bda8aebc5ce992a216a3aaf7685b83370b15b4.m3u8",
+      "sourceid": "vxwuzbq36n",
+      "title": "Understanding Cost Function Curve",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e4e4e866bddd0cdaac",
+      "link": "https://embed-ssl.wistia.com/deliveries/ffafb5facd1d20be473f3ce8f1d2e1424c4f3e94.m3u8",
+      "sourceid": "t2s7o2a9jb",
+      "title": "What is Gradient Descent?",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e4e4e866bddd0cdaad",
+      "link": "https://embed-ssl.wistia.com/deliveries/79cc84628629bf25e7f21337c48e2eeb65f78555.m3u8",
+      "sourceid": "ycupkq2ui6",
+      "title": "Summary",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e4e4e866bddd0cdaae",
+      "link": "https://embed-ssl.wistia.com/deliveries/908ffdda253dc3481bef4c6abe410cc8907f4357.m3u8",
+      "sourceid": "1no4kf84pq",
+      "title": "Linear Regression (Code)",
+      "type": "wistia"
+    },
+    {
+      "id": "69eb17e4e4e866bddd0cdaaf",
+      "link": "https://embed-ssl.wistia.com/deliveries/f5dabb6edd91888cb4a67226baf50a0422a8d8ba.m3u8",
+      "sourceid": "9fri9qy0w4",
+      "title": "Regression Evaluation Metrics",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1ed4",
+      "link": "https://embed-ssl.wistia.com/deliveries/008867054d606ebf4d659913b532f4c95f4048bb.m3u8",
+      "sourceid": "v9gutn2md7",
+      "title": "Feature Engineering - Encoding",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1ed5",
+      "link": "https://embed-ssl.wistia.com/deliveries/5204d18dee1f25b5cb36c97c870ae560c7b72afd.m3u8",
+      "sourceid": "c10ef2yjv2",
+      "title": "Dummy Variable Trap",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1ed6",
+      "link": "https://embed-ssl.wistia.com/deliveries/d9291a2f54c6ea520709e479e50f07788995979d.m3u8",
+      "sourceid": "ywlfhbnnmb",
+      "title": "Other FE Techniques",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1ed7",
+      "link": "https://embed-ssl.wistia.com/deliveries/a90fd23be3d789ed705b7da50ffd2133f9fe5d92.m3u8",
+      "sourceid": "s5e98o9alt",
+      "title": "Overfitting",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1ed8",
+      "link": "https://embed-ssl.wistia.com/deliveries/8bb2c9c4a73c39ce96f54a5c88c43022af9ed6c3.m3u8",
+      "sourceid": "20t8yr3vxf",
+      "title": "Underfitting",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1ed9",
+      "link": "https://embed-ssl.wistia.com/deliveries/f59a47d0e3879b301b178c2a30b992d1f1292bed.m3u8",
+      "sourceid": "btdr90kjlk",
+      "title": "How to fix Underfit & Overfit?",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1eda",
+      "link": "https://embed-ssl.wistia.com/deliveries/09ceeffcedf5d9daa7c60827e4f9d852537f23df.m3u8",
+      "sourceid": "z3ak2qqujt",
+      "title": "Is Model underfitting or overfitting?",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1edb",
+      "link": "https://embed-ssl.wistia.com/deliveries/3aa2569bf6f0c5f24d3cb9d5519d0837b73c38bd.m3u8",
+      "sourceid": "2kt6jfc5n2",
+      "title": "Regularization (Lasso Regression)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1edc",
+      "link": "https://embed-ssl.wistia.com/deliveries/394bf824b72d79b2f5165ab0a6afbe5e7464e214.m3u8",
+      "sourceid": "92hbp3mhp7",
+      "title": "Regularization (Ridge Regression)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1edd",
+      "link": "https://embed-ssl.wistia.com/deliveries/e0edf5c6f08bc8c0586e19e91197fe4982cdcd4a.m3u8",
+      "sourceid": "gyxot195uy",
+      "title": "Lasso Regression (Algorithm 2)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1ede",
+      "link": "https://embed-ssl.wistia.com/deliveries/b9cbdf292b5dff61dd17e5d04d3a3ddba6236ddc.m3u8",
+      "sourceid": "fthwzvo8ws",
+      "title": "Using LassoCV",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1edf",
+      "link": "https://embed-ssl.wistia.com/deliveries/a74709b71b2a96d8ba15bcaf76cc08e26a091321.m3u8",
+      "sourceid": "ck27i3kt5o",
+      "title": "ElasticNet Overview",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1ee0",
+      "link": "https://embed-ssl.wistia.com/deliveries/ce0ff9dacc7429743ce5ff27023da5645b2dbec1.m3u8",
+      "sourceid": "ixp54smrne",
+      "title": "Logistic Regression (Algorithm 3)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1ee1",
+      "link": "https://embed-ssl.wistia.com/deliveries/d6395e106068dfbaa5e2d7e754cc033e17f07bba.m3u8",
+      "sourceid": "49nn4vgjnv",
+      "title": "Logistic Regression (Cost Fnx)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1ee2",
+      "link": "https://embed-ssl.wistia.com/deliveries/a075f25c7e061e5b402d0b39edfd2f9427b35cb0.m3u8",
+      "sourceid": "1vi8awgyhp",
+      "title": "Logistic Regression (Code)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1eee",
+      "link": "https://embed-ssl.wistia.com/deliveries/28728739e5ff82ca60cd03b7ed4506d02c5cb2b1.m3u8",
+      "sourceid": "8ymh30lmd0",
+      "title": "Standardization & Normalization",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1eef",
+      "link": "https://embed-ssl.wistia.com/deliveries/b7d4347272ac6c5ea2191d5c5ecbcc5df0098139.m3u8",
+      "sourceid": "j0j1sqq4ci",
+      "title": "Using StandardScaler",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1ef0",
+      "link": "https://embed-ssl.wistia.com/deliveries/60433c013a8ac96b28b62d42676032ca9d5c248f.m3u8",
+      "sourceid": "vnwbw9fzzf",
+      "title": "Understanding Confusion Matrix",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1ef1",
+      "link": "https://embed-ssl.wistia.com/deliveries/fbff1dac4cc7772e9e3cd21d97e8892d9964fae0.m3u8",
+      "sourceid": "czzveqn2ib",
+      "title": "Classification Evaluation Metrics",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1ef3",
+      "link": "https://embed-ssl.wistia.com/deliveries/6fa7bb4708f733f2b79c54147028d48214a57485.m3u8",
+      "sourceid": "obbr4kgv1o",
+      "title": "Naive Bayes (Algorithm 4)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1ef4",
+      "link": "https://embed-ssl.wistia.com/deliveries/b26d21847df85beb737bb6c982066da1c5b88fc8.m3u8",
+      "sourceid": "ft9d2yg5j9",
+      "title": "Naive Bayes (Example)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38712cbd250dd30f1ef5",
+      "link": "https://embed-ssl.wistia.com/deliveries/c022bee2f61f47eff1f2a4998e3449052eef2020.m3u8",
+      "sourceid": "oaa645eefd",
+      "title": "Types of Naive Bayes",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1ef6",
+      "link": "https://embed-ssl.wistia.com/deliveries/3705829e0720ba0cb46852515348d83d70864504.m3u8",
+      "sourceid": "2puqgnvdto",
+      "title": "Naive Bayes (Code)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1ef7",
+      "link": "https://embed-ssl.wistia.com/deliveries/572bc5be985e5353e74f15553515cb0fc9ebfede.m3u8",
+      "sourceid": "191yb8rvqm",
+      "title": "kNN (Algorithm 5)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1ef8",
+      "link": "https://embed-ssl.wistia.com/deliveries/39cf189e45055f9f38701b842af2219d314731a4.m3u8",
+      "sourceid": "m3g22of8ab",
+      "title": "kNN (Code)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1ef9",
+      "link": "https://embed-ssl.wistia.com/deliveries/56db9ba71189a5c208b927ddec3d2554dcf195da.m3u8",
+      "sourceid": "4qmt8wcxr0",
+      "title": "Limitations of kNN",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1efb",
+      "link": "https://embed-ssl.wistia.com/deliveries/7294fc8edcacd996d5b6c49ceb38f7d02f21bf99.m3u8",
+      "sourceid": "ukeikil6ci",
+      "title": "What is Validation Data?",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1efc",
+      "link": "https://embed-ssl.wistia.com/deliveries/98dbdacf23aa962d367026dfc1319f215ef37959.m3u8",
+      "sourceid": "vqwf45lkjb",
+      "title": "What is Cross Validation?",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1efd",
+      "link": "https://embed-ssl.wistia.com/deliveries/4af22e69cf31d68d8775e386b5c8096a6dfd61c4.m3u8",
+      "sourceid": "jk3z8gk8q5",
+      "title": "CV for Hyperparameter Tuning",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1efe",
+      "link": "https://embed-ssl.wistia.com/deliveries/612418b2e67ed19ac7e064fe7524875a4a423541.m3u8",
+      "sourceid": "wwnk56e5ou",
+      "title": "Pipeline in sklearn",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f09",
+      "link": "https://embed-ssl.wistia.com/deliveries/90313431efca852091ac81bc5846a1993beeced8.m3u8",
+      "sourceid": "hgm58fhr7s",
+      "title": "Section Introduction",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f0a",
+      "link": "https://embed-ssl.wistia.com/deliveries/58f06e5f5830ea0a2b92821334c520dd019453cc.m3u8",
+      "sourceid": "wz6ocv510z",
+      "title": "Linear Regression (with Gradient Descent)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f0b",
+      "link": "https://embed-ssl.wistia.com/deliveries/caa48e09b575c7822e202c32566d4caa5ddba953.m3u8",
+      "sourceid": "lvdohjm71p",
+      "title": "LR with GD (Step1)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f0c",
+      "link": "https://embed-ssl.wistia.com/deliveries/b9a32f7fc9c78b1eb1d2f712943c58692489ef20.m3u8",
+      "sourceid": "p0avl4la0a",
+      "title": "LR with GD (Step2)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f0d",
+      "link": "https://embed-ssl.wistia.com/deliveries/44afe06d23b90ce91ca524f218a2dac4fcad2a59.m3u8",
+      "sourceid": "bdwvf6zyx3",
+      "title": "LR with GD (Step3)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f0e",
+      "link": "https://embed-ssl.wistia.com/deliveries/c80dc4a85ed8453876328358f537d790cdf59a89.m3u8",
+      "sourceid": "yaf10ptum1",
+      "title": "LR with GD (Step4)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f0f",
+      "link": "https://embed-ssl.wistia.com/deliveries/c621be307362697b9129f0bf0b3f99c6d0d28cb0.m3u8",
+      "sourceid": "rz2bgr3jzk",
+      "title": "Linear Regression (with OLS)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f10",
+      "link": "https://embed-ssl.wistia.com/deliveries/5a29f680dc7be1798a4d367f2970ab8ddd1e21f4.m3u8",
+      "sourceid": "gzv16psz6r",
+      "title": "LR with Gradient Descent vs OLS",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f11",
+      "link": "https://embed-ssl.wistia.com/deliveries/e2c93c4ca51ce970729821eba9fc3c4bb365afe1.m3u8",
+      "sourceid": "lw182a7xqq",
+      "title": "Logistic Regression (steps)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f12",
+      "link": "https://embed-ssl.wistia.com/deliveries/9461ac529310b37c185e90709672b65278b918ec.m3u8",
+      "sourceid": "bs2v1pa18g",
+      "title": "Logistic Regression Implementation",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f13",
+      "link": "https://embed-ssl.wistia.com/deliveries/93f7af8c41ea3de9c7bbe73bef4a905369629739.m3u8",
+      "sourceid": "v2ozhw7un5",
+      "title": "KNN Classifier (steps)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f14",
+      "link": "https://embed-ssl.wistia.com/deliveries/5bbefaf93ef50293b0eb815a36c7e67ddd6ce3e2.m3u8",
+      "sourceid": "n7080ypnue",
+      "title": "KNN Classifier Implementation",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f20",
+      "link": "https://embed-ssl.wistia.com/deliveries/08478774c709286abb5ca8c1061f93c0ef5b84df.m3u8",
+      "sourceid": "7hc0guvyds",
+      "title": "Project Introduction",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f21",
+      "link": "https://embed-ssl.wistia.com/deliveries/9db0c5ab68035c79df4aca927106699b4337158f.m3u8",
+      "sourceid": "dua0el30tw",
+      "title": "Handle Missing Data",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f22",
+      "link": "https://embed-ssl.wistia.com/deliveries/038053cdab4e20a1729a8ad153cf24b7d1e40102.m3u8",
+      "sourceid": "jd8sszc6nl",
+      "title": "Exploratory Data Analysis (EDA)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f23",
+      "link": "https://embed-ssl.wistia.com/deliveries/95793ccb0f3d0fe91b41719480ec0a4cde29f433.m3u8",
+      "sourceid": "0kluem08lj",
+      "title": "Feature Encoding",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f24",
+      "link": "https://embed-ssl.wistia.com/deliveries/b48b8579c5702d35ce9581e3bf92ae701aee1118.m3u8",
+      "sourceid": "qjj8ui5xgy",
+      "title": "Correlation Heatmap",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f25",
+      "link": "https://embed-ssl.wistia.com/deliveries/24d0e6c5e04692115aec4273303b898f02a8446b.m3u8",
+      "sourceid": "a79h4f5qbv",
+      "title": "Feature Scaling",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f26",
+      "link": "https://embed-ssl.wistia.com/deliveries/d3196deb4ec354565a51e6de69b02cd5f827032e.m3u8",
+      "sourceid": "4n7s7w0az9",
+      "title": "Model Training & Evaluation",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f27",
+      "link": "https://embed-ssl.wistia.com/deliveries/84a445f9a4c89c3e7c13aa2a1585175edfd7c78c.m3u8",
+      "sourceid": "1zkx97l0d3",
+      "title": "Feature Engineering to Improve Model",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f28",
+      "link": "https://embed-ssl.wistia.com/deliveries/a953b271d67e0b6355a7cb57e95ee14fc0b403cd.m3u8",
+      "sourceid": "8hv8scmoxu",
+      "title": "Important Pointers",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f2c",
+      "link": "https://embed-ssl.wistia.com/deliveries/33be8bb2b141aeaf3ea82b2446046e3c5c9ca26b.m3u8",
+      "sourceid": "o8yvrua14l",
+      "title": "Introduction to Decision Trees",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f2d",
+      "link": "https://embed-ssl.wistia.com/deliveries/2f8d0f5096fa7857db99acb70232cdfbeb3853d6.m3u8",
+      "sourceid": "sdjj1yalzy",
+      "title": "Decision Tree Classifier",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f2e",
+      "link": "https://embed-ssl.wistia.com/deliveries/6fab5c368d3ab8b738ff422e41dcdb1898ba3bb5.m3u8",
+      "sourceid": "9q36cvjwp8",
+      "title": "Entropy (Impurity Metric)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f2f",
+      "link": "https://embed-ssl.wistia.com/deliveries/fa29f4fa0d407db63f7c06193f321bce387722ca.m3u8",
+      "sourceid": "o1gtb5w5ug",
+      "title": "Gini Impurity",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f30",
+      "link": "https://embed-ssl.wistia.com/deliveries/d86e68807ee0fe2ed6902a0ace18c7847790005c.m3u8",
+      "sourceid": "ec7185e5fg",
+      "title": "Entropy v/s Gini Impurity",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f31",
+      "link": "https://embed-ssl.wistia.com/deliveries/bbd18480b844f7be457305c1b88dc630e5f7d375.m3u8",
+      "sourceid": "j27d1kb9fr",
+      "title": "Information Gain",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f32",
+      "link": "https://embed-ssl.wistia.com/deliveries/79f3edfcd65149ac4ba8aba7fe3178a66d7b364b.m3u8",
+      "sourceid": "m5u7dong85",
+      "title": "Pruning Decision Trees",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f33",
+      "link": "https://embed-ssl.wistia.com/deliveries/49052395d7aa813ffc60ff289bdaf3464aa44402.m3u8",
+      "sourceid": "hlvh5n687m",
+      "title": "Common Pruning Rules",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f34",
+      "link": "https://embed-ssl.wistia.com/deliveries/1279a51d1ecef144fc09ea70669dd0e2a506c5d2.m3u8",
+      "sourceid": "h3c73j4bjq",
+      "title": "Decision Tree Classifier (Code)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f35",
+      "link": "https://embed-ssl.wistia.com/deliveries/ce41c9f872442f80ab637424a823b8ff6fa74064.m3u8",
+      "sourceid": "8szeizbmul",
+      "title": "Pre-Pruning Implementation",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f36",
+      "link": "https://embed-ssl.wistia.com/deliveries/ab099455041530391bbb402305d4f934cd097996.m3u8",
+      "sourceid": "y9ltrbihma",
+      "title": "Post-Pruning Implementation",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f37",
+      "link": "https://embed-ssl.wistia.com/deliveries/50b3985aff6b24d37d7916cae70af068dc92e24f.m3u8",
+      "sourceid": "knqz0s7ay1",
+      "title": "Decision Tree Regressor",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f38",
+      "link": "https://embed-ssl.wistia.com/deliveries/1acfd3da13de231d6c31f99b1cf1e5a9267f348b.m3u8",
+      "sourceid": "3he706powi",
+      "title": "Variance Reduction",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38722cbd250dd30f1f39",
+      "link": "https://embed-ssl.wistia.com/deliveries/135c0a41f0580f53eebd33ab08a289162d55d556.m3u8",
+      "sourceid": "fgq26hp73i",
+      "title": "Decision Tree Regressor (Code)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f44",
+      "link": "https://embed-ssl.wistia.com/deliveries/ed2dc7a07817adfe3d391ce142216dbb5435ff63.m3u8",
+      "sourceid": "ww0kmze2fq",
+      "title": "Introduction to SVM",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f45",
+      "link": "https://embed-ssl.wistia.com/deliveries/cb54d0af3c6c1e13a2d8fb35043107d3d0a3f0d7.m3u8",
+      "sourceid": "70hxg2wpce",
+      "title": "SVM Classifier (Intuition)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f46",
+      "link": "https://embed-ssl.wistia.com/deliveries/07903c0286e186a8a76a2596f6068801c3cd7a4c.m3u8",
+      "sourceid": "h6y10ka0xn",
+      "title": "Classification Hyperparameters",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f47",
+      "link": "https://embed-ssl.wistia.com/deliveries/8a32be3e20d5fddc60a9c3e2ef8e028ba6308005.m3u8",
+      "sourceid": "5lwz14f5as",
+      "title": "Kernel in SVM",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f48",
+      "link": "https://embed-ssl.wistia.com/deliveries/569473685620bffa272f164cdfe88863a2fda6cf.m3u8",
+      "sourceid": "hbe9rdd9dz",
+      "title": "Common Kernel Types",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f4a",
+      "link": "https://embed-ssl.wistia.com/deliveries/5b50d865879541e339d5d5e6abd36a17d13f290f.m3u8",
+      "sourceid": "t3o4dktcnj",
+      "title": "SVM Classifier (Code)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f4b",
+      "link": "https://embed-ssl.wistia.com/deliveries/df8ff73b907bb7eccd9ca3310baa83e291f886b2.m3u8",
+      "sourceid": "ricepg2agr",
+      "title": "SVM Regressor (Intuition)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f4c",
+      "link": "https://embed-ssl.wistia.com/deliveries/519477e1010e0679a1c16801f890f56fe5b86fe2.m3u8",
+      "sourceid": "tjpqa15cgb",
+      "title": "SVM Regressor (Code)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f4d",
+      "link": "https://embed-ssl.wistia.com/deliveries/949a3e79d7597be6b768279d9316c5e857b8dc26.m3u8",
+      "sourceid": "du9gzeozzl",
+      "title": "GridSearchCV for Hyperparameters",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f4e",
+      "link": "https://embed-ssl.wistia.com/deliveries/90450dcb659134f5d817dac0b7102b623b7bc538.m3u8",
+      "sourceid": "jdcwr97pjy",
+      "title": "LinearSVR v/s SVR",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f52",
+      "link": "https://embed-ssl.wistia.com/deliveries/456353c82639eaa54abd3e6e704e541a65010c50.m3u8",
+      "sourceid": "m8ec7v88ex",
+      "title": "Ensemble Learning",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f53",
+      "link": "https://embed-ssl.wistia.com/deliveries/52ce8664e2392f65236f6d0b371ec1175bcda593.m3u8",
+      "sourceid": "rr773smbql",
+      "title": "What is Bagging?",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f54",
+      "link": "https://embed-ssl.wistia.com/deliveries/5dc688dc6fd882a72f8190672fd0c12bf7f6dba8.m3u8",
+      "sourceid": "04z3clacya",
+      "title": "What is Boosting?",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f55",
+      "link": "https://embed-ssl.wistia.com/deliveries/6a9b65cfb3be1164a102ce10be0ec75c6c369811.m3u8",
+      "sourceid": "aj60xvxxny",
+      "title": "Random Forest",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f56",
+      "link": "https://embed-ssl.wistia.com/deliveries/91400c58156e41f59ad609419fc1849b7bd17a41.m3u8",
+      "sourceid": "7zntambr4g",
+      "title": "Out Of Bag (OOB)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f57",
+      "link": "https://embed-ssl.wistia.com/deliveries/34787a6704a72bc669b3f1e137a43174480eb3c0.m3u8",
+      "sourceid": "6n1ov4ab34",
+      "title": "Random Forest (Implementation)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f58",
+      "link": "https://embed-ssl.wistia.com/deliveries/e4fcbadaa60d2fb31422cdeb8b4e8ed04c873b3f.m3u8",
+      "sourceid": "gdyzzo8oa1",
+      "title": "Decision Tree v/s Random Forest",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f59",
+      "link": "https://embed-ssl.wistia.com/deliveries/da9ec56fe5cc474126538cc534ca91e9801c2e97.m3u8",
+      "sourceid": "qekozq0j64",
+      "title": "Bagging Classifier & Regressor",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f5d",
+      "link": "https://embed-ssl.wistia.com/deliveries/0204c3b47d6de115c90fdfa9de92c79ea3601e90.m3u8",
+      "sourceid": "ox5beo1o19",
+      "title": "Gradient Boosting Regressor",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f5e",
+      "link": "https://embed-ssl.wistia.com/deliveries/abab97b63c53ba8337ccc7ad1fe8b8818bab7add.m3u8",
+      "sourceid": "c1ogo9ovva",
+      "title": "GB Classifier (Intuition)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f5f",
+      "link": "https://embed-ssl.wistia.com/deliveries/8989034509ec3bf9ce35a4b8a7692bc1034a08e5.m3u8",
+      "sourceid": "sv1mtisd7v",
+      "title": "GB Regressor (Code)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f60",
+      "link": "https://embed-ssl.wistia.com/deliveries/22517d723a628164065c954505ac3647e55ee148.m3u8",
+      "sourceid": "178nlu5e9a",
+      "title": "GB Classifier (Code)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f61",
+      "link": "https://embed-ssl.wistia.com/deliveries/11306acdfb81ba2860979b6812e0b234ab83eb38.m3u8",
+      "sourceid": "n54m144938",
+      "title": "AdaBoost (Intuition)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f62",
+      "link": "https://embed-ssl.wistia.com/deliveries/f5f70ed311ad11b0a6440b22a3d5eed25a02d843.m3u8",
+      "sourceid": "w9b3u7y5sp",
+      "title": "AdaBoost (Code)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f63",
+      "link": "https://embed-ssl.wistia.com/deliveries/2049188fa6721a983e54b54659e8343f16469009.m3u8",
+      "sourceid": "cpkjznj54b",
+      "title": "Other Boosting Algorithms",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f64",
+      "link": "https://embed-ssl.wistia.com/deliveries/2e0a7b705279ace64e0d006d04a403960280fc3f.m3u8",
+      "sourceid": "r2v7gvtzna",
+      "title": "XGBoost Code",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f65",
+      "link": "https://embed-ssl.wistia.com/deliveries/8148120c5d033aaae7df5b69412ae71b9fc8ef1f.m3u8",
+      "sourceid": "85bf7iwtk9",
+      "title": "Homogenous v/s Heterogenous Ensemble",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f66",
+      "link": "https://embed-ssl.wistia.com/deliveries/a0d41b82305d501c532f7ed294681c60076a5415.m3u8",
+      "sourceid": "qf6spiilgo",
+      "title": "Voting (Logic)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f67",
+      "link": "https://embed-ssl.wistia.com/deliveries/8bbf74da3dcb3dc7cdbc1298a385a56a02b09927.m3u8",
+      "sourceid": "lghig3ixqk",
+      "title": "Voting (Code)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f68",
+      "link": "https://embed-ssl.wistia.com/deliveries/f50ad7a5fa5e89c03d6b1de51e6f5009d4173afb.m3u8",
+      "sourceid": "q6br81tu65",
+      "title": "Stacking (Logic)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f69",
+      "link": "https://embed-ssl.wistia.com/deliveries/bdbc32b3b532819b39d0c6fb82a276f2aa4afd93.m3u8",
+      "sourceid": "n9j4iw6kw0",
+      "title": "What is Blending?",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f6a",
+      "link": "https://embed-ssl.wistia.com/deliveries/8356a3cd412f06503326ca32479542b2f7f1eca7.m3u8",
+      "sourceid": "ojyceuwmle",
+      "title": "Stacking (Code)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f75",
+      "link": "https://embed-ssl.wistia.com/deliveries/7c6421e82ab66ef1695a7b6e10bf9860c735a28f.m3u8",
+      "sourceid": "7apla1v43v",
+      "title": "Introduction to Unsupervised ML",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f76",
+      "link": "https://embed-ssl.wistia.com/deliveries/cf50624f32af8817b459b9cc9239bfc6e58d3bd3.m3u8",
+      "sourceid": "z7omgscajv",
+      "title": "What is Clustering?",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f77",
+      "link": "https://embed-ssl.wistia.com/deliveries/92c7070828b43e1955c42fbc53061de4642fd703.m3u8",
+      "sourceid": "z1ak7y79q8",
+      "title": "K-Means Clustering",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f78",
+      "link": "https://embed-ssl.wistia.com/deliveries/64df012e75b9ed006b7c8a838cab875b04b537d6.m3u8",
+      "sourceid": "39qrtlc8rf",
+      "title": "Elbow Method for K",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f79",
+      "link": "https://embed-ssl.wistia.com/deliveries/962c15e98de24aadb67370c278c157826a02d786.m3u8",
+      "sourceid": "m88nbdfmeq",
+      "title": "Silhouette Score for K",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f7a",
+      "link": "https://embed-ssl.wistia.com/deliveries/324093cf28427c9ec5f2ba2667439927325d4afe.m3u8",
+      "sourceid": "qb3dx4z2xn",
+      "title": "Random Initialization Trap",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f7b",
+      "link": "https://embed-ssl.wistia.com/deliveries/ff850019d0fd1c1f765470ce1c7c0086fc0140f5.m3u8",
+      "sourceid": "auijq2w1ms",
+      "title": "K-Means (Code)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f7c",
+      "link": "https://embed-ssl.wistia.com/deliveries/ead32c6494fda390803efb0b1dce4b31dffdca06.m3u8",
+      "sourceid": "x29s8zfnqs",
+      "title": "Choosing K (Code)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f7d",
+      "link": "https://embed-ssl.wistia.com/deliveries/2a5b27596eb16ed74f4007acb6a6980574d7cb81.m3u8",
+      "sourceid": "g9pa9f06sy",
+      "title": "K-Means for Iris Dataset",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f7e",
+      "link": "https://embed-ssl.wistia.com/deliveries/68a3edc984f4f6207c980697e433866eea1058c7.m3u8",
+      "sourceid": "hkohjelki0",
+      "title": "Hierarchical Clustering",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f7f",
+      "link": "https://embed-ssl.wistia.com/deliveries/915e8f97240342632e22adb5b69b3f9d7643530b.m3u8",
+      "sourceid": "qq1ukf380k",
+      "title": "What is Dendrogram?",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f80",
+      "link": "https://embed-ssl.wistia.com/deliveries/8862050441b7525773ceb0148e647dc22a1f02ab.m3u8",
+      "sourceid": "cjr477nkg4",
+      "title": "Hierarchical Clustering (Code)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f81",
+      "link": "https://embed-ssl.wistia.com/deliveries/9fc23b4ea50e4d083d4d432fe20ec62728d1ea69.m3u8",
+      "sourceid": "tglgiwu9my",
+      "title": "K-Means v/s Hierarchical Clustering",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f82",
+      "link": "https://embed-ssl.wistia.com/deliveries/0484698888bcebbf322457d520bfa408e116f2e3.m3u8",
+      "sourceid": "3py9cjkj6o",
+      "title": "DBSCAN Clustering",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f83",
+      "link": "https://embed-ssl.wistia.com/deliveries/bf87ea54f5a9c92354b1f9c09c9b896e53e328d7.m3u8",
+      "sourceid": "izltc22164",
+      "title": "DBSCAN (Code)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f84",
+      "link": "https://embed-ssl.wistia.com/deliveries/cea0e3d9615f5956e69da492e2e90b73f81fb54e.m3u8",
+      "sourceid": "egumforhhp",
+      "title": "K-Means v/s DBSCAN (non-linear)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f88",
+      "link": "https://embed-ssl.wistia.com/deliveries/14999a4e43317b20b99b35c0ad5ffe40b0fc3f8b.m3u8",
+      "sourceid": "ngs1gp2zay",
+      "title": "Dimensionality Reduction",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f89",
+      "link": "https://embed-ssl.wistia.com/deliveries/3c170137902aaf0193012514698f313a381c49f5.m3u8",
+      "sourceid": "trdykzn091",
+      "title": "What is PCA?",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f8a",
+      "link": "https://embed-ssl.wistia.com/deliveries/f20ea95f83c205b8dee307743e45cd2aa4ec8ee5.m3u8",
+      "sourceid": "ja51y9zn9c",
+      "title": "PCA (Step by Step)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f8b",
+      "link": "https://embed-ssl.wistia.com/deliveries/1097885350b7f2b6c17a71d3f16452970c37e895.m3u8",
+      "sourceid": "799tk9nhc8",
+      "title": "PCA (Code)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f8c",
+      "link": "https://embed-ssl.wistia.com/deliveries/23e69af9b510deab848cfa2e5b685eb6482914e2.m3u8",
+      "sourceid": "mt7p7ueuq4",
+      "title": "What is Anomaly Detection?",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f8d",
+      "link": "https://embed-ssl.wistia.com/deliveries/8fc07d4e27b4ce98fe91a1c5419b1769727b9e8d.m3u8",
+      "sourceid": "jc4t3u0xsa",
+      "title": "DBSCAN for Anomalies",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f8e",
+      "link": "https://embed-ssl.wistia.com/deliveries/65b1489ea4b85219f9301b5a2c5f6d54e0e65bd5.m3u8",
+      "sourceid": "rb1abj5tml",
+      "title": "DBSCAN for Anomalies (Code)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38732cbd250dd30f1f8f",
+      "link": "https://embed-ssl.wistia.com/deliveries/3be01a731539983e69530417d78e97c86af56940.m3u8",
+      "sourceid": "38f5igvrng",
+      "title": "Isolation Forest for Anomalies",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1f90",
+      "link": "https://embed-ssl.wistia.com/deliveries/42eb258f705b6467a0d326e09dfa67c8ec826bd1.m3u8",
+      "sourceid": "3minwrgsjg",
+      "title": "Isolation Forest for Anomalies (Code)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1f91",
+      "link": "https://embed-ssl.wistia.com/deliveries/ab7c9a58bbe41daa3df354a52e09da757f7cbb3b.m3u8",
+      "sourceid": "snyy5fy3i0",
+      "title": "LOF for Anomalies",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1f92",
+      "link": "https://embed-ssl.wistia.com/deliveries/0366f71cb0ef887432f2224e02b97baae944eb46.m3u8",
+      "sourceid": "3nwwr75rp0",
+      "title": "LOF for Anomalies (Code)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1f9a",
+      "link": "https://embed-ssl.wistia.com/deliveries/863db3ac4ec3886aff1c96236f6efa617dc21575.m3u8",
+      "sourceid": "i0wlgccsm6",
+      "title": "Project Introduction",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1f9b",
+      "link": "https://embed-ssl.wistia.com/deliveries/a44bc9ca53d435c50f32253e7bc380d383775178.m3u8",
+      "sourceid": "ewlorvzygx",
+      "title": "Handle Missing Data",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1f9c",
+      "link": "https://embed-ssl.wistia.com/deliveries/8064702b29783240dfc56083562623a2bdb9c78b.m3u8",
+      "sourceid": "pzffeer3sj",
+      "title": "Feature Engineering",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1f9d",
+      "link": "https://embed-ssl.wistia.com/deliveries/d45fba93fb492684ceb16d0189f68125520e3bae.m3u8",
+      "sourceid": "s2nn1bmoq9",
+      "title": "Drop Columns",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1f9e",
+      "link": "https://embed-ssl.wistia.com/deliveries/94c62e48fffc1ef5a399f50829dc5b42914169d8.m3u8",
+      "sourceid": "7wb1r8zc8p",
+      "title": "Handle Outliers",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1f9f",
+      "link": "https://embed-ssl.wistia.com/deliveries/5c6afa52bec3c3f0c3070aa43afdee10c800966e.m3u8",
+      "sourceid": "1q9n9cm7jo",
+      "title": "HeatMap of Features",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1fa0",
+      "link": "https://embed-ssl.wistia.com/deliveries/d2537dfab39d893467462add641cb046a6ce0bf0.m3u8",
+      "sourceid": "3h7giu3en9",
+      "title": "Feature Encoding & Scaling",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1fa1",
+      "link": "https://embed-ssl.wistia.com/deliveries/c656e5e0cf4abd79dc7c0de7270e867b77c49be1.m3u8",
+      "sourceid": "5zosu26xlj",
+      "title": "Visualizing our Data",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1fa2",
+      "link": "https://embed-ssl.wistia.com/deliveries/3f86145aeb1b06bf03d81c309c33ca8adf1cceec.m3u8",
+      "sourceid": "96lacl01qh",
+      "title": "Choose K (Elbow & Silhouette Score)",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1fa3",
+      "link": "https://embed-ssl.wistia.com/deliveries/93b3ada4baf3a1362c3346f13eb9d4d4140af25b.m3u8",
+      "sourceid": "25md1d76aw",
+      "title": "Clustering or Segmentation",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1fa4",
+      "link": "https://embed-ssl.wistia.com/deliveries/dca107a1ddf5b3b9db61363b06d0af534e8368f0.m3u8",
+      "sourceid": "ar01oxy80y",
+      "title": "Characterization of Clusters",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1fa5",
+      "link": "https://embed-ssl.wistia.com/deliveries/300c4a1f70e74cfdb4b6a6415e21b122f1421b25.m3u8",
+      "sourceid": "b0u5dojxnm",
+      "title": "Cluster Summary for Profiling",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1fa9",
+      "link": "https://embed-ssl.wistia.com/deliveries/43658c0bf7bdf2654953defd941a70af893e894f.m3u8",
+      "sourceid": "7xf0u3zl7k",
+      "title": "What will we learn?",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1faa",
+      "link": "https://embed-ssl.wistia.com/deliveries/7dba2e5026b09a5c932b4f7c9ef8a6af2ac1c25b.m3u8",
+      "sourceid": "hhwkkihi76",
+      "title": "What is the Terminal?",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1fab",
+      "link": "https://embed-ssl.wistia.com/deliveries/2e6379252dae86e5f369c0a6c28ed4e55d334b47.m3u8",
+      "sourceid": "itgmyln34d",
+      "title": "Different Terms related to Terminal",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1fac",
+      "link": "https://embed-ssl.wistia.com/deliveries/c20c44f436b8741b257fa3d50a70020d24c0cf0d.m3u8",
+      "sourceid": "8goln6fxvk",
+      "title": "(Window Users Only) Installing Git Bash",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1fad",
+      "link": "https://embed-ssl.wistia.com/deliveries/f3c9e5073f7592130ee295d6e9986716a89d3618.m3u8",
+      "sourceid": "95bg1wvgrm",
+      "title": "Basic Commands",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1fae",
+      "link": "https://embed-ssl.wistia.com/deliveries/18a7dfae8b43567666fa612b561820402fc52a24.m3u8",
+      "sourceid": "2emioio2l5",
+      "title": "Navigation Commands",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1faf",
+      "link": "https://embed-ssl.wistia.com/deliveries/5b43c32532992b59f30336b2276373bfdc4ef418.m3u8",
+      "sourceid": "ejxy5woamy",
+      "title": "Paths in Navigation",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1fb0",
+      "link": "https://embed-ssl.wistia.com/deliveries/9c0ec7369aaa3d5480d64453c6f5dfd8330a5b7b.m3u8",
+      "sourceid": "95qsszk4ws",
+      "title": "Making Directories",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1fb1",
+      "link": "https://embed-ssl.wistia.com/deliveries/6d8a39806298e77249cede4ff7313155317924c2.m3u8",
+      "sourceid": "h99l81nejh",
+      "title": "What are Flags?",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1fb2",
+      "link": "https://embed-ssl.wistia.com/deliveries/c00352f361d5444bf29103b4c681ba08c301eda4.m3u8",
+      "sourceid": "mm9r0z17x4",
+      "title": "Touch Command",
+      "type": "wistia"
+    },
+    {
+      "id": "69ff38742cbd250dd30f1fb3",
+      "link": "https://embed-ssl.wistia.com/deliveries/d464fbcde49fe292f2eb31bff5d387d40ff8ced2.m3u8",
+      "sourceid": "m5rv1i59u8",
+      "title": "Deleting Files & Folders",
+      "type": "wistia"
+    },
+    {
+      "id": "69ab3ef00eda5b604c0fb875",
+      "link": "",
+      "sourceid": "",
+      "title": "Unsupervised ML",
+      "type": "vimeo"
+    },
+    {
+      "id": "69ac404ea61269cc5206f7f8",
+      "link": "",
+      "sourceid": "",
+      "title": "Reinforcement Learning",
+      "type": "vimeo"
+    },
+    {
+      "id": "69ab3f0706b0a9851300e133",
+      "link": "",
+      "sourceid": "",
+      "title": "Git & Github (Version Control)",
+      "type": "vimeo"
+    },
+    {
+      "id": "69ab3f2072b09f794b0a8286",
+      "link": "",
+      "sourceid": "",
+      "title": "Deep Learning & Neural Networks (ANN)",
+      "type": "vimeo"
+    },
+    {
+      "id": "69ab3f3015e1c7bfe2055a15",
+      "link": "",
+      "sourceid": "",
+      "title": "Forward & Backward Propagation",
+      "type": "vimeo"
+    },
+    {
+      "id": "69ab3f8c849e6a06e50baef5",
+      "link": "",
+      "sourceid": "",
+      "title": "Feed Forward Neural Network (FNN)",
+      "type": "vimeo"
+    },
+    {
+      "id": "69ab3fa3c8a18bd2bb035423",
+      "link": "",
+      "sourceid": "",
+      "title": "CNN (for Computer Vision)",
+      "type": "vimeo"
+    },
+    {
+      "id": "69ab3f9b370789c32b0b70c5",
+      "link": "",
+      "sourceid": "",
+      "title": "RNN (for NLP)",
+      "type": "vimeo"
+    },
+    {
+      "id": "69ab3c80e2ae16589d0a47aa",
+      "link": "",
+      "sourceid": "",
+      "title": "Transformer",
+      "type": "vimeo"
+    },
+    {
+      "id": "69ab57d74d5056cff10a9b66",
+      "link": "",
+      "sourceid": "",
+      "title": "GANs",
+      "type": "vimeo"
+    },
+    {
+      "id": "69ab57d077998cda5c05c185",
+      "link": "",
+      "sourceid": "",
+      "title": "RAGs",
+      "type": "vimeo"
+    },
+    {
+      "id": "69ab3c80e2ae16589d0a47ae",
+      "link": "",
+      "sourceid": "",
+      "title": "Agentic AI",
+      "type": "vimeo"
+    },
+    {
+      "id": "69ab3c80e2ae16589d0a47af",
+      "link": "",
+      "sourceid": "",
+      "title": "OpenAI APIs",
+      "type": "vimeo"
+    },
+    {
+      "id": "69ab3c80e2ae16589d0a47b0",
+      "link": "",
+      "sourceid": "",
+      "title": "Flask (Development with AI)",
+      "type": "vimeo"
+    },
+    {
+      "id": "69ab3c80e2ae16589d0a47b1",
+      "link": "",
+      "sourceid": "",
+      "title": "Docker",
+      "type": "vimeo"
+    },
+    {
+      "id": "69ab3c80e2ae16589d0a47b2",
+      "link": "",
+      "sourceid": "",
+      "title": "Kubernetes",
+      "type": "vimeo"
+    },
+    {
+      "id": "69ab3c80e2ae16589d0a47b3",
+      "link": "",
+      "sourceid": "",
+      "title": "+ multiple Projects",
+      "type": "vimeo"
+    }
+  ],
+  "courseId": "prime-2",
+  "updatedAt": "2026-06-19T04:23:38.033Z",
+  "isFromDatabase": true
+}
