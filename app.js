@@ -608,6 +608,10 @@
       loadPdfs(batchId)
     ]);
 
+    // Ignore stale async results if the visitor navigated elsewhere while data loaded.
+    const routeAfterLoad = parseRoute();
+    if (routeAfterLoad.name !== 'batch' || routeAfterLoad.params.batchId !== batchId) return;
+
     batch.videoCount = videos.length;
     batch.pdfCount = pdfs.length;
 
@@ -787,6 +791,12 @@
       loadVideos(batchId),
       loadPdfs(batchId)
     ]);
+
+    // Ignore stale async results if the visitor navigated to another route or lecture.
+    const routeAfterLoad = parseRoute();
+    if (routeAfterLoad.name !== 'watch' ||
+        routeAfterLoad.params.batchId !== batchId ||
+        routeAfterLoad.params.videoId !== videoId) return;
 
     const currentIndex = videos.findIndex((v) => v.id === videoId);
     const currentVideo = videos[currentIndex] || videos[0] || {
