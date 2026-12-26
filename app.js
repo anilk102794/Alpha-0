@@ -1090,10 +1090,21 @@
     if (searchInput) {
       let timeout;
       searchInput.addEventListener('input', (e) => {
+        const value = e.target.value;
+        const cursor = e.target.selectionStart;
         clearTimeout(timeout);
         timeout = setTimeout(() => {
-          state.searchQuery = e.target.value;
+          state.searchQuery = value;
           renderApp();
+          // Re-rendering the results replaces the input node; restore focus
+          // and cursor so live search remains usable while typing.
+          const nextSearchInput = document.getElementById('search-input');
+          if (nextSearchInput) {
+            nextSearchInput.focus();
+            if (typeof cursor === 'number') {
+              nextSearchInput.setSelectionRange(cursor, cursor);
+            }
+          }
         }, 100);
       });
     }
