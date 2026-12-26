@@ -94,21 +94,27 @@
   // Telegram Popup Handler
   function initTelegramPopup() {
     const storageKey = 'redrmycollege-tg-dismissed';
-    if (sessionStorage.getItem(storageKey) === '1') {
-      return;
-    }
+    const wasDismissed = () => {
+      try {
+        return sessionStorage.getItem(storageKey) === '1';
+      } catch (e) {
+        return false;
+      }
+    };
+
+    if (!tgPopup || wasDismissed()) return;
 
     setTimeout(() => {
-      if (sessionStorage.getItem(storageKey) !== '1') {
-        tgPopup.classList.remove('is-hidden');
-      }
+      if (!wasDismissed()) tgPopup.classList.remove('is-hidden');
     }, 2000);
 
     function hidePopup() {
       tgPopup.classList.add('is-hidden');
       try {
         sessionStorage.setItem(storageKey, '1');
-      } catch (e) {}
+      } catch (e) {
+        // The popup can still be dismissed for the current page session.
+      }
     }
 
     if (tgClose) tgClose.addEventListener('click', hidePopup);
@@ -812,6 +818,8 @@
     let playlistQuery = '';
 
     function updateTheaterUI() {
+      const playlistInputWasFocused = document.activeElement && document.activeElement.id === 'playlist-filter-input';
+      const playlistCursor = playlistInputWasFocused ? document.activeElement.selectionStart : null;
       const isWatched = state.watched.has(currentVideo.id);
       const filteredVideos = videos.filter(v => !playlistQuery || v.title.toLowerCase().includes(playlistQuery.toLowerCase()));
 
@@ -996,6 +1004,12 @@
         });
       }
       if (filterInput) {
+        if (playlistInputWasFocused) {
+          filterInput.focus();
+          if (typeof playlistCursor === 'number') {
+            filterInput.setSelectionRange(playlistCursor, playlistCursor);
+          }
+        }
         filterInput.addEventListener('input', (e) => {
           playlistQuery = e.target.value;
           updateTheaterUI();
